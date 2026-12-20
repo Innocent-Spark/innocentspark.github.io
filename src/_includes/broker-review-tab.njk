@@ -1,0 +1,331 @@
+<div class="broker-review" data-review-root>
+  {# ==================== CALIBRATION SUMMARY CARD ==================== #}
+  <section class="review-brief-panel" aria-labelledby="review-calibration-title">
+    <div class="review-brief-top">
+      <div class="review-brief-heading">
+        <p class="kicker kicker--gold"><span></span> Updated Search Calibration · {{ torontoFeedback.updatedAt }}</p>
+        <h2 id="review-calibration-title">Key takeaways for Samantha &amp; Susan</h2>
+        <p class="review-brief-intro">{{ torontoFeedback.introNote }}</p>
+      </div>
+
+      <div class="review-brief-tally" aria-label="Verdict breakdown">
+        <div class="review-tally-grid">
+          {% for group in torontoFeedback.verdictGroups %}
+            <button
+              type="button"
+              class="review-tally-item is-{{ group.key }}"
+              data-review-jump-filter="{{ group.key }}"
+            >
+              <strong>{{ group.count }}</strong>
+              <span>{{ group.shortLabel }}</span>
+            </button>
+          {% endfor %}
+        </div>
+        <div class="review-brief-actions">
+          <button type="button" class="review-print-btn" data-review-print>Print / Save PDF</button>
+          <a class="review-share-link" href="/toronto/review/" data-review-standalone-link>Standalone review link ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-themes-grid">
+      {% for theme in torontoFeedback.summaryThemes %}
+        <article class="review-theme-card">
+          <div class="review-theme-meta">
+            <span class="review-theme-tag">{{ theme.tag }}</span>
+            <span class="review-shift-pill is-{{ theme.shiftTone }}">{{ theme.shift }}</span>
+          </div>
+          <h3 class="review-theme-title">{{ theme.title }}</h3>
+          <p class="review-theme-detail">{{ theme.detail }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ==================== VERDICT FILTER TOOLBAR ==================== #}
+  <div class="review-toolbar" id="review-homes-toolbar">
+    <div class="review-toolbar-copy">
+      <p class="kicker"><span></span> Structured Commentary · All {{ torontoListings.stats.total }} Homes</p>
+      <h2>Ranked by fit &amp; priority</h2>
+    </div>
+
+    <div class="review-filters" role="group" aria-label="Filter reviewed homes by verdict">
+      <button type="button" class="review-filter-btn is-selected" data-review-filter="all" aria-pressed="true">
+        All {{ torontoListings.stats.total }}
+      </button>
+      {% for group in torontoFeedback.verdictGroups %}
+        <button
+          type="button"
+          class="review-filter-btn is-{{ group.key }}"
+          data-review-filter="{{ group.key }}"
+          aria-pressed="false"
+        >
+          <i class="review-filter-dot is-{{ group.key }}" aria-hidden="true"></i>
+          {{ group.label }} ({{ group.count }})
+        </button>
+      {% endfor %}
+    </div>
+  </div>
+
+  {# ==================== VERDICT-ORDERED HOME CARDS ==================== #}
+  <div class="review-groups">
+    {% for group in torontoFeedback.verdictGroups %}
+      <section
+        class="review-group is-{{ group.key }}"
+        data-review-group="{{ group.key }}"
+        aria-labelledby="review-group-{{ group.key }}"
+      >
+        <div class="review-group-divider">
+          <div class="review-group-title-wrap">
+            <span class="review-group-dot is-{{ group.key }}" aria-hidden="true"></span>
+            <h3 id="review-group-{{ group.key }}">{{ group.label }}</h3>
+            <span class="review-group-count">{{ group.count }} {% if group.count == 1 %}home{% else %}homes{% endif %}</span>
+          </div>
+          <p class="review-group-desc">{{ group.description }}</p>
+        </div>
+
+        <div class="review-card-list">
+          {% for listingId in group.listingIds %}
+            {% set fb = torontoFeedback.byId[listingId] %}
+            {% set home = null %}
+            {% for candidate in torontoListings.all %}
+              {% if candidate.id == listingId %}
+                {% set home = candidate %}
+              {% endif %}
+            {% endfor %}
+
+            {% if home and fb %}
+              <article
+                class="review-card is-verdict-{{ fb.verdictKey }} is-source-{{ home.group }}"
+                data-review-card
+                data-verdict="{{ fb.verdictKey }}"
+                data-listing-id="{{ home.id }}"
+              >
+                <div class="review-card-media">
+                  <a
+                    class="review-thumb-link"
+                    href="/toronto/#home-{{ home.slug }}"
+                    data-review-jump-slug="{{ home.slug }}"
+                    data-review-jump-id="{{ home.id }}"
+                    aria-label="Inspect {{ home.address }} photos and map"
+                  >
+                    {% if home.coverPhoto %}
+                      <img
+                        src="{{ home.coverPhoto }}"
+                        alt="{{ home.address }} exterior"
+                        width="{{ home.photos[0].width }}"
+                        height="{{ home.photos[0].height }}"
+                        loading="lazy"
+                      >
+                    {% endif %}
+                    <span class="review-code-badge is-{{ home.group }}">{{ home.code }}</span>
+                    <span class="review-source-overlay is-{{ home.group }}">
+                      {% if home.group == "featured" %}Featured{% else %}Leased Comp{% endif %}
+                    </span>
+                    <span class="review-photo-count">{{ home.photos | length }} photos</span>
+                  </a>
+                </div>
+
+                <div class="review-card-body">
+                  <div class="review-card-eyebrow">
+                    <span class="review-neighbourhood">{{ home.neighborhood }} · {{ home.areaSide }}</span>
+                    <div class="review-badges">
+                      <span class="verdict-pill is-{{ fb.verdictKey }}">{{ fb.verdict }}</span>
+                      <span class="source-pill is-{{ home.group }}">
+                        {% if home.group == "featured" %}Featured Lease{% else %}Leased Comp{% endif %}
+                      </span>
+                      {% if home.statusKey == "available" %}
+                        <span class="status-pill is-available">Available</span>
+                      {% elif home.statusKey == "unavailable" %}
+                        <span class="status-pill is-unavailable">Unavailable</span>
+                      {% else %}
+                        <span class="status-pill is-leased">Leased{% if home.leasedDate %} · {{ home.leasedDate }}{% endif %}</span>
+                      {% endif %}
+                      {% if home.furnished %}
+                        <span class="status-pill is-furnished">Furnished</span>
+                      {% endif %}
+                    </div>
+                  </div>
+
+                  <div class="review-title-row">
+                    <div class="review-title-copy">
+                      <h4 class="review-address">{{ home.address }}</h4>
+                      <p class="review-headline">{{ fb.headline }}</p>
+                    </div>
+                    <div class="review-price-block">
+                      <strong class="review-price">{{ home.priceFormatted }}</strong>
+                      {% if home.priceDelta %}
+                        <small class="review-delta">{{ home.priceDelta }}</small>
+                      {% endif %}
+                    </div>
+                  </div>
+
+                  {% set am = torontoAmenities.byId[home.id] %}
+                  <div class="review-facts-strip">
+                    <span class="subway-pill is-{{ home.subway.tier }}">
+                      <strong>{{ home.subway.walkMin }} min</strong> walk to {{ home.subway.station }} Stn ({{ home.subway.line }})
+                    </span>
+                    {% if am and am.nearestStreetcar %}
+                      <span class="spec-chip">{{ am.nearestStreetcar.route }} · {{ am.nearestStreetcar.walkMin }} min walk</span>
+                    {% endif %}
+                    <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
+                    <span class="spec-chip">{% if am %}{{ am.sqftWithSqm }}{% else %}{{ home.sqft }}{% endif %}</span>
+                    {% if home.basement %}
+                      <span class="spec-chip">Basement: {{ home.basement }}</span>
+                    {% endif %}
+                  </div>
+
+                  <blockquote class="review-quote">
+                    <p>“{{ fb.commentary }}”</p>
+                  </blockquote>
+
+                  <div class="review-pros-cons">
+                    <div class="review-col is-pros">
+                      <h5>What works</h5>
+                      <ul>
+                        {% for pro in fb.pros %}
+                          <li><span class="review-mark" aria-hidden="true">+</span><span>{{ pro }}</span></li>
+                        {% endfor %}
+                      </ul>
+                    </div>
+                    <div class="review-col is-cons">
+                      <h5>Watch-outs &amp; trade-offs</h5>
+                      <ul>
+                        {% for con in fb.cons %}
+                          <li><span class="review-mark" aria-hidden="true">–</span><span>{{ con }}</span></li>
+                        {% endfor %}
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="review-card-footer">
+                    <p class="review-broker-note">
+                      <strong>Broker takeaway:</strong> {{ fb.brokerAction }}
+                    </p>
+                    <div class="review-card-actions">
+                      <a
+                        class="review-action-btn is-primary"
+                        href="/toronto/#home-{{ home.slug }}"
+                        data-review-jump-slug="{{ home.slug }}"
+                        data-review-jump-id="{{ home.id }}"
+                      >
+                        Full photos ({{ home.photos | length }}) &amp; map
+                      </a>
+                      <a
+                        class="review-action-btn"
+                        href="{{ home.sharingUrl }}"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        Realm MLS ↗
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+  (function () {
+    function initBrokerReview(root) {
+      if (!root || root.dataset.reviewBound === "1") return;
+      root.dataset.reviewBound = "1";
+
+      const filterButtons = Array.from(root.querySelectorAll("[data-review-filter]"));
+      const groups = Array.from(root.querySelectorAll("[data-review-group]"));
+      const cards = Array.from(root.querySelectorAll("[data-review-card]"));
+      const tallyButtons = Array.from(root.querySelectorAll("[data-review-jump-filter]"));
+      const toolbar = root.querySelector("#review-homes-toolbar");
+
+      // Hide standalone link if already on /toronto/review/
+      const standaloneLink = root.querySelector("[data-review-standalone-link]");
+      if (standaloneLink && window.location.pathname.indexOf("/toronto/review") === 0) {
+        standaloneLink.hidden = true;
+      }
+
+      function applyReviewFilter(verdict) {
+        filterButtons.forEach((btn) => {
+          const selected = btn.dataset.reviewFilter === verdict;
+          btn.classList.toggle("is-selected", selected);
+          btn.setAttribute("aria-pressed", String(selected));
+        });
+
+        cards.forEach((card) => {
+          const visible = verdict === "all" || card.dataset.verdict === verdict;
+          card.hidden = !visible;
+        });
+
+        groups.forEach((group) => {
+          const visible = verdict === "all" || group.dataset.reviewGroup === verdict;
+          group.hidden = !visible;
+        });
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyReviewFilter(btn.dataset.reviewFilter);
+        });
+      });
+
+      tallyButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyReviewFilter(btn.dataset.reviewJumpFilter);
+          if (toolbar) {
+            toolbar.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      const printBtn = root.querySelector("[data-review-print]");
+      if (printBtn) {
+        printBtn.addEventListener("click", () => window.print());
+      }
+
+      // If rendered inside /toronto/ tab, jump directly to the listing card in Broker Listings tab
+      const listingsPanel = document.getElementById("panel-listings");
+      if (listingsPanel) {
+        root.querySelectorAll("[data-review-jump-slug]").forEach((link) => {
+          link.addEventListener("click", (event) => {
+            const slug = link.dataset.reviewJumpSlug;
+            const targetCard = document.getElementById("home-" + slug);
+            if (!targetCard) return;
+            event.preventDefault();
+
+            const listingsTab = document.getElementById("tab-listings");
+            if (listingsTab && !listingsTab.classList.contains("is-active")) {
+              listingsTab.click();
+            }
+
+            if (targetCard.hidden) {
+              const allFilterBtn = document.querySelector('.listing-filters button[data-filter="all"]');
+              if (allFilterBtn) allFilterBtn.click();
+            }
+
+            targetCard.open = true;
+            window.setTimeout(() => {
+              targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
+              targetCard.classList.add("is-highlighted");
+              window.setTimeout(() => targetCard.classList.remove("is-highlighted"), 1800);
+            }, 80);
+          });
+        });
+      }
+    }
+
+    function boot() {
+      document.querySelectorAll("[data-review-root]").forEach(initBrokerReview);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", boot);
+    } else {
+      boot();
+    }
+  })();
+</script>

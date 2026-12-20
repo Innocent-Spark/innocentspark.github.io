@@ -14,11 +14,11 @@ module.exports = {
     "leasedPortalUrl": "http://app.realmmlp.ca/kqdxdE4n9",
     "brief": [
       "March 2027 move",
-      "$4,500–$10,000/mo",
-      "2–3+ bed house w/ garden",
-      "≤15–20 min to subway",
+      "$3,650–$5,500 sweet spot",
+      "Planted garden (no concrete)",
+      "Subway or doorstep streetcar",
       "Swansea, Roncy & Riverdale",
-      "Bike + workshop space"
+      "Workshop basement · bike outside"
     ]
   },
   "stats": {

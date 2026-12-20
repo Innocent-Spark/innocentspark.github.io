@@ -6,10 +6,12 @@ bodyClass: "toronto-page"
 robots: "noindex, nofollow, noarchive"
 externalStyles:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
-  - /assets/toronto/broker.css?v=broker-tabs-1
+  - /assets/toronto/broker.css?v=broker-tabs-2
+  - /assets/toronto/amenities.css?v=1
+  - /assets/toronto/broker-review.css?v=1
 pageScripts:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
-  - /assets/toronto/broker.js?v=broker-tabs-1
+  - /assets/toronto/broker.js?v=broker-tabs-2
 ---
 
 <header class="toronto-hero">
@@ -52,6 +54,18 @@ pageScripts:
       >
         <span class="tab-title">Broker Listings</span>
         <span class="tab-badge">{{ torontoListings.stats.total }}</span>
+      </button>
+      <button
+        id="tab-review"
+        class="toronto-tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-review"
+        data-tab="review"
+      >
+        <span class="tab-title">Broker View · My Review</span>
+        <span class="tab-badge">{{ torontoFeedback.verdictGroups[0].count }} top</span>
       </button>
       <button
         id="tab-field-notes"
@@ -152,6 +166,8 @@ pageScripts:
       </div>
     </div>
 
+    {% include "amenity-methodology.njk" %}
+
     <footer class="broker-footer">
       <p>
         Broker: <strong>{{ torontoListings.meta.brokerName }}</strong> ({{ torontoListings.meta.brokerage }}) ·
@@ -163,7 +179,19 @@ pageScripts:
     </footer>
   </section>
 
-  {# ==================== TAB 2: NEIGHBOURHOOD FIELD NOTES ==================== #}
+  {# ==================== TAB 2: BROKER VIEW / MY REVIEW ==================== #}
+  <section
+    id="panel-review"
+    class="tab-panel"
+    role="tabpanel"
+    aria-labelledby="tab-review"
+    data-panel="review"
+    hidden
+  >
+    {% include "broker-review-tab.njk" %}
+  </section>
+
+  {# ==================== TAB 3: NEIGHBOURHOOD FIELD NOTES ==================== #}
   <section
     id="panel-field-notes"
     class="tab-panel"

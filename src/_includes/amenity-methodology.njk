@@ -1,0 +1,79 @@
+{% if torontoAmenities %}
+<details id="amenity-methodology" class="methodology-card">
+  <summary class="methodology-summary">
+    <div class="methodology-summary-copy">
+      <span class="amenities-kicker">Scoring Rubric &amp; MLS Reference</span>
+      <h3>{{ torontoAmenities.methodology.title }}</h3>
+      <p>How every home's 100-point transit &amp; amenity score is calculated — plus why Toronto MLS reports house size in 400–500 sq ft brackets (with m² conversions).</p>
+    </div>
+    <span class="methodology-toggle-label">
+      <span>Read methodology</span>
+      <i aria-hidden="true"></i>
+    </span>
+  </summary>
+
+  <div class="methodology-body">
+    <div class="methodology-columns">
+      {# --- Part A: 100-Point Scoring Methodology --- #}
+      <section class="methodology-section" aria-labelledby="methodology-score-heading">
+        <h4 id="methodology-score-heading">1. Location &amp; Transit Score (0–100)</h4>
+        <p class="methodology-lead">{{ torontoAmenities.methodology.summary }}</p>
+
+        <div class="rubric-grid">
+          {% for cat in torontoAmenities.methodology.categories %}
+            <div class="rubric-item">
+              <div class="rubric-item-head">
+                <strong>{{ cat.label }}</strong>
+                <span class="rubric-weight">{{ cat.maxPoints }} pts</span>
+              </div>
+              <p>{{ cat.description }}</p>
+            </div>
+          {% endfor %}
+        </div>
+
+        <div class="tier-guide" aria-label="Score tiers">
+          {% for tier in torontoAmenities.methodology.tiers %}
+            <div class="tier-row">
+              <span class="score-tier-pill is-{{ tier.key }}">{{ tier.range }} · {{ tier.label }}</span>
+              <p>{{ tier.description }}</p>
+            </div>
+          {% endfor %}
+        </div>
+
+        <p class="methodology-footnote">{{ torontoAmenities.methodology.dataNote }}</p>
+      </section>
+
+      {# --- Part B: TRREB MLS Square-Footage Ranges & m² Reference --- #}
+      <section class="methodology-section" aria-labelledby="methodology-sqft-heading">
+        <h4 id="methodology-sqft-heading">2. Why Toronto MLS Shows Square Footage as a Range</h4>
+        <p class="methodology-lead">{{ torontoAmenities.mlsSqftExplainer }}</p>
+
+        <div class="sqm-table-wrap">
+          <table class="sqm-table">
+            <thead>
+              <tr>
+                <th scope="col">TRREB MLS Bracket</th>
+                <th scope="col">Metric Equivalent</th>
+                <th scope="col">Typical Toronto Home</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in torontoAmenities.mlsSqftBrackets %}
+                <tr>
+                  <td><strong>{{ row.sqft }}</strong></td>
+                  <td class="sqm-cell">{{ row.sqm }}</td>
+                  <td>{{ row.typical }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="mls-callout-box">
+          <strong>Key rule of thumb:</strong> Multiply sq ft by <code>0.0929</code> for m² (100 sq ft ≈ 9.3 m²). Because finished basements are excluded from TRREB brackets, a 1,100–1,500 sq ft Toronto house with a finished lower level typically delivers <strong>~160–200 m²</strong> of usable living &amp; workshop space.
+        </div>
+      </section>
+    </div>
+  </div>
+</details>
+{% endif %}

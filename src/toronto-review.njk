@@ -1,0 +1,67 @@
+---
+layout: base.njk
+permalink: /toronto/review/index.html
+title: Toronto House Search · Broker Review & Search Calibration
+bodyClass: "toronto-page toronto-review-standalone"
+robots: "noindex, nofollow, noarchive"
+externalStyles:
+  - /assets/toronto/broker.css?v=broker-tabs-1
+  - /assets/toronto/broker-review.css?v=1
+---
+
+<header class="toronto-hero review-standalone-hero">
+  <div class="toronto-shell">
+    <nav class="review-standalone-nav" aria-label="Return to main Toronto search">
+      <a class="review-back-link" href="/toronto/">← Back to full map &amp; {{ torontoListings.stats.totalPhotos }} photos</a>
+      <div class="review-standalone-nav-links">
+        <a class="tab-external-link" href="{{ torontoListings.meta.currentPortalUrl }}" target="_blank" rel="noopener">Realm: Current (5) ↗</a>
+        <a class="tab-external-link" href="{{ torontoListings.meta.leasedPortalUrl }}" target="_blank" rel="noopener">Realm: Leased Comps (8) ↗</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid review-standalone-hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> Toronto relocation · Broker review</p>
+        <h1>Structured review<br>&amp; <em>calibration</em></h1>
+        <p class="hero-intro">Joseph’s property-by-property notes across all 13 homes from the November 26 Realm update, ranked by fit alongside updated brief priorities for our March 2027 move.</p>
+        <div class="hero-stats" aria-label="Review counts">
+          <div><strong>{{ torontoFeedback.verdictGroups[0].count }}</strong><span>top picks</span></div>
+          <div><strong>{{ torontoFeedback.verdictGroups[1].count }}</strong><span>contenders</span></div>
+          <div><strong>{{ torontoFeedback.verdictGroups[2].count }}</strong><span>mixed</span></div>
+          <div><strong>{{ torontoFeedback.verdictGroups[3].count }}</strong><span>pass / low fit</span></div>
+        </div>
+      </div>
+
+      <aside class="hero-brief" aria-label="Updated brief snapshot">
+        <p class="brief-label">Prepared for {{ torontoListings.meta.brokerName }} &amp; {{ torontoListings.meta.relocationAdvisor }}</p>
+        <ul class="brief-pills">
+          <li>March 2027 move</li>
+          <li>Sweet spot ~$3.5k–$5.5k/mo</li>
+          <li>Planted garden (no concrete/decking)</li>
+          <li>No indoor bike storage needed</li>
+          <li>Swansea, Roncy &amp; Riverdale</li>
+          <li>Floor plans appreciated</li>
+        </ul>
+        <div class="brief-meta">
+          <span>Review updated: {{ torontoFeedback.updatedAt }}</span>
+          <span>MLS batch: {{ torontoListings.meta.updateDate }}</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main class="toronto-shell toronto-main review-standalone-main">
+  {% include "broker-review-tab.njk" %}
+
+  <footer class="broker-footer">
+    <p>
+      Prepared for <strong>{{ torontoListings.meta.brokerName }}</strong> ({{ torontoListings.meta.brokerage }}) &amp;
+      <strong>{{ torontoListings.meta.relocationAdvisor }}</strong> ({{ torontoListings.meta.relocationFirm }}).
+    </p>
+    <p>
+      Want to inspect every listing on the TTC Line 2 map or browse all {{ torontoListings.stats.totalPhotos }} full-resolution photos?
+      <a class="review-inline-link" href="/toronto/">Open the interactive Toronto search dashboard →</a>
+    </p>
+  </footer>
+</main>

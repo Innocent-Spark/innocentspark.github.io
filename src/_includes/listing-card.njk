@@ -1,3 +1,5 @@
+{% set am = torontoAmenities.byId[home.id] %}
+{% set fb = torontoFeedback.byId[home.id] %}
 <details
   id="home-{{ home.slug }}"
   class="listing-card is-{{ home.group }} status-{{ home.statusKey }}"
@@ -27,6 +29,9 @@
       <span class="listing-eyebrow-row">
         <span class="listing-neighbourhood">{{ home.neighborhood }} · {{ home.areaSide }}</span>
         <span class="listing-pills">
+          {% if fb %}
+            <em class="verdict-pill is-{{ fb.verdictKey }}">{{ fb.verdict }}</em>
+          {% endif %}
           {% if home.statusKey == "available" %}
             <em class="status-pill is-available">Available</em>
           {% elif home.statusKey == "unavailable" %}
@@ -36,6 +41,9 @@
           {% endif %}
           {% if home.furnished %}
             <em class="status-pill is-furnished">Furnished</em>
+          {% endif %}
+          {% if am and am.hasFloorPlan %}
+            <em class="floorplan-pill is-included">Floor plan</em>
           {% endif %}
           {% if not home.northOfGerrard %}
             <em class="status-pill is-boundary">South of Gerrard</em>
@@ -54,11 +62,17 @@
       </span>
 
       <span class="listing-facts-strip">
+        {% if am %}
+          <span class="score-chip-inline is-{{ am.scoreTier }}" title="Location &amp; Transit Score (see methodology below)">{{ am.score }}/100</span>
+        {% endif %}
         <span class="subway-pill is-{{ home.subway.tier }}">
           <strong>{{ home.subway.walkMin }} min</strong> to {{ home.subway.station }} Stn ({{ home.subway.line }}) · ~{{ home.subway.bikeMin }} min bike
         </span>
+        {% if am and am.nearestStreetcar %}
+          <span class="spec-chip">{{ am.nearestStreetcar.route }} · {{ am.nearestStreetcar.walkMin }} min walk</span>
+        {% endif %}
         <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
-        <span class="spec-chip">{{ home.sqft }}</span>
+        <span class="spec-chip">{% if am %}{{ am.sqftWithSqm }}{% else %}{{ home.sqft }}{% endif %}</span>
         <span class="spec-chip">{{ home.parking }}</span>
       </span>
 
@@ -80,7 +94,7 @@
       </div>
       <div class="fact-box">
         <h4>Size &amp; Structure</h4>
-        <p class="fact-headline">{{ home.beds }} bed · {{ home.baths }} bath · {{ home.sqft }}</p>
+        <p class="fact-headline">{{ home.beds }} bed · {{ home.baths }} bath · {% if am %}{{ am.sqftWithSqm }}{% else %}{{ home.sqft }}{% endif %}</p>
         <p>{{ home.propertyType }}{% if home.lotSize != "Not stated" %} · Lot {{ home.lotSize }}{% endif %}{% if home.fronting %} · Fronts {{ home.fronting }}{% endif %}.</p>
       </div>
       <div class="fact-box">
@@ -94,6 +108,8 @@
         <p>Laundry: {{ home.laundry }}{% if home.heating %} · Heat: {{ home.heating }}{% endif %} · MLS #{{ home.mls }}{% if home.daysOnMarket %} ({{ home.daysOnMarket }} DOM){% endif %}.</p>
       </div>
     </div>
+
+    {% include "listing-amenities.njk" %}
 
     {% if home.photos | length > 0 %}
       <div class="listing-gallery-header">

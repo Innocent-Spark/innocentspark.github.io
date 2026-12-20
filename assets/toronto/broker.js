@@ -30,7 +30,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   let brokerMap = null;
 
   function activateTab(tabName, updateHash = true) {
-    const target = tabName === "field-notes" ? "field-notes" : "listings";
+    const valid = new Set(["listings", "review", "field-notes"]);
+    const target = valid.has(tabName) ? tabName : "listings";
     tabs.forEach((btn) => {
       const active = btn.dataset.tab === target;
       btn.classList.toggle("is-active", active);
@@ -41,7 +42,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
 
     if (updateHash && window.history && window.history.replaceState) {
-      const newHash = target === "listings" ? "#listings" : "#field-notes";
+      const newHash = `#${target}`;
       if (window.location.hash !== newHash) {
         window.history.replaceState(null, "", newHash);
       }
@@ -55,7 +56,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       window.setTimeout(() => {
         fieldNotesMaps.forEach((m) => m.invalidateSize());
       }, 60);
-    } else if (brokerMap) {
+    } else if (target === "listings" && brokerMap) {
       window.setTimeout(() => brokerMap.invalidateSize(), 60);
     }
   }
@@ -624,9 +625,30 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (event.target === lightbox) lightbox.close();
   });
 
-  // Respect initial hash (#field-notes opens Neighbourhood Field Notes; default is Broker Listings)
-  if (window.location.hash === "#field-notes") {
+  // Clicking any methodology anchor opens the collapsible methodology details card
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href="#amenity-methodology"]');
+    if (!link) return;
+    const details = document.getElementById("amenity-methodology");
+    if (!details) return;
+    details.open = true;
+  });
+
+  // Respect initial hash (#review, #field-notes, or #home-<slug>; default is Broker Listings)
+  const initialHash = window.location.hash;
+  if (initialHash === "#field-notes") {
     activateTab("field-notes", false);
+  } else if (initialHash === "#review") {
+    activateTab("review", false);
+  } else if (initialHash.startsWith("#home-")) {
+    activateTab("listings", false);
+    const targetCard = document.querySelector(initialHash);
+    if (targetCard && targetCard.tagName === "DETAILS") {
+      targetCard.open = true;
+      window.setTimeout(() => {
+        targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 150);
+    }
   } else {
     activateTab("listings", false);
   }

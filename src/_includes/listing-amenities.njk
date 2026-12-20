@@ -1,0 +1,96 @@
+{% set am = torontoAmenities.byId[home.id] %}
+{% if am %}
+<section class="amenities-panel" aria-label="Location and transit intelligence for {{ home.address }}">
+  {# --- 1. Score badge + 4 sub-score bars --- #}
+  <div class="amenities-score-card">
+    <div class="score-overview">
+      <div class="score-badge is-{{ am.scoreTier }}" aria-label="Location and Transit Score {{ am.score }} out of 100, {{ am.scoreTierLabel }}">
+        <strong class="score-value">{{ am.score }}</strong>
+        <span class="score-denom">/ 100</span>
+      </div>
+      <div class="score-copy">
+        <div class="score-eyebrow-row">
+          <span class="amenities-kicker">Location &amp; Transit Score</span>
+          <span class="score-tier-pill is-{{ am.scoreTier }}">{{ am.scoreTierLabel }}</span>
+        </div>
+        <p class="score-summary">{{ am.scoreSummary }}</p>
+        <p class="score-parks-note"><strong>Parks &amp; trails:</strong> {{ am.parksNote }}</p>
+      </div>
+    </div>
+
+    <div class="subscore-list" aria-label="Score breakdown by category">
+      {% set orderedSubs = [am.subscores.transit, am.subscores.commute, am.subscores.culture, am.subscores.parksSchools] %}
+      {% for sub in orderedSubs %}
+        <div class="subscore-row">
+          <div class="subscore-meta">
+            <span class="subscore-label">{{ sub.label }}</span>
+            <span class="subscore-pts"><strong>{{ sub.points }}</strong>/{{ sub.max }}</span>
+          </div>
+          <div class="subscore-track" role="progressbar" aria-valuenow="{{ sub.points }}" aria-valuemin="0" aria-valuemax="{{ sub.max }}" aria-label="{{ sub.label }}: {{ sub.points }} out of {{ sub.max }}">
+            <span class="subscore-fill is-{{ am.scoreTier }}" style="width: {{ sub.pct }}%"></span>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  {# --- 2. Nearest Streetcar / Surface Transit Callout --- #}
+  <div class="streetcar-callout is-{{ am.nearestStreetcar.mode }}">
+    <div class="streetcar-badges">
+      <span class="streetcar-route-pill is-{{ am.nearestStreetcar.mode }}">
+        {% if am.nearestStreetcar.mode == "streetcar" %}Streetcar{% else %}Surface Bus{% endif %} · {{ am.nearestStreetcar.route }}
+      </span>
+      <span class="streetcar-walk-pill {% if am.nearestStreetcar.walkMin <= 3 %}is-doorstep{% endif %}">
+        {{ am.nearestStreetcar.walkMin }} min walk ({{ am.nearestStreetcar.walkMeters }} m)
+      </span>
+    </div>
+    <div class="streetcar-copy">
+      <p class="streetcar-headline">{{ am.nearestStreetcar.stop }}</p>
+      <p class="streetcar-sub">{{ am.nearestStreetcar.subwayLink }}</p>
+    </div>
+  </div>
+
+  {# --- 3. 6-Item Amenity Transit Grid --- #}
+  {% set amenityItems = [
+    { key: "downtown", tag: "Commute", data: am.amenities.downtown },
+    { key: "cinema", tag: "Film", data: am.amenities.cinema },
+    { key: "theatre", tag: "Stage", data: am.amenities.theatre },
+    { key: "restaurants", tag: "Food", data: am.amenities.restaurants },
+    { key: "barsCool", tag: "Nightlife", data: am.amenities.barsCool },
+    { key: "schools", tag: "Schools", data: am.amenities.schools }
+  ] %}
+  <div class="amenity-grid" aria-label="Walk and transit times to key Toronto amenities">
+    {% for item in amenityItems %}
+      <article class="amenity-tile amenity-tile--{{ item.key }}">
+        <header class="amenity-tile-head">
+          <h5>{{ item.data.label }}</h5>
+          <span class="amenity-tag">{{ item.tag }}</span>
+        </header>
+        <p class="amenity-primary">{{ item.data.primary }}</p>
+        <p class="amenity-detail">{{ item.data.detail }}</p>
+      </article>
+    {% endfor %}
+  </div>
+
+  {# --- 4. Metric Sq m + Floor Plan Note --- #}
+  <div class="size-metric-strip">
+    <div class="size-metric-block">
+      <span class="size-metric-label">Metric Size &amp; MLS Bracket</span>
+      <p class="size-metric-headline">{{ am.sqftWithSqm }}</p>
+      <p class="size-metric-note">{{ am.sqftNote }}</p>
+    </div>
+    <div class="size-metric-block size-metric-block--plan">
+      <div class="floorplan-head">
+        <span class="size-metric-label">Floor Plan</span>
+        {% if am.hasFloorPlan %}
+          <span class="floorplan-pill is-included">Included · Photo #{{ am.floorPlanPhotoIndex }}</span>
+        {% else %}
+          <span class="floorplan-pill is-missing">Not in MLS</span>
+        {% endif %}
+      </div>
+      <p class="size-metric-note">{{ am.floorPlanNote }}</p>
+      <a class="methodology-anchor" href="#amenity-methodology">Why MLS uses sq ft ranges &amp; scoring rubric ↓</a>
+    </div>
+  </div>
+</section>
+{% endif %}
