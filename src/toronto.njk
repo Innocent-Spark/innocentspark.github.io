@@ -6,12 +6,12 @@ bodyClass: "toronto-page"
 robots: "noindex, nofollow, noarchive"
 externalStyles:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
-  - /assets/toronto/broker.css?v=broker-tabs-2
+  - /assets/toronto/broker.css?v=ranked-3
   - /assets/toronto/amenities.css?v=1
   - /assets/toronto/broker-review.css?v=1
 pageScripts:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
-  - /assets/toronto/broker.js?v=broker-tabs-2
+  - /assets/toronto/broker.js?v=ranked-3
 ---
 
 <header class="toronto-hero">
@@ -101,8 +101,10 @@ pageScripts:
         </div>
         <div class="broker-map-controls">
           <div class="map-legend" aria-label="Map legend">
-            <span><i class="legend-dot is-featured"></i> Featured lease</span>
-            <span><i class="legend-dot is-comp"></i> Recently leased</span>
+            <span><i class="legend-dot is-top"></i> Top Picks (#1–#4)</span>
+            <span><i class="legend-dot is-contender"></i> Contenders (#5–#7)</span>
+            <span><i class="legend-dot is-mixed"></i> Mixed (#8–#10)</span>
+            <span><i class="legend-dot is-pass"></i> Pass (#11–#13)</span>
             <span><i class="legend-line"></i> TTC Line 2</span>
           </div>
           <div class="map-focus-group" role="group" aria-label="Map zoom region">
@@ -126,41 +128,32 @@ pageScripts:
 
     <div class="listings-toolbar">
       <div class="listings-toolbar-copy">
-        <p class="kicker"><span></span> Shortlist &amp; comparables</p>
-        <h2>Open a home to inspect photos &amp; transit</h2>
+        <p class="kicker"><span></span> Ranked #1–#13 · By Personal Preference</p>
+        <h2>Ranked by how much we like them</h2>
       </div>
-      <div class="listing-filters" role="group" aria-label="Filter broker listings">
-        <button type="button" class="is-selected" data-filter="all">All {{ torontoListings.stats.total }}</button>
-        <button type="button" data-filter="featured">Featured ({{ torontoListings.stats.featured }})</button>
-        <button type="button" data-filter="available">Available Now ({{ torontoListings.stats.available }})</button>
-        <button type="button" data-filter="comp">Leased Comps ({{ torontoListings.stats.comps }})</button>
-        <button type="button" data-filter="near-subway">≤ 15 min Subway ({{ torontoListings.stats.nearSubway }})</button>
-      </div>
-    </div>
-
-    {# --- Featured Current Leases --- #}
-    <div class="listing-group" data-group-section="featured">
-      <div class="group-divider">
-        <h3>Featured Current Leases</h3>
-        <p>Five homes selected by Samantha Lloyd on Nov 26, 2026 to gauge space, style, and asking rents ($5,500–$7,800/mo).</p>
-      </div>
-
-      <div class="listing-stack">
-        {% for home in torontoListings.featured %}
-          {% include "listing-card.njk" %}
-        {% endfor %}
+      <div class="listings-controls">
+        <div class="listing-filters" role="group" aria-label="Filter broker listings">
+          <button type="button" class="is-selected" data-filter="all">All {{ torontoListings.stats.total }}</button>
+          <button type="button" data-filter="top">Top Picks ({{ torontoListings.stats.topPicks }})</button>
+          <button type="button" data-filter="available">Available Now ({{ torontoListings.stats.available }})</button>
+          <button type="button" data-filter="featured">Featured ({{ torontoListings.stats.featured }})</button>
+          <button type="button" data-filter="comp">Leased Comps ({{ torontoListings.stats.comps }})</button>
+          <button type="button" data-filter="near-subway">≤ 15 min Subway ({{ torontoListings.stats.nearSubway }})</button>
+        </div>
+        <div class="listing-sort" role="group" aria-label="Sort listings">
+          <span class="sort-label">Sort:</span>
+          <button type="button" class="is-selected" data-sort="rank">My Ranking</button>
+          <button type="button" data-sort="price">Price ↑</button>
+          <button type="button" data-sort="score">Location Score</button>
+          <button type="button" data-sort="subway">Subway Walk ↑</button>
+        </div>
       </div>
     </div>
 
-    {# --- Recently Leased Comparables --- #}
-    <div class="listing-group" data-group-section="comp">
-      <div class="group-divider">
-        <h3>Recently Leased Comparables</h3>
-        <p>Eight homes that actually leased in Swansea, Roncesvalles, and Riverdale/Leslieville ($3,300–$5,500/mo) — showing real market clearing prices vs. asking.</p>
-      </div>
-
-      <div class="listing-stack">
-        {% for home in torontoListings.comps %}
+    {# --- Unified Ranked Listing Stack (#1 -> #13) --- #}
+    <div class="listing-group" data-group-section="all">
+      <div id="ranked-listing-stack" class="listing-stack">
+        {% for home in torontoListings.all %}
           {% include "listing-card.njk" %}
         {% endfor %}
       </div>

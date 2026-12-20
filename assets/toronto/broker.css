@@ -318,6 +318,10 @@
 
 .legend-dot.is-featured { background: var(--rust); }
 .legend-dot.is-comp { background: var(--sage); }
+.legend-dot.is-top { background: #1f7a4c; border-color: #f0d096; }
+.legend-dot.is-contender { background: var(--rust); }
+.legend-dot.is-mixed { background: #b58035; }
+.legend-dot.is-pass { background: #7b8580; }
 
 .legend-line {
   width: 16px;
@@ -414,6 +418,31 @@
 .broker-marker.is-featured { background: var(--rust); }
 .broker-marker.is-featured.is-unavailable { background: #8f6c5a; opacity: .88; }
 .broker-marker.is-comp { background: var(--sage); width: 29px; height: 29px; font-size: 11px; }
+.broker-marker.is-verdict-top {
+  width: 36px;
+  height: 36px;
+  border: 2.5px solid #f0d096;
+  background: #1f7a4c;
+  font-size: 13px;
+}
+.broker-marker.is-verdict-contender {
+  width: 33px;
+  height: 33px;
+  background: var(--rust);
+}
+.broker-marker.is-verdict-mixed {
+  width: 30px;
+  height: 30px;
+  background: #b58035;
+  font-size: 11.5px;
+}
+.broker-marker.is-verdict-pass {
+  width: 28px;
+  height: 28px;
+  background: #7b8580;
+  opacity: .88;
+  font-size: 11px;
+}
 .broker-marker.is-active {
   transform: scale(1.22);
   box-shadow: 0 0 0 4px rgba(213, 159, 85, .55), 0 8px 22px rgba(20, 36, 29, .45);
@@ -539,10 +568,57 @@
   letter-spacing: -.04em;
 }
 
+.listings-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
 .listing-filters {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+.listing-sort {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.sort-label {
+  margin-right: 2px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.listing-sort button {
+  padding: 6px 11px;
+  border: 1px solid #d1ccc0;
+  border-radius: 3px;
+  color: var(--muted);
+  background: transparent;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all .15s ease;
+}
+
+.listing-sort button:hover {
+  border-color: var(--green-deep);
+  color: var(--ink);
+}
+
+.listing-sort button.is-selected {
+  border-color: var(--rust);
+  color: #fff;
+  background: var(--rust);
 }
 
 .listing-filters button {
@@ -686,6 +762,29 @@
 
 .listing-code-badge.is-featured { background: var(--rust); }
 .listing-code-badge.is-comp { background: var(--sage); }
+.listing-code-badge.is-verdict-top { background: #1f7a4c; border-color: #f0d096; }
+.listing-code-badge.is-verdict-contender { background: var(--rust); }
+.listing-code-badge.is-verdict-mixed { background: #b58035; }
+.listing-code-badge.is-verdict-pass { background: #7b8580; }
+
+.listing-my-take {
+  display: block;
+  margin-top: 11px;
+  color: var(--green-deep);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.listing-my-take strong {
+  color: var(--rust);
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-right: 6px;
+}
 
 .listing-photo-badge {
   position: absolute;

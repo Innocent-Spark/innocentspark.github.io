@@ -178,7 +178,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       }).addTo(brokerMap);
 
       if (hoverHint) {
-        hoverHint.textContent = `${home.code} · ${home.address} (${home.priceFormatted}) — ${home.subway.walkLabel} to ${home.subway.station} Stn (~${home.subway.bikeMin} min bike)`;
+        hoverHint.textContent = `#${home.rank} · ${home.address} (${home.priceFormatted} · ${home.verdict}) — ${home.subway.walkLabel} to ${home.subway.station} Stn (~${home.subway.bikeMin} min bike)`;
       }
     }
 
@@ -202,7 +202,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           ${thumb}
           <div class="broker-popup-body">
             <div class="broker-popup-meta">
-              <span>${home.code} · ${home.neighborhood}</span>
+              <span>#${home.rank} · ${home.verdict}</span>
               <span>${statusText}</span>
             </div>
             <h3 class="broker-popup-title">${home.address}</h3>
@@ -239,14 +239,18 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
 
     listingsData.all.forEach((home) => {
-      const extraClass =
-        home.group === "featured"
-          ? `is-featured${home.statusKey === "unavailable" ? " is-unavailable" : ""}`
-          : "is-comp";
-      const size = home.group === "featured" ? 34 : 29;
+      const verdictClass = `is-verdict-${home.verdictKey || "mixed"}`;
+      const size =
+        home.verdictKey === "top"
+          ? 36
+          : home.verdictKey === "contender"
+          ? 33
+          : home.verdictKey === "mixed"
+          ? 30
+          : 28;
       const icon = L.divIcon({
         className: "broker-marker-wrap",
-        html: `<span class="broker-marker ${extraClass}">${home.code}</span>`,
+        html: `<span class="broker-marker ${verdictClass}">${home.rank}</span>`,
         iconSize: [size, size],
         iconAnchor: [size / 2, size / 2],
       });
@@ -254,7 +258,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const [mLat, mLon] = displayCoords.get(home.id) || [home.lat, home.lon];
       const marker = L.marker([mLat, mLon], {
         icon,
-        zIndexOffset: home.group === "featured" ? 500 : 200,
+        zIndexOffset: 1000 - home.rank * 30,
       }).addTo(brokerMap);
 
       marker.bindPopup(buildPopupHtml(home), {
@@ -327,6 +331,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     function matchesFilter(home, filter) {
       if (filter === "all") return true;
+      if (filter === "top") return home.verdictKey === "top";
       if (filter === "featured") return home.group === "featured";
       if (filter === "available") return home.statusKey === "available";
       if (filter === "comp") return home.group === "comp";
@@ -361,6 +366,27 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     filterButtons.forEach((btn) => {
       btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
+    });
+
+    // Live sort buttons (My Ranking, Price, Location Score, Subway Walk)
+    const sortButtons = Array.from(document.querySelectorAll(".listing-sort button"));
+    const stackEl = document.getElementById("ranked-listing-stack");
+
+    function applySort(mode) {
+      if (!stackEl) return;
+      sortButtons.forEach((b) => b.classList.toggle("is-selected", b.dataset.sort === mode));
+      const cards = Array.from(stackEl.querySelectorAll(".listing-card"));
+      cards.sort((a, b) => {
+        if (mode === "price") return Number(a.dataset.price) - Number(b.dataset.price);
+        if (mode === "score") return Number(b.dataset.score) - Number(a.dataset.score);
+        if (mode === "subway") return Number(a.dataset.walkMin) - Number(b.dataset.walkMin);
+        return Number(a.dataset.rank) - Number(b.dataset.rank);
+      });
+      cards.forEach((c) => stackEl.appendChild(c));
+    }
+
+    sortButtons.forEach((btn) => {
+      btn.addEventListener("click", () => applySort(btn.dataset.sort));
     });
 
     // Hovering a listing card highlights its marker and traces its subway line

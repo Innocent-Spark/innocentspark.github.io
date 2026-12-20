@@ -2,10 +2,14 @@
 {% set fb = torontoFeedback.byId[home.id] %}
 <details
   id="home-{{ home.slug }}"
-  class="listing-card is-{{ home.group }} status-{{ home.statusKey }}"
+  class="listing-card is-{{ home.group }} status-{{ home.statusKey }} verdict-{{ home.verdictKey }}"
   data-listing-id="{{ home.id }}"
   data-group="{{ home.group }}"
   data-status="{{ home.statusKey }}"
+  data-verdict="{{ home.verdictKey }}"
+  data-rank="{{ home.rank }}"
+  data-price="{{ home.price }}"
+  data-score="{{ am.score if am else 0 }}"
   data-walk-min="{{ home.subway.walkMin }}"
   data-lat="{{ home.lat }}"
   data-lon="{{ home.lon }}"
@@ -21,7 +25,7 @@
           loading="lazy"
         >
       {% endif %}
-      <span class="listing-code-badge is-{{ home.group }}">{{ home.code }}</span>
+      <span class="listing-code-badge is-verdict-{{ home.verdictKey }}">#{{ home.rank }}</span>
       <span class="listing-photo-badge">{{ home.photos | length }} photos</span>
     </span>
 
@@ -32,6 +36,7 @@
           {% if fb %}
             <em class="verdict-pill is-{{ fb.verdictKey }}">{{ fb.verdict }}</em>
           {% endif %}
+          <em class="source-pill is-{{ home.group }}">{% if home.group == "featured" %}Featured{% else %}Leased Comp{% endif %}</em>
           {% if home.statusKey == "available" %}
             <em class="status-pill is-available">Available</em>
           {% elif home.statusKey == "unavailable" %}
@@ -75,6 +80,10 @@
         <span class="spec-chip">{% if am %}{{ am.sqftWithSqm }}{% else %}{{ home.sqft }}{% endif %}</span>
         <span class="spec-chip">{{ home.parking }}</span>
       </span>
+
+      {% if fb and fb.headline %}
+        <span class="listing-my-take"><strong>My take:</strong> {{ fb.headline }}</span>
+      {% endif %}
 
       <span class="listing-overview">{{ home.brokerNote }}</span>
 
