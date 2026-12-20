@@ -20,7 +20,7 @@
         >
       {% endif %}
       <span class="listing-code-badge is-{{ home.group }}">{{ home.code }}</span>
-      <span class="listing-photo-badge">{{ home.photos | length }} / {{ home.totalPhotoCount }} photos</span>
+      <span class="listing-photo-badge">{{ home.photos | length }} photos</span>
     </span>
 
     <span class="listing-main">
@@ -98,7 +98,7 @@
     {% if home.photos | length > 0 %}
       <div class="listing-gallery-header">
         <h4>Photo tour</h4>
-        <span>Showing {{ home.photos | length }} curated shots of {{ home.totalPhotoCount }} on MLS — click any photo to enlarge</span>
+        <span>All {{ home.photos | length }} MLS photos — click any photo to enlarge</span>
       </div>
       <div class="listing-photo-grid" data-gallery-id="{{ home.id }}">
         {% for photo in home.photos %}
