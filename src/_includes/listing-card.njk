@@ -1,0 +1,133 @@
+<details
+  id="home-{{ home.slug }}"
+  class="listing-card is-{{ home.group }} status-{{ home.statusKey }}"
+  data-listing-id="{{ home.id }}"
+  data-group="{{ home.group }}"
+  data-status="{{ home.statusKey }}"
+  data-walk-min="{{ home.subway.walkMin }}"
+  data-lat="{{ home.lat }}"
+  data-lon="{{ home.lon }}"
+>
+  <summary class="listing-summary">
+    <span class="listing-thumb-wrap">
+      {% if home.coverPhoto %}
+        <img
+          src="{{ home.coverPhoto }}"
+          alt="{{ home.address }} exterior"
+          width="{{ home.photos[0].width }}"
+          height="{{ home.photos[0].height }}"
+          loading="lazy"
+        >
+      {% endif %}
+      <span class="listing-code-badge is-{{ home.group }}">{{ home.code }}</span>
+      <span class="listing-photo-badge">{{ home.photos | length }} / {{ home.totalPhotoCount }} photos</span>
+    </span>
+
+    <span class="listing-main">
+      <span class="listing-eyebrow-row">
+        <span class="listing-neighbourhood">{{ home.neighborhood }} · {{ home.areaSide }}</span>
+        <span class="listing-pills">
+          {% if home.statusKey == "available" %}
+            <em class="status-pill is-available">Available</em>
+          {% elif home.statusKey == "unavailable" %}
+            <em class="status-pill is-unavailable">Unavailable</em>
+          {% else %}
+            <em class="status-pill is-leased">Leased{% if home.leasedDate %} · {{ home.leasedDate }}{% endif %}</em>
+          {% endif %}
+          {% if home.furnished %}
+            <em class="status-pill is-furnished">Furnished</em>
+          {% endif %}
+          {% if not home.northOfGerrard %}
+            <em class="status-pill is-boundary">South of Gerrard</em>
+          {% endif %}
+        </span>
+      </span>
+
+      <span class="listing-title-row">
+        <span class="listing-address">{{ home.address }}</span>
+        <span class="listing-price-block">
+          <strong class="listing-price">{{ home.priceFormatted }}</strong>
+          {% if home.priceDelta %}
+            <small class="listing-delta">{{ home.priceDelta }}</small>
+          {% endif %}
+        </span>
+      </span>
+
+      <span class="listing-facts-strip">
+        <span class="subway-pill is-{{ home.subway.tier }}">
+          <strong>{{ home.subway.walkMin }} min</strong> to {{ home.subway.station }} Stn ({{ home.subway.line }}) · ~{{ home.subway.bikeMin }} min bike
+        </span>
+        <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
+        <span class="spec-chip">{{ home.sqft }}</span>
+        <span class="spec-chip">{{ home.parking }}</span>
+      </span>
+
+      <span class="listing-overview">{{ home.brokerNote }}</span>
+
+      <span class="open-label">
+        <span>Open photos &amp; full brief</span>
+        <i aria-hidden="true"></i>
+      </span>
+    </span>
+  </summary>
+
+  <div class="listing-expanded">
+    <div class="facts-grid">
+      <div class="fact-box fact-box--transit">
+        <h4>Subway &amp; Transit</h4>
+        <p class="fact-headline">{{ home.subway.station }} Station · {{ home.subway.walkLabel }}</p>
+        <p>{{ home.subway.transitNote }}</p>
+      </div>
+      <div class="fact-box">
+        <h4>Size &amp; Structure</h4>
+        <p class="fact-headline">{{ home.beds }} bed · {{ home.baths }} bath · {{ home.sqft }}</p>
+        <p>{{ home.propertyType }}{% if home.lotSize != "Not stated" %} · Lot {{ home.lotSize }}{% endif %}{% if home.fronting %} · Fronts {{ home.fronting }}{% endif %}.</p>
+      </div>
+      <div class="fact-box">
+        <h4>Garage, Basement &amp; Bikes</h4>
+        <p class="fact-headline">{{ home.parking }} · Basement: {{ home.basement }}</p>
+        <p>{{ home.workshopNote }}</p>
+      </div>
+      <div class="fact-box">
+        <h4>Lease &amp; Practicals</h4>
+        <p class="fact-headline">{{ home.furnishedLabel }} · {{ home.utilities }}</p>
+        <p>Laundry: {{ home.laundry }}{% if home.heating %} · Heat: {{ home.heating }}{% endif %} · MLS #{{ home.mls }}{% if home.daysOnMarket %} ({{ home.daysOnMarket }} DOM){% endif %}.</p>
+      </div>
+    </div>
+
+    {% if home.photos | length > 0 %}
+      <div class="listing-gallery-header">
+        <h4>Photo tour</h4>
+        <span>Showing {{ home.photos | length }} curated shots of {{ home.totalPhotoCount }} on MLS — click any photo to enlarge</span>
+      </div>
+      <div class="listing-photo-grid" data-gallery-id="{{ home.id }}">
+        {% for photo in home.photos %}
+          <button
+            class="listing-photo-btn"
+            type="button"
+            data-gallery="{{ home.id }}"
+            data-index="{{ loop.index0 }}"
+            data-full="{{ photo.src }}"
+            data-alt="{{ home.address }} — photo {{ loop.index }} of {{ home.photos | length }}"
+          >
+            <img src="{{ photo.src }}" alt="{{ home.address }} photo {{ loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+            <span class="photo-index">{{ loop.index }}</span>
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% if home.remarks %}
+      <blockquote class="listing-remarks">
+        <span class="remarks-label">MLS listing notes</span>
+        {{ home.remarks }}
+      </blockquote>
+    {% endif %}
+
+    <div class="listing-actions">
+      <a class="action-btn is-primary" href="{{ home.sharingUrl }}" target="_blank" rel="noopener">Open full MLS sheet on Realm ({{ home.totalPhotoCount }} photos) ↗</a>
+      <a class="action-btn" href="{{ home.mapsUrl }}" target="_blank" rel="noopener">Google Maps ↗</a>
+      <button class="action-btn js-focus-on-map" type="button" data-listing-id="{{ home.id }}">Show on map ↑</button>
+    </div>
+  </div>
+</details>
