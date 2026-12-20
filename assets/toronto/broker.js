@@ -553,8 +553,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const photo = photos[activeGalleryIndex];
     lightboxImage.src = photo.src;
     lightboxImage.alt = `${activeGallery.address} — photo ${activeGalleryIndex + 1} of ${photos.length}`;
-    lightboxLabel.textContent = `Photo ${activeGalleryIndex + 1} of ${photos.length} · ${activeGallery.neighborhood}`;
-    lightboxCoordinates.textContent = `${activeGallery.address} (${activeGallery.priceFormatted})`;
+    lightboxLabel.textContent = `#${activeGallery.rank} · Photo ${activeGalleryIndex + 1} of ${photos.length} · ${activeGallery.neighborhood}`;
+    lightboxCoordinates.textContent = `${activeGallery.address} · ${activeGallery.priceFormatted} · ${activeGallery.beds} bd · ${activeGallery.baths} ba · ${activeGallery.furnishedLabel}`;
     lightboxSub.textContent = `${activeGallery.subway.walkLabel} to ${activeGallery.subway.station} Stn`;
     prevBtn.hidden = photos.length <= 1;
     nextBtn.hidden = photos.length <= 1;

@@ -1,55 +1,49 @@
-// Structured broker review commentary from Joseph's walkthrough of all 13 listings
+// Structured broker review commentary from Joseph & Rano's walkthrough of all 13 listings
 module.exports = {
   "updatedAt": "December 20, 2026",
-  "introNote": "Reactions to the November 26 Realm update (5 featured leases + 8 recently leased comparables). Reviewing the leased comps sharpened our sense of value, garden priorities, and where the West End vs. East End trade-offs land.",
+  "introNote": "Joint reactions from Joseph and Rano to the November 26 Realm update (5 featured leases + 8 recently leased comparables). Reviewing the comps together sharpened our target budget, made furnished homes a stronger plus, and confirmed how strongly the West End fits what we want.",
   "summaryThemes": [
     {
-      "id": "no-bike-storage",
-      "tag": "Brief Update",
-      "shift": "Relaxed",
-      "shiftTone": "positive",
-      "title": "Indoor bike storage is no longer needed",
-      "detail": "The bike can stay outside, so indoor bike storage or a garage solely for bikes is no longer a requirement. A basement or shed that works as a workshop is still a nice bonus."
+      "tag": "Furnishing",
+      "shift": "Strong Plus",
+      "shiftTone": "preferred",
+      "title": "Furnished saves a major headache with a newborn",
+      "detail": "Buying a full house of furniture from scratch right after arriving with a new baby feels daunting. Furnished options (like 82 Ellis Park Rd) stand out strongly — we are still open to unfurnished for the right home, especially with strong character and value."
     },
     {
-      "id": "budget-sweet-spot",
       "tag": "Budget Lens",
       "shift": "Refined",
-      "shiftTone": "gold",
-      "title": "Strong value emerging at $3,500–$5,500/mo",
-      "detail": "Seeing recently leased comps at $3,300–$5,500 (e.g., 210 Pearson at $3,650, 82 Ellis Park at $4,750, 15 Willard Gdns at $5,400) makes $6.5k–$7.8k asking rents much harder to justify unless a home is truly exceptional."
+      "shiftTone": "refined",
+      "title": "Strong value emerging at $3,650–$5,500/mo",
+      "detail": "Seeing recently leased homes at $3,300–$5,500 (82 Ellis Park at $4,750 furnished, 15 Willard Gdns at $5,400, 210 Pearson at $3,650, 4 Runnymede at $3,895) makes $6.5k–$7.8k unfurnished rents hard to justify unless a home is truly exceptional."
     },
     {
-      "id": "planted-garden",
       "tag": "Outdoor Space",
       "shift": "Must-Have",
-      "shiftTone": "positive",
-      "title": "Real planted garden over concrete or decking",
-      "detail": "Looking for genuine greenery and soil rather than wall-to-wall concrete (35 Runnymede) or all-decking yards (79 Badgerow). Upper duplexes with no garden access (6 Prust) are an immediate pass."
+      "shiftTone": "must",
+      "title": "Real planted garden over concrete, garages, or decking",
+      "detail": "Looking for genuine greenery and soil rather than concrete-and-garage yards (35 Runnymede) or wall-to-wall decking (79 Badgerow). Upper duplexes without garden access (6 Prust) are an immediate pass."
     },
     {
-      "id": "transit-clarity",
-      "tag": "Transit Trade-off",
-      "shift": "Clarify",
-      "shiftTone": "gold",
-      "title": "Subway proximity vs. streetcar practicality",
-      "detail": "Used to a ~5-min subway walk, so 20+ min feels far (High Park-Swansea's 8–10 min walks stand out). Open to streetcar corridors like Roncy or Leslieville, and would appreciate clarity on daily transit to amenities and the office."
+      "tag": "Brief Update",
+      "shift": "Relaxed",
+      "shiftTone": "relaxed",
+      "title": "Indoor bike storage is no longer needed",
+      "detail": "Joseph's bike can stay outside, so indoor bike storage or a garage solely for bikes is no longer a requirement. A usable basement or shed for woodworking remains a great bonus."
     },
     {
-      "id": "character-flooring",
-      "tag": "Interiors & Street",
-      "shift": "Preference",
-      "shiftTone": "neutral",
-      "title": "Warm wood floors & character over drywall boxes",
-      "detail": "Sensitive to flooring and finishes: strongly prefer warm hardwood and original character over dated floors, stark 'American drywall' renos (235 Victor), or newer cookie-cutter streetscapes (66 West)."
+      "tag": "Transit",
+      "shift": "Key Filter",
+      "shiftTone": "clarify",
+      "title": "10-min subway walk stands out; doorstep streetcar works too",
+      "detail": "Swansea/High Park's 8–10 minute walks to Line 2 resonated strongly for both of us. For Roncesvalles or Leslieville, a 20–26 minute walk to the subway is fine only if streetcar access is right nearby."
     },
     {
-      "id": "listing-materials",
       "tag": "Listing Clarity",
       "shift": "Request",
-      "shiftTone": "neutral",
-      "title": "Floor plans help a lot; dislike heavy AI staging",
-      "detail": "Having a floor plan on 15 Willard Gdns made evaluating the space effortless (really missed it on 35 Runnymede). Heavy AI virtual staging (especially 89 Fern Ave) makes rooms harder to read honestly."
+      "shiftTone": "request",
+      "title": "Floor plans & clear garden photos help; less AI staging",
+      "detail": "Having a floor plan (15 Willard Gdns) made judging the house from abroad effortless; missing one (35 Runnymede) made the layout and backyard hard to read. Heavy AI staging makes rooms harder to evaluate."
     }
   ],
   "verdictGroups": [
@@ -61,8 +55,8 @@ module.exports = {
       "description": "Benchmark homes that best align with character, planted garden, and value — the clearest template for our March 2027 search.",
       "listingIds": [
         "TREB-W14118464",
-        "TREB-W13860968",
         "TREB-W14104526",
+        "TREB-W13860968",
         "TREB-W14131972"
       ]
     },
@@ -108,7 +102,7 @@ module.exports = {
       "verdict": "Top Pick",
       "verdictKey": "top",
       "headline": "Current benchmark home — lovely garden, character & basement",
-      "commentary": "Really like this one — it stayed my benchmark while reviewing every other home, and I want to share the link with Rano. The garden looks really cool, having a basement is a plus, and the house has genuine character. Main watch-outs are the distance to the subway and all the AI staging.",
+      "commentary": "Favourite of the active listings: lovely planted garden, warm character, and a usable basement at $5,500/mo. Main trade-offs are being unfurnished (buying everything from scratch is a hurdle), heavy AI staging in the photos, and the 24-minute walk to Dundas West Station (though the Roncesvalles streetcar helps).",
       "pros": [
         "Lovely, genuinely planted back garden with real charm",
         "Warm character throughout plus usable basement space",
@@ -119,94 +113,94 @@ module.exports = {
         "Heavy AI virtual staging throughout makes rooms harder to judge honestly",
         "Brief note: indoor bike storage isn't needed — bike can stay outside"
       ],
-      "brokerAction": "Keep as our West End style & garden benchmark; confirm day-to-day streetcar convenience from Fern Ave and flag similar non-AI-staged listings.",
+      "brokerAction": "Strongest active benchmark for style, garden, and basement — please flag similar Roncesvalles/West End homes (ideally without heavy AI staging, and furnished if available).",
       "rank": 1
     },
     "TREB-W13860968": {
       "verdict": "Top Pick · Would Take",
       "verdictKey": "top",
-      "headline": "“I would take this one” — lush greenery, 9 min to Jane & floor plan included",
-      "commentary": "I would happily take this one. Nine minutes to Jane Station, trails and lush greenery right nearby — completely speaking my language. Unique cul-de-sac feel, spacious interior, and I really appreciated having a floor plan in the listing.",
+      "rank": 3,
+      "headline": "“I would take this one” — lush greenery, 9 min to Jane, basement & floor plan",
+      "commentary": "Both of us liked this one a lot. Nine minutes to Jane Station, trails and greenery right nearby, a nice basement, garage, and unique cul-de-sac — plus having a floor plan made it much easier to picture living there. Slightly older feel inside, and unfurnished means buying furniture, but we would still have happily taken it.",
       "pros": [
-        "9-min walk to Jane Station (Line 2) — right in our preferred transit zone",
-        "High Park trails, lush greenery, and quiet cul-de-sac setting",
-        "Spacious layout with a helpful floor plan included in the listing"
+        "9-minute walk to Jane Station with High Park trails and greenery nearby",
+        "Usable basement, garage, and generous layout with a floor plan included",
+        "Quiet, private cul-de-sac setting at $5,400/mo"
       ],
       "cons": [
-        "High Park-Swansea is farther from the office (an acceptable trade-off for this setting)",
-        "Exposed-brick fireplace reads slightly quirky / less European in style",
-        "Leased $450 over asking ($5,400 vs. $4,950) — shows competitive demand"
+        "Unfurnished (would require furnishing the whole house from scratch)",
+        "Slightly older interior/fireplace styling, though totally workable"
       ],
-      "brokerAction": "Top template for our March 2027 search — alert us immediately to comparable High Park-Swansea homes and include floor plans whenever available.",
-      "rank": 2
+      "brokerAction": "Top unfurnished benchmark — please flag similar green Swansea/High Park homes with basements and floor plans in January."
     },
     "TREB-W14104526": {
-      "verdict": "Top Pick (Comp)",
+      "verdict": "Top Pick · Rano's #1",
       "verdictKey": "top",
-      "headline": "Standout value right beside High Park — 10 min to Runnymede",
-      "commentary": "Beautiful entryway and garden, very nice kitchen, garage, 10 minutes to Runnymede Station, and right next to High Park. Once you factor in the $4,750/mo leased price, this moves straight into top-contender territory.",
+      "rank": 2,
+      "headline": "Rano’s favourite overall — furnished, 10 min to subway, High Park & $4,750",
+      "commentary": "Rano’s #1 favourite of the whole batch, and right at the top for both of us: furnished at a great price ($4,750), a 10-minute walk to Runnymede Station, beautiful entryway and garden, lovely kitchen, and a garage. Compact inside, but hard to beat on total value.",
       "pros": [
-        "Beautiful entryway, planted garden, and very nice kitchen",
-        "10-min walk to Runnymede Station, steps from High Park, plus garage",
-        "Compelling value at $4,750/mo relative to $6.5k–$7.8k featured asks"
+        "Furnished option — huge practical advantage for a March move with a baby",
+        "10-minute walk to Runnymede Station with High Park right at the doorstep",
+        "Beautiful entryway, landscaped garden, lovely kitchen, and attached garage",
+        "Standout overall value at $4,750/mo (even after leasing $250 over ask in 5 days)"
       ],
       "cons": [
-        "Interior footprint reads a bit compact in photos",
-        "Leased $250 over asking in just 5 days — well-priced homes move fast"
+        "Interior feels more compact than larger 4-bedroom options",
+        "Only 1 bathroom listed — would want to double-check bathroom layout on similar comps"
       ],
-      "brokerAction": "Great calibration point for West End value under $5k; good reminder that we'll need to move quickly when strong High Park listings appear.",
-      "rank": 3
+      "brokerAction": "Primary template for both of us — please prioritize similar West End / High Park homes (especially furnished or move-in-ready) in the $4.5k–$5.5k range."
     },
     "TREB-W14131972": {
       "verdict": "Top Pick (Comp)",
       "verdictKey": "top",
-      "headline": "Right up there with 89 Fern Ave — remarkable value at $3,650/mo",
-      "commentary": "Top house — definitely right up there with 89 Fern Ave. Love the garden and overall feel, and it's crazy that it leased for $3,650/mo. Only real question is daily transit given the walk to the subway.",
+      "rank": 4,
+      "headline": "Loved the house, garden & Roncy strip — extraordinary value at $3,650",
+      "commentary": "Both of us liked this one — great character house, lovely garden, close to Roncesvalles cafés/shops with streetcars right nearby, and remarkable value at $3,650/mo. Fewer bedrooms, unfurnished, and a 24-minute walk to the subway keep it slightly behind 82 Ellis Park for Rano.",
       "pros": [
-        "Character and garden appeal right alongside 89 Fern Ave",
-        "Extraordinary value at $3,650/mo — resets expectations on what budget can buy",
-        "Sought-after Roncesvalles / High Park-Swansea pocket"
+        "Lovely fenced garden and warm restored character home",
+        "Steps to Roncesvalles shops and streetcar; spacious feel",
+        "Exceptional value at $3,650/mo"
       ],
       "cons": [
-        "24-min walk to Dundas West Station isn't close to the subway",
-        "Would want clarity on streetcar practicality and walkability to daily amenities"
+        "24-minute walk to Dundas West Station (relies on streetcar)",
+        "Unfurnished and fewer bedrooms (2+1 beds, 1 bath)"
       ],
-      "brokerAction": "Shows we shouldn't set our price floor too high — include well-kept $3.5k–$4.8k Roncy/Swansea rentals and help map out streetcar commutes.",
-      "rank": 4
+      "brokerAction": "Strong Roncesvalles value benchmark — worth flagging similar character homes with gardens and doorstep streetcar access."
     },
     "TREB-W14198412": {
-      "verdict": "Contender",
+      "verdict": "Contender · Split Take",
       "verdictKey": "contender",
-      "headline": "Great 8-min subway walk & wood floors, but concrete yard & higher rent",
-      "commentary": "Really like the 8-minute walk to Runnymede Station, the nice flooring, and the open-plan kitchen area. The backyard is just okay with too much concrete (manageable, though not ideal), and it's hard to understand the layout without a floor plan at $6,800/mo.",
+      "rank": 6,
+      "headline": "Great 8-min subway & polished interior (Rano liked it); pricey & concrete/garage yard",
+      "commentary": "Split reaction: Rano liked the polished, newly renovated interior and open kitchen, while Joseph felt it was a bit overly polished ('too fancy') at nearly double the rent of 4 Runnymede ($6,800 unfurnished). For both of us, the backyard felt dominated by concrete and the garage rather than a real garden, and the layout was hard to read without a floor plan.",
       "pros": [
-        "8-min walk to Runnymede Station — closest subway access among active listings",
-        "Warm wood flooring and appealing open-plan kitchen area",
-        "Currently available in High Park-Swansea"
+        "8-minute walk to Runnymede Station and ~5 min to Rennie Park / High Park",
+        "Open-plan kitchen, nice flooring, and renovated interior Rano liked",
+        "Lowered 8' basement and detached garage"
       ],
       "cons": [
-        "Back garden has too much concrete and not enough planting (manageable, not ideal)",
-        "No floor plan in the listing makes room layout harder to picture",
-        "$6,800/mo feels steep alongside $4.7k–$5.5k West End comps"
+        "Backyard reads more like concrete + garage than a planted garden",
+        "High rent ($6,800/mo) while still unfurnished — almost double nearby comps",
+        "No floor plan in MLS, making the layout and outdoor area hard to picture"
       ],
-      "brokerAction": "Worth keeping as a subway-first reference point; request floor plans on similar listings and prioritize softer, planted backyards.",
-      "rank": 6
+      "brokerAction": "Good location and layout direction, but we'd rather put budget toward a warmer home with a real garden (or furnished) than pay $6,800 for a glossy unfurnished reno."
     },
     "TREB-W13661398": {
       "verdict": "Strong Contender (Comp)",
       "verdictKey": "contender",
-      "headline": "Workshop-ready basement, landscaped garden & 9-min subway at $3,895",
-      "commentary": "Initially looked tiny, though looking more closely it feels like the layout could actually work. The basement looks great for a workshop, the landscaped garden is lovely and interesting, and 9 minutes to Runnymede at $3,895/mo is strong value.",
+      "rank": 5,
+      "headline": "Compact but workable — great workshop basement, lovely garden & 9 min to subway",
+      "commentary": "Both of us felt this smaller Swansea home could work well: cool basement space suited for a workshop, nicely landscaped and well-kept garden, 9-minute walk to Runnymede Station, and strong value at $3,895/mo.",
       "pros": [
-        "Great basement space that could work really well as a workshop",
-        "Lovely, interesting landscaped garden with real greenery",
-        "9-min walk to Runnymede Station and strong value at $3,895/mo"
+        "Workshop-ready basement with walk-out access",
+        "Small but genuinely well-kept, landscaped garden",
+        "9-minute walk to Runnymede Station and strong value ($3,895/mo)"
       ],
       "cons": [
-        "Small overall footprint — looked tiny at first glance, though likely workable"
+        "Smaller footprint (700–1,100 sq ft / 2 beds) and unfurnished"
       ],
-      "brokerAction": "Don't automatically filter out smaller homes if they offer a planted garden, workshop-capable basement, and ≤10-min subway walk.",
-      "rank": 5
+      "brokerAction": "Confirms we're open to well-designed ~1,000 sq ft homes when the garden, basement, and subway proximity all line up."
     },
     "TREB-E14138164": {
       "verdict": "Contender (Comp)",

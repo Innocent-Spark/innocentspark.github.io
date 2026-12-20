@@ -169,6 +169,7 @@
                       <span class="spec-chip">{{ am.nearestStreetcar.route }} · {{ am.nearestStreetcar.walkMin }} min walk</span>
                     {% endif %}
                     <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
+                    <span class="spec-chip">{{ home.furnishedLabel }}</span>
                     <span class="spec-chip">{% if am %}{{ am.sqftWithSqm }}{% else %}{{ home.sqft }}{% endif %}</span>
                     {% if home.basement %}
                       <span class="spec-chip">Basement: {{ home.basement }}</span>

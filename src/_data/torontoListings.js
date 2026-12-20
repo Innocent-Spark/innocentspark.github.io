@@ -15,8 +15,8 @@ module.exports = {
     "brief": [
       "March 2027 move",
       "$3,650–$5,500 sweet spot",
+      "Furnished a big plus (open to both)",
       "Planted garden (no concrete)",
-      "Subway or doorstep streetcar",
       "Swansea, Roncy & Riverdale",
       "Workshop basement · bike outside"
     ]
@@ -596,7 +596,7 @@ module.exports = {
       ],
       "rank": 6,
       "verdictKey": "contender",
-      "verdict": "Contender"
+      "verdict": "Contender · Split Take"
     },
     {
       "id": "TREB-E13837200",
@@ -1251,8 +1251,168 @@ module.exports = {
   ],
   "comps": [
     {
-      "id": "TREB-W13860968",
+      "id": "TREB-W14104526",
       "code": "2",
+      "slug": "82-ellis-park-rd",
+      "group": "comp",
+      "mls": "W14104526",
+      "address": "82 Ellis Park Rd",
+      "postalCode": "M6S 2V5",
+      "neighborhood": "High Park-Swansea",
+      "areaSide": "West End",
+      "northOfGerrard": true,
+      "price": 4750,
+      "priceFormatted": "$4,750/mo",
+      "originalPrice": 4500,
+      "priceDelta": "+$250 over ask ($4,500)",
+      "status": "Leased",
+      "statusKey": "leased",
+      "leasedDate": "Oct 26, 2026",
+      "daysOnMarket": 5,
+      "beds": "3",
+      "baths": "1",
+      "sqft": "1100-1500 sq ft",
+      "propertyType": "Detached · Bungalow",
+      "furnished": true,
+      "furnishedLabel": "Furnished",
+      "utilities": "Hydro & gas included",
+      "lotSize": "45 x 115 Feet",
+      "fronting": "West",
+      "parking": "3 spaces (1 attached garage + 2 drive)",
+      "garageType": "Attached",
+      "basement": "Unfinished / Sep Entrance",
+      "laundry": "In Basement",
+      "heating": "Radiant, Water",
+      "subway": {
+        "station": "Runnymede",
+        "line": "Line 2",
+        "lat": 43.6517,
+        "lon": -79.4759,
+        "walkMin": 10,
+        "walkMeters": 766,
+        "walkLabel": "10 min walk (766 m)",
+        "bikeMin": 3,
+        "tier": "close",
+        "transitNote": "10 min walk (770 m) to Runnymede Stn (Line 2) with High Park literally at the doorstep."
+      },
+      "brokerNote": "Furnished/unfurnished 3-bed detached bungalow directly overlooking Grenadier Pond in High Park with attached garage, utilities included, and a wide 45 × 115 ft lot; leased $250 over ask in 5 days.",
+      "workshopNote": "Attached 1-car garage + spacious unfinished basement with separate entrance — rare workshop potential.",
+      "remarks": "Nestled along the picturesque banks of Grenadier Pond in High Park, this renovated home offers a rare opportunity to enjoy spectacular views and an exceptional natural setting. Featuring 3 bedrooms, an inviting open-concept kitchen, living and dining area, and a spacious open basement offering excellent potential, this home combines comfortable living with an enviable location. A private drive and lovely west-facing yard complete the offering.",
+      "lat": 43.649761,
+      "lon": -79.471519,
+      "sharingUrl": "https://app.realmmlp.ca/shared/XKYJwm3YGlhXEobp961Q/bjZR9rNMnjUVq7wgO6A1ieW1oXlRLMsn8oAjyNBYcAKpMgy5yqIapR93kLQaF9Q5jB7knquR9qG1PGRrIyZAG1pQWyH5kWZ4ZjkZFMnDGzG1nGieAKqEy16WtnNemGB89OCeaenKk",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=82+Ellis+Park+Rd+Toronto+ON",
+      "totalPhotoCount": 20,
+      "coverPhoto": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
+      "photos": [
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
+          "width": 800,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/02.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/03.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/04.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/05.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/06.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/07.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/08.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/09.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/10.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/11.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/12.webp",
+          "width": 400,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/13.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/14.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/15.webp",
+          "width": 400,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/16.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/17.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/18.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/19.webp",
+          "width": 400,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/20.webp",
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "rank": 2,
+      "verdictKey": "top",
+      "verdict": "Top Pick · Rano's #1"
+    },
+    {
+      "id": "TREB-W13860968",
+      "code": "3",
       "slug": "15-willard-gdns",
       "group": "comp",
       "mls": "W13860968",
@@ -1436,169 +1596,9 @@ module.exports = {
           "height": 600
         }
       ],
-      "rank": 2,
-      "verdictKey": "top",
-      "verdict": "Top Pick · Would Take"
-    },
-    {
-      "id": "TREB-W14104526",
-      "code": "3",
-      "slug": "82-ellis-park-rd",
-      "group": "comp",
-      "mls": "W14104526",
-      "address": "82 Ellis Park Rd",
-      "postalCode": "M6S 2V5",
-      "neighborhood": "High Park-Swansea",
-      "areaSide": "West End",
-      "northOfGerrard": true,
-      "price": 4750,
-      "priceFormatted": "$4,750/mo",
-      "originalPrice": 4500,
-      "priceDelta": "+$250 over ask ($4,500)",
-      "status": "Leased",
-      "statusKey": "leased",
-      "leasedDate": "Oct 26, 2026",
-      "daysOnMarket": 5,
-      "beds": "3",
-      "baths": "1",
-      "sqft": "1100-1500 sq ft",
-      "propertyType": "Detached · Bungalow",
-      "furnished": true,
-      "furnishedLabel": "Furnished",
-      "utilities": "Hydro & gas included",
-      "lotSize": "45 x 115 Feet",
-      "fronting": "West",
-      "parking": "3 spaces (1 attached garage + 2 drive)",
-      "garageType": "Attached",
-      "basement": "Unfinished / Sep Entrance",
-      "laundry": "In Basement",
-      "heating": "Radiant, Water",
-      "subway": {
-        "station": "Runnymede",
-        "line": "Line 2",
-        "lat": 43.6517,
-        "lon": -79.4759,
-        "walkMin": 10,
-        "walkMeters": 766,
-        "walkLabel": "10 min walk (766 m)",
-        "bikeMin": 3,
-        "tier": "close",
-        "transitNote": "10 min walk (770 m) to Runnymede Stn (Line 2) with High Park literally at the doorstep."
-      },
-      "brokerNote": "Furnished/unfurnished 3-bed detached bungalow directly overlooking Grenadier Pond in High Park with attached garage, utilities included, and a wide 45 × 115 ft lot; leased $250 over ask in 5 days.",
-      "workshopNote": "Attached 1-car garage + spacious unfinished basement with separate entrance — rare workshop potential.",
-      "remarks": "Nestled along the picturesque banks of Grenadier Pond in High Park, this renovated home offers a rare opportunity to enjoy spectacular views and an exceptional natural setting. Featuring 3 bedrooms, an inviting open-concept kitchen, living and dining area, and a spacious open basement offering excellent potential, this home combines comfortable living with an enviable location. A private drive and lovely west-facing yard complete the offering.",
-      "lat": 43.649761,
-      "lon": -79.471519,
-      "sharingUrl": "https://app.realmmlp.ca/shared/XKYJwm3YGlhXEobp961Q/bjZR9rNMnjUVq7wgO6A1ieW1oXlRLMsn8oAjyNBYcAKpMgy5yqIapR93kLQaF9Q5jB7knquR9qG1PGRrIyZAG1pQWyH5kWZ4ZjkZFMnDGzG1nGieAKqEy16WtnNemGB89OCeaenKk",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=82+Ellis+Park+Rd+Toronto+ON",
-      "totalPhotoCount": 20,
-      "coverPhoto": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
-      "photos": [
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
-          "width": 800,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/02.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/03.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/04.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/05.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/06.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/07.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/08.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/09.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/10.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/11.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/12.webp",
-          "width": 400,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/13.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/14.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/15.webp",
-          "width": 400,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/16.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/17.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/18.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/19.webp",
-          "width": 400,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/20.webp",
-          "width": 900,
-          "height": 600
-        }
-      ],
       "rank": 3,
       "verdictKey": "top",
-      "verdict": "Top Pick (Comp)"
+      "verdict": "Top Pick · Would Take"
     },
     {
       "id": "TREB-W14131972",
@@ -3223,8 +3223,168 @@ module.exports = {
       "verdict": "Top Pick"
     },
     {
-      "id": "TREB-W13860968",
+      "id": "TREB-W14104526",
       "code": "2",
+      "slug": "82-ellis-park-rd",
+      "group": "comp",
+      "mls": "W14104526",
+      "address": "82 Ellis Park Rd",
+      "postalCode": "M6S 2V5",
+      "neighborhood": "High Park-Swansea",
+      "areaSide": "West End",
+      "northOfGerrard": true,
+      "price": 4750,
+      "priceFormatted": "$4,750/mo",
+      "originalPrice": 4500,
+      "priceDelta": "+$250 over ask ($4,500)",
+      "status": "Leased",
+      "statusKey": "leased",
+      "leasedDate": "Oct 26, 2026",
+      "daysOnMarket": 5,
+      "beds": "3",
+      "baths": "1",
+      "sqft": "1100-1500 sq ft",
+      "propertyType": "Detached · Bungalow",
+      "furnished": true,
+      "furnishedLabel": "Furnished",
+      "utilities": "Hydro & gas included",
+      "lotSize": "45 x 115 Feet",
+      "fronting": "West",
+      "parking": "3 spaces (1 attached garage + 2 drive)",
+      "garageType": "Attached",
+      "basement": "Unfinished / Sep Entrance",
+      "laundry": "In Basement",
+      "heating": "Radiant, Water",
+      "subway": {
+        "station": "Runnymede",
+        "line": "Line 2",
+        "lat": 43.6517,
+        "lon": -79.4759,
+        "walkMin": 10,
+        "walkMeters": 766,
+        "walkLabel": "10 min walk (766 m)",
+        "bikeMin": 3,
+        "tier": "close",
+        "transitNote": "10 min walk (770 m) to Runnymede Stn (Line 2) with High Park literally at the doorstep."
+      },
+      "brokerNote": "Furnished/unfurnished 3-bed detached bungalow directly overlooking Grenadier Pond in High Park with attached garage, utilities included, and a wide 45 × 115 ft lot; leased $250 over ask in 5 days.",
+      "workshopNote": "Attached 1-car garage + spacious unfinished basement with separate entrance — rare workshop potential.",
+      "remarks": "Nestled along the picturesque banks of Grenadier Pond in High Park, this renovated home offers a rare opportunity to enjoy spectacular views and an exceptional natural setting. Featuring 3 bedrooms, an inviting open-concept kitchen, living and dining area, and a spacious open basement offering excellent potential, this home combines comfortable living with an enviable location. A private drive and lovely west-facing yard complete the offering.",
+      "lat": 43.649761,
+      "lon": -79.471519,
+      "sharingUrl": "https://app.realmmlp.ca/shared/XKYJwm3YGlhXEobp961Q/bjZR9rNMnjUVq7wgO6A1ieW1oXlRLMsn8oAjyNBYcAKpMgy5yqIapR93kLQaF9Q5jB7knquR9qG1PGRrIyZAG1pQWyH5kWZ4ZjkZFMnDGzG1nGieAKqEy16WtnNemGB89OCeaenKk",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=82+Ellis+Park+Rd+Toronto+ON",
+      "totalPhotoCount": 20,
+      "coverPhoto": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
+      "photos": [
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
+          "width": 800,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/02.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/03.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/04.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/05.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/06.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/07.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/08.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/09.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/10.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/11.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/12.webp",
+          "width": 400,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/13.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/14.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/15.webp",
+          "width": 400,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/16.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/17.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/18.webp",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/19.webp",
+          "width": 400,
+          "height": 600
+        },
+        {
+          "src": "/assets/toronto/listings/82-ellis-park-rd/20.webp",
+          "width": 900,
+          "height": 600
+        }
+      ],
+      "rank": 2,
+      "verdictKey": "top",
+      "verdict": "Top Pick · Rano's #1"
+    },
+    {
+      "id": "TREB-W13860968",
+      "code": "3",
       "slug": "15-willard-gdns",
       "group": "comp",
       "mls": "W13860968",
@@ -3408,169 +3568,9 @@ module.exports = {
           "height": 600
         }
       ],
-      "rank": 2,
-      "verdictKey": "top",
-      "verdict": "Top Pick · Would Take"
-    },
-    {
-      "id": "TREB-W14104526",
-      "code": "3",
-      "slug": "82-ellis-park-rd",
-      "group": "comp",
-      "mls": "W14104526",
-      "address": "82 Ellis Park Rd",
-      "postalCode": "M6S 2V5",
-      "neighborhood": "High Park-Swansea",
-      "areaSide": "West End",
-      "northOfGerrard": true,
-      "price": 4750,
-      "priceFormatted": "$4,750/mo",
-      "originalPrice": 4500,
-      "priceDelta": "+$250 over ask ($4,500)",
-      "status": "Leased",
-      "statusKey": "leased",
-      "leasedDate": "Oct 26, 2026",
-      "daysOnMarket": 5,
-      "beds": "3",
-      "baths": "1",
-      "sqft": "1100-1500 sq ft",
-      "propertyType": "Detached · Bungalow",
-      "furnished": true,
-      "furnishedLabel": "Furnished",
-      "utilities": "Hydro & gas included",
-      "lotSize": "45 x 115 Feet",
-      "fronting": "West",
-      "parking": "3 spaces (1 attached garage + 2 drive)",
-      "garageType": "Attached",
-      "basement": "Unfinished / Sep Entrance",
-      "laundry": "In Basement",
-      "heating": "Radiant, Water",
-      "subway": {
-        "station": "Runnymede",
-        "line": "Line 2",
-        "lat": 43.6517,
-        "lon": -79.4759,
-        "walkMin": 10,
-        "walkMeters": 766,
-        "walkLabel": "10 min walk (766 m)",
-        "bikeMin": 3,
-        "tier": "close",
-        "transitNote": "10 min walk (770 m) to Runnymede Stn (Line 2) with High Park literally at the doorstep."
-      },
-      "brokerNote": "Furnished/unfurnished 3-bed detached bungalow directly overlooking Grenadier Pond in High Park with attached garage, utilities included, and a wide 45 × 115 ft lot; leased $250 over ask in 5 days.",
-      "workshopNote": "Attached 1-car garage + spacious unfinished basement with separate entrance — rare workshop potential.",
-      "remarks": "Nestled along the picturesque banks of Grenadier Pond in High Park, this renovated home offers a rare opportunity to enjoy spectacular views and an exceptional natural setting. Featuring 3 bedrooms, an inviting open-concept kitchen, living and dining area, and a spacious open basement offering excellent potential, this home combines comfortable living with an enviable location. A private drive and lovely west-facing yard complete the offering.",
-      "lat": 43.649761,
-      "lon": -79.471519,
-      "sharingUrl": "https://app.realmmlp.ca/shared/XKYJwm3YGlhXEobp961Q/bjZR9rNMnjUVq7wgO6A1ieW1oXlRLMsn8oAjyNBYcAKpMgy5yqIapR93kLQaF9Q5jB7knquR9qG1PGRrIyZAG1pQWyH5kWZ4ZjkZFMnDGzG1nGieAKqEy16WtnNemGB89OCeaenKk",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=82+Ellis+Park+Rd+Toronto+ON",
-      "totalPhotoCount": 20,
-      "coverPhoto": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
-      "photos": [
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/01.webp",
-          "width": 800,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/02.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/03.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/04.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/05.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/06.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/07.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/08.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/09.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/10.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/11.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/12.webp",
-          "width": 400,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/13.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/14.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/15.webp",
-          "width": 400,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/16.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/17.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/18.webp",
-          "width": 900,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/19.webp",
-          "width": 400,
-          "height": 600
-        },
-        {
-          "src": "/assets/toronto/listings/82-ellis-park-rd/20.webp",
-          "width": 900,
-          "height": 600
-        }
-      ],
       "rank": 3,
       "verdictKey": "top",
-      "verdict": "Top Pick (Comp)"
+      "verdict": "Top Pick · Would Take"
     },
     {
       "id": "TREB-W14131972",
@@ -4200,7 +4200,7 @@ module.exports = {
       ],
       "rank": 6,
       "verdictKey": "contender",
-      "verdict": "Contender"
+      "verdict": "Contender · Split Take"
     },
     {
       "id": "TREB-E14138164",
