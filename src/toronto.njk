@@ -9,9 +9,11 @@ externalStyles:
   - /assets/toronto/broker.css?v=ranked-3
   - /assets/toronto/amenities.css?v=1
   - /assets/toronto/broker-review.css?v=1
+  - /assets/toronto/self-serve.css?v=1
 pageScripts:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
-  - /assets/toronto/broker.js?v=ranked-3
+  - /assets/toronto/broker.js?v=self-serve-1
+  - /assets/toronto/self-serve.js?v=1
 ---
 
 <header class="toronto-hero">
@@ -54,6 +56,18 @@ pageScripts:
       >
         <span class="tab-title">Broker Listings</span>
         <span class="tab-badge">{{ torontoListings.stats.total }}</span>
+      </button>
+      <button
+        id="tab-self-serve"
+        class="toronto-tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-self-serve"
+        data-tab="self-serve"
+      >
+        <span class="tab-title">Self-serve</span>
+        <span class="tab-badge">{{ torontoSelfServe.homes | length }}</span>
       </button>
       <button
         id="tab-review"
@@ -172,6 +186,18 @@ pageScripts:
     </footer>
   </section>
 
+  {# ==================== TAB: SELF-SERVE ==================== #}
+  <section
+    id="panel-self-serve"
+    class="tab-panel"
+    role="tabpanel"
+    aria-labelledby="tab-self-serve"
+    data-panel="self-serve"
+    hidden
+  >
+    {% include "self-serve-tab.njk" %}
+  </section>
+
   {# ==================== TAB 2: BROKER VIEW / MY REVIEW ==================== #}
   <section
     id="panel-review"
@@ -278,6 +304,10 @@ pageScripts:
 
 <script id="toronto-listings-data" type="application/json">
 {{ torontoListings | dump | safe }}
+</script>
+
+<script id="toronto-self-serve-data" type="application/json">
+{{ torontoSelfServe | dump | safe }}
 </script>
 
 <dialog id="toronto-lightbox" class="lightbox">

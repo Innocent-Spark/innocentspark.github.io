@@ -1,0 +1,70 @@
+/* Self-serve tab. Photo-led cards; tokens come from broker.css */
+.ss-intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 56px; align-items: end; padding: 40px 0 28px; }
+.ss-intro h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(32px, 4vw, 48px); font-weight: 400; letter-spacing: -.03em; line-height: 1.05; }
+.ss-lede { max-width: 62ch; margin: 14px 0 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
+.ss-funnel { display: flex; gap: 26px; align-items: flex-start; margin: 0; }
+.toronto-tab .tab-title { white-space: nowrap; }
+.ss-funnel div { display: flex; flex-direction: column-reverse; }
+.ss-funnel dd { margin: 0; font-family: Georgia, serif; font-size: 30px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.ss-funnel dt { max-width: 11ch; color: var(--muted); font-size: 12px; line-height: 1.35; }
+.ss-brief { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding: 24px 0 30px; border-top: 1px solid var(--line); }
+.ss-brief h3, .ss-cols h4 { margin: 0 0 8px; font-size: 14px; font-weight: 700; }
+.ss-brief ul, .ss-cols ul { margin: 0; padding-left: 18px; }
+.ss-brief li, .ss-brief p, .ss-cols li, .ss-cols p { margin: 0 0 5px; color: #46534d; font-size: 14px; line-height: 1.55; }
+.ss-map { height: 380px; border: 1px solid var(--line); }
+.ss-toolbar { margin-top: 36px; }
+.ss-stack { display: grid; gap: 44px; margin-top: 24px; }
+.ss-card { display: grid; gap: 20px; padding-bottom: 40px; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
+.ss-photos { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: repeat(2, 200px); gap: 6px; }
+.ss-photo { position: relative; width: 100%; height: 100%; min-width: 0; aspect-ratio: auto; margin: 0; padding: 0; overflow: hidden; border: 0; border-radius: 3px; background: #dcd8cd; cursor: zoom-in; }
+.ss-photo:first-child { grid-row: 1 / span 2; }
+.ss-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ss-photo:focus-visible, .ss-vote button:focus-visible, .ss-misses summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.ss-photo-label, .ss-photo-more { position: absolute; bottom: 8px; padding: 4px 8px; border-radius: 3px; background: rgba(18, 32, 26, .82); color: #fff; font-size: 12px; font-weight: 600; }
+.ss-photo-label { left: 8px; } .ss-photo-more { right: 8px; }
+.ss-body { display: grid; gap: 14px; }
+.ss-head { display: flex; gap: 14px; align-items: flex-start; }
+.ss-rank.listing-code-badge { position: static; flex: none; background: var(--green-deep); border-color: transparent; }
+.ss-title { flex: 1; min-width: 0; }
+.ss-title h3 { margin: 0; font-family: Georgia, serif; font-size: 27px; font-weight: 400; letter-spacing: -.02em; line-height: 1.15; }
+.ss-title p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.ss-price { font-family: Georgia, serif; font-size: 24px; font-weight: 400; white-space: nowrap; }
+.ss-price small { display: block; color: var(--muted); font: 13px/1.4 Inter, ui-sans-serif, sans-serif; text-align: right; }
+.ss-transit { margin: 0; color: #46534d; font-size: 14px; }
+.ss-oneline { max-width: 72ch; margin: 0; font-size: 17px; line-height: 1.5; }
+.ss-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.ss-garden { margin-left: 6px; padding: 2px 7px; border-radius: 3px; font-size: 12px; font-style: normal; font-weight: 600; }
+.ss-garden.is-seen { background: #d9e8dc; color: #1c5236; }
+.ss-garden.is-partial { background: #f3e4c6; color: #6d4a10; }
+.ss-garden.is-unseen { background: #e6e2d8; color: #4d5550; }
+.ss-foot { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
+.ss-links.listing-actions { margin: 0; padding: 0; border: 0; }
+.ss-vote { display: flex; }
+.ss-vote button { min-width: 74px; min-height: 42px; padding: 0 16px; border: 1px solid #b9b5a9; background: var(--cream); color: var(--ink); font: 600 14px/1 inherit; font-family: inherit; cursor: pointer; }
+.ss-vote button + button { border-left: 0; }
+.ss-vote button:first-child { border-radius: 3px 0 0 3px; } .ss-vote button:last-child { border-radius: 0 3px 3px 0; }
+.ss-vote button:hover { background: #ece8dc; }
+.ss-vote [data-vote="yes"][aria-pressed="true"] { background: #1f7a4c; color: #fff; }
+.ss-vote [data-vote="maybe"][aria-pressed="true"] { background: #8a5d17; color: #fff; }
+.ss-vote [data-vote="no"][aria-pressed="true"] { background: #59625d; color: #fff; }
+.ss-card.is-no .ss-photos, .ss-card.is-no .ss-cols { opacity: .45; }
+.ss-credit { margin: 0; color: var(--muted); font-size: 12px; }
+.ss-empty { padding: 32px 0; color: var(--muted); }
+.ss-share { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; margin: 40px 0 24px; }
+.ss-share h3 { margin: 0 0 4px; font-size: 18px; } .ss-share p { max-width: 62ch; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.ss-share textarea { width: 100%; min-height: 150px; padding: 12px; border: 1px solid var(--line); font: 14px/1.5 inherit; font-family: inherit; }
+.ss-share button { cursor: pointer; }
+.ss-misses { padding: 18px 0; border-top: 1px solid var(--line); }
+.ss-misses summary { cursor: pointer; font-weight: 650; }
+.ss-misses ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 36px; margin: 18px 0 0; padding: 0; list-style: none; }
+.ss-misses li { font-size: 14px; } .ss-misses li span { color: var(--muted); } .ss-misses li p { margin: 3px 0 0; color: var(--muted); line-height: 1.5; }
+.ss-pin { display: grid; width: 30px; height: 30px; place-items: center; border: 2px solid #fff; border-radius: 50%; background: var(--green-deep); color: #fff; font: 700 13px/1 Inter, sans-serif; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.ss-pin.is-yes { background: #1f7a4c; } .ss-pin.is-maybe { background: #8a5d17; } .ss-pin.is-no { background: #8d9691; }
+@media (max-width: 860px) {
+  .ss-intro, .ss-brief, .ss-cols, .ss-misses ul { grid-template-columns: minmax(0, 1fr); }
+  .ss-intro { padding-top: 28px; } .ss-brief, .ss-cols { gap: 18px; } .ss-map { height: 300px; }
+  .ss-photos { display: flex; grid-template-rows: none; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .ss-photo { flex: 0 0 86%; height: 250px; scroll-snap-align: start; }
+  .ss-title h3 { font-size: 22px; } .ss-price { font-size: 20px; }
+}
+@media (max-width: 420px) { .ss-funnel { gap: 18px; } .ss-funnel dd { font-size: 25px; } }

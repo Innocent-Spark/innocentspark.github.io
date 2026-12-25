@@ -1,0 +1,120 @@
+{% set ss = torontoSelfServe %}
+<div class="ss-intro">
+  <div>
+    <p class="kicker"><span></span> Self-serve · Live rentals checked {{ ss.checked }}</p>
+    <h2>Homes we found ourselves</h2>
+    <p class="ss-lede">{{ ss.lede }}</p>
+  </div>
+  <dl class="ss-funnel" aria-label="How the list was narrowed">
+    {% for f in ss.funnel %}<div><dt>{{ f.label }}</dt><dd>{{ f.n }}</dd></div>{% endfor %}
+  </dl>
+</div>
+
+<div class="ss-brief">
+  <div class="ss-brief-col">
+    <h3>More of this</h3>
+    <ul>{% for x in ss.want %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+  <div class="ss-brief-col is-less">
+    <h3>Less of this</h3>
+    <ul>{% for x in ss.avoid %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+  <div class="ss-brief-col is-case">
+    <h3>Why 178 High Park Ave isn’t right</h3>
+    <p>{{ ss.highPark }}</p>
+  </div>
+</div>
+
+<div id="ss-map" class="broker-map ss-map" aria-label="Map of the self-serve homes and TTC Line 2 stations"></div>
+
+<div class="listings-toolbar ss-toolbar">
+  <div class="listings-toolbar-copy">
+    <p class="kicker"><span></span> Ranked by fit, from the photos</p>
+    <h2><span id="ss-count">{{ ss.homes | length }}</span> homes to look at</h2>
+  </div>
+  <div class="listings-controls">
+    <div class="listing-filters ss-filters" role="group" aria-label="Filter self-serve homes">
+      <button type="button" class="is-selected" data-ss-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-ss-filter="subway" aria-pressed="false">≤ 12 min to subway</button>
+      <button type="button" data-ss-filter="garden" aria-pressed="false">Garden in photos</button>
+      <button type="button" data-ss-filter="under4" aria-pressed="false">Under $4,000</button>
+      {% if ss.hasFurnished %}<button type="button" data-ss-filter="furnished" aria-pressed="false">Furnished</button>{% endif %}
+      <button type="button" data-ss-filter="liked" aria-pressed="false">Marked yes or maybe</button>
+    </div>
+  </div>
+</div>
+
+<div class="ss-stack">
+  {% for home in ss.homes %}
+  <article class="ss-card" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}" data-price="{{ home.price }}" data-walk="{{ home.subway.walkMin }}" data-garden="{{ home.garden.key }}" data-furnished="{{ home.furnishedKey }}">
+    <div class="ss-photos">
+      {% for photo in home.photos %}{% if loop.index0 < 5 %}
+      <button class="listing-photo-btn ss-photo" type="button" data-gallery="{{ home.id }}" data-index="{{ loop.index0 }}" aria-label="Open photo {{ loop.index }} of {{ home.photos | length }}, {{ home.address }}">
+        <img src="{{ photo.src }}" alt="{{ home.address }}, {{ photo.label or 'photo ' + loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+        {% if photo.label %}<span class="ss-photo-label">{{ photo.label }}</span>{% endif %}
+        {% if loop.index0 == 4 and home.photos | length > 5 %}<span class="ss-photo-more">+{{ home.photos | length - 5 }} more</span>{% endif %}
+      </button>
+      {% endif %}{% endfor %}
+    </div>
+
+    <div class="ss-body">
+      <div class="ss-head">
+        <span class="listing-code-badge ss-rank">{{ home.rank }}</span>
+        <div class="ss-title">
+          <h3>{{ home.address }}</h3>
+          <p>{{ home.neighborhood }} · {{ home.type }}</p>
+        </div>
+        <span class="ss-price">{{ home.priceFormatted }}{% if home.priceNote %}<small>{{ home.priceNote }}</small>{% endif %}</span>
+      </div>
+
+      <p class="ss-oneline">{{ home.oneLine }}</p>
+
+      <div class="listing-facts-strip">
+        <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
+        <span class="spec-chip">{{ home.sqft }}</span>
+        <span class="spec-chip">{{ home.furnishedLabel }}</span>
+        <span class="spec-chip">{{ home.available }}</span>
+      </div>
+      <p class="ss-transit">{{ home.transit }}</p>
+
+      <div class="ss-cols">
+        <div><h4>What the photos show</h4><p>{{ home.photosSay }}</p></div>
+        <div><h4>Garden <em class="ss-garden is-{{ home.garden.key }}">{{ home.garden.label }}</em></h4><p>{{ home.garden.text }}</p></div>
+        <div><h4>Check first</h4><ul>{% for w in home.watch %}<li>{{ w }}</li>{% endfor %}</ul></div>
+      </div>
+
+      <div class="ss-foot">
+        <div class="ss-vote" role="group" aria-label="Your verdict on {{ home.address }}">
+          <button type="button" data-vote="yes" aria-pressed="false">Yes</button>
+          <button type="button" data-vote="maybe" aria-pressed="false">Maybe</button>
+          <button type="button" data-vote="no" aria-pressed="false">No</button>
+        </div>
+        <div class="listing-actions ss-links">
+          <a class="action-btn is-primary" href="{{ home.listingUrl }}" target="_blank" rel="noopener">See the listing ↗</a>
+          <a class="action-btn" href="https://www.google.com/maps/search/?api=1&amp;query={{ (home.mapQuery) | urlencode }}" target="_blank" rel="noopener">Google Maps ↗</a>
+        </div>
+      </div>
+      <p class="ss-credit">{{ home.credit }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<p id="ss-empty" class="ss-empty" hidden>No homes match this filter yet. Mark a home “Yes” or “Maybe” to see it here.</p>
+
+<div class="ss-share">
+  <div>
+    <h3>Send your picks</h3>
+    <p>Your Yes, Maybe and No marks are saved in this browser only. Copy them as text to share with each other or with Samantha.</p>
+  </div>
+  <button type="button" id="ss-copy" class="action-btn is-primary">Copy my picks</button>
+  <textarea id="ss-copy-text" aria-label="Your picks as text" readonly hidden></textarea>
+</div>
+
+{% if ss.nearMisses | length %}
+<details class="ss-misses">
+  <summary>Close, but ruled out ({{ ss.nearMisses | length }})</summary>
+  <ul>{% for m in ss.nearMisses %}<li><strong>{{ m.address }}</strong> <span>{{ m.price }}</span><p>{{ m.reason }}</p></li>{% endfor %}</ul>
+</details>
+{% endif %}
+
+<footer class="broker-footer"><p>{{ ss.method }}</p></footer>

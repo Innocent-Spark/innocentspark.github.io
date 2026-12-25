@@ -21,6 +21,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (listingsData && listingsData.all) {
     listingsData.all.forEach((item) => listingsById.set(item.id, item));
   }
+  // Self-serve homes share the photo lightbox
+  const selfServeEl = document.getElementById("toronto-self-serve-data");
+  if (selfServeEl) JSON.parse(selfServeEl.textContent).homes.forEach((item) => listingsById.set(item.id, item));
 
   // ==================== TABS ====================
   const tabs = Array.from(document.querySelectorAll(".toronto-tab"));
@@ -30,7 +33,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   let brokerMap = null;
 
   function activateTab(tabName, updateHash = true) {
-    const valid = new Set(["listings", "review", "field-notes"]);
+    const valid = new Set(["listings", "self-serve", "review", "field-notes"]);
     const target = valid.has(tabName) ? tabName : "listings";
     tabs.forEach((btn) => {
       const active = btn.dataset.tab === target;
@@ -660,10 +663,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     details.open = true;
   });
 
-  // Respect initial hash (#review, #field-notes, or #home-<slug>; default is Broker Listings)
+  // Respect initial hash (#self-serve, #review, #field-notes, or #home-<slug>; default is Broker Listings)
   const initialHash = window.location.hash;
   if (initialHash === "#field-notes") {
     activateTab("field-notes", false);
+  } else if (initialHash === "#self-serve") {
+    activateTab("self-serve", false);
   } else if (initialHash === "#review") {
     activateTab("review", false);
   } else if (initialHash.startsWith("#home-")) {
