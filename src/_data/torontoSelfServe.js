@@ -6,28 +6,28 @@ module.exports = {
       "title": "Best fits",
       "text": "The ones we’d want to see first. Garden, warmth, price and location mostly line up.",
       "compact": false,
-      "count": 23
+      "count": 29
     },
     {
       "key": "landing",
       "title": "A first base",
       "text": "Furnished homes for part of the year. We could arrive with suitcases, then choose a long-term place after seeing it in person.",
       "compact": true,
-      "count": 12
+      "count": 25
     },
     {
       "key": "bends",
       "title": "Bends the rules",
       "text": "By the lake, a coach house, further out or over budget, but special enough to consider.",
       "compact": true,
-      "count": 28
+      "count": 33
     },
     {
       "key": "more",
       "title": "More to browse",
       "text": "Not a perfect match, but each has a real reason to look.",
       "compact": true,
-      "count": 30
+      "count": 46
     }
   ],
   "checked": "December 25, 2026",
@@ -39,11 +39,11 @@ module.exports = {
     },
     {
       "label": "homes judged from photos",
-      "n": "536"
+      "n": "561"
     },
     {
       "label": "to review",
-      "n": "93"
+      "n": "133"
     }
   ],
   "want": [
@@ -444,7 +444,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30607220/22-somerville-avenue-toronto-mount-dennis",
       "mapQuery": "22 Somerville Ave, Toronto",
-      "credit": "RE/MAX Hallmark Realty Ltd.",
+      "credit": "Photos: RE/MAX Hallmark Realty Ltd.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/22-somerville-ave/01.webp",
@@ -503,9 +503,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-W14162778",
+      "slug": "106-wright-ave",
+      "rank": 4,
+      "group": "best",
+      "score": 86,
+      "isNew": true,
+      "bends": "unfurnished, 20 min walk to the subway",
+      "address": "106 Wright Ave",
+      "neighborhood": "Roncesvalles",
+      "type": "Whole detached brick house",
+      "price": 5550,
+      "priceFormatted": "$5,550/mo",
+      "priceNote": "Down from $5,700 in November. Bills not mentioned, so assume extra",
+      "beds": "3+1",
+      "baths": "2",
+      "sqft": "Listed as 2,500 to 3,000, but the room sizes suggest less",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now, flexible, one-year lease",
+      "transit": "20 min walk to Dundas West (Line 2, UP Express), about 7 min to Roncesvalles Ave for the 504 streetcar",
+      "lat": 43.646309,
+      "lon": -79.445274,
+      "approx": false,
+      "subway": {
+        "station": "Dundas West",
+        "lat": 43.65665,
+        "lon": -79.45285,
+        "walkMin": 20,
+        "walkLabel": "20 min walk"
+      },
+      "oneLine": "A warm, unpolished Roncesvalles house with a planted garden and an unfinished basement, the closest thing here to 89 Fern Ave.",
+      "photosSay": "Teal front door, a closed-in brick porch with a storage bench, stained glass, old wood trim, radiators and French doors. The kitchen is plain white, and these are honest photos with no staging.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "Grass, shrubs, raised planters and a gravel seating circle under big trees, with some concrete and a separate laneway house at the far end."
+      },
+      "watch": [
+        "A separate laneway house on the same lot overlooks the garden, so ask whether the garden and driveway are shared",
+        "No central air conditioning, and no photos of the basement",
+        "Ask if they would hold it until March, as it has been listed since 9 November"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30494092/106-wright-avenue-toronto-roncesvalles",
+      "mapQuery": "106 Wright Ave, Toronto",
+      "credit": "Photos: RE/MAX Realty Enterprises Inc.",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/01.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/02.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/03.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/04.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Garden seating"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/05.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/06.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/07.webp",
+          "width": 480,
+          "height": 640,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/08.webp",
+          "width": 480,
+          "height": 640,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/106-wright-ave/09.webp",
+          "width": 480,
+          "height": 640,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14126752",
       "slug": "67-amroth-ave",
-      "rank": 4,
+      "rank": 5,
       "group": "best",
       "score": 85,
       "isNew": false,
@@ -638,7 +741,7 @@ module.exports = {
     {
       "id": "self-nesty-little-italy-cottage",
       "slug": "little-italy-cottage",
-      "rank": 5,
+      "rank": 6,
       "group": "best",
       "score": 84,
       "isNew": true,
@@ -741,7 +844,7 @@ module.exports = {
     {
       "id": "self-C14117744",
       "slug": "171-duplex-ave",
-      "rank": 6,
+      "rank": 7,
       "group": "best",
       "score": 84,
       "isNew": true,
@@ -842,9 +945,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-6710966",
+      "slug": "planted-garden-row-house-brockton-triangle",
+      "rank": 8,
+      "group": "best",
+      "score": 84,
+      "isNew": true,
+      "bends": "an Airbnb booking instead of a lease, and a little over your ideal rent",
+      "address": "Planted-garden row house, Brockton Triangle",
+      "neighborhood": "Little Portugal / Brockton Triangle",
+      "type": "Whole two-storey brick row house, furnished",
+      "price": 5935,
+      "priceFormatted": "$5,935/mo",
+      "priceNote": "Airbnb monthly total for March to June. Falls to $5,616 a month if you book a full year. Check for tax at checkout.",
+      "beds": "2",
+      "baths": "1",
+      "sqft": "Not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "March 1, 2027, open for a full year when checked",
+      "transit": "About 18 minutes on foot to Lansdowne station and about 4 to the Dundas streetcar, measured from the middle of Airbnb's approximate map area. The host says transit is a short walk.",
+      "lat": 43.64752,
+      "lon": -79.43783,
+      "approx": true,
+      "subway": {
+        "station": "Lansdowne (Line 2)",
+        "lat": 43.6591,
+        "lon": -79.4427,
+        "walkMin": 18,
+        "walkLabel": "18 min walk"
+      },
+      "oneLine": "A small, warm, furnished Victorian row house with a lush planted garden, bookable from March 1 for up to a year.",
+      "photosSay": "Ferns, lilies, hydrangea and climbers around a flagstone patio. Inside there is a dark red sofa, plenty of plants, a butcher-block kitchen, one terracotta bedroom, one small cream one and a green-tiled bathroom with a deep tub.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "Deep flower beds on both sides of a flagstone patio, fenced and private, with a covered back porch."
+      },
+      "watch": [
+        "Ask whether anyone lives in the basement, since an old guest review mentions a tenant there",
+        "Ask for an ordinary 12-month lease, and how a long Airbnb stay is protected",
+        "The second bedroom is small and just fits a double bed"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/6710966",
+      "mapQuery": "Little Portugal , Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/03.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/05.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Second bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/07.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/08.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/planted-garden-row-house-brockton-triangle/09.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-nesty-delaware-house",
       "slug": "delaware-house-bloorcourt",
-      "rank": 7,
+      "rank": 9,
       "group": "best",
       "score": 83,
       "isNew": true,
@@ -886,7 +1092,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.nesty.ca/delaware-house",
       "mapQuery": "Bloorcourt, Toronto",
-      "credit": "Nesty Inc",
+      "credit": "Photos: Nesty Inc",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/delaware-house-bloorcourt/01.webp",
@@ -945,9 +1151,215 @@ module.exports = {
       ]
     },
     {
+      "id": "self-zu-30361796",
+      "slug": "53-macgregor-ave",
+      "rank": 10,
+      "group": "best",
+      "score": 83,
+      "isNew": true,
+      "bends": "",
+      "address": "53 MacGregor Ave",
+      "neighborhood": "Bloor West Village",
+      "type": "Whole semi-detached house, rented by the owner",
+      "price": 3500,
+      "priceFormatted": "$3,500/mo",
+      "priceNote": "Plus utilities. First and last month due on signing.",
+      "beds": "3",
+      "baths": "1",
+      "sqft": "1,300 (owner's figure)",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "1 February 2027, one-year lease",
+      "transit": "12 min walk to Runnymede on Line 2 (the owner says 8). A bus from the end of the street goes there too.",
+      "lat": 43.65779,
+      "lon": -79.4809,
+      "approx": false,
+      "subway": {
+        "station": "Runnymede",
+        "lat": 43.65176,
+        "lon": -79.4759,
+        "walkMin": 12,
+        "walkLabel": "12 min walk"
+      },
+      "oneLine": "A plain old semi with a glazed front porch, a real back garden and a big rough basement, 12 minutes from Runnymede station, for $3,500.",
+      "photosSay": "Small separate rooms with a painted fireplace, a simple white kitchen, a sunroom at the back and a wood-panelled basement. The owner says the photos are not recent.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A long fenced back garden with lawn, brick-edged beds, big shrubs and a shed, with some bare patches in the grass."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "The photos are old, so ask for current ones of the garden, kitchen and basement",
+        "Unfurnished, and the owner keeps part of the basement for storage"
+      ],
+      "listingUrl": "https://www.zumper.com/address/53-macgregor-ave-toronto-on-m6s-2a1-can",
+      "mapQuery": "53 MacGregor Ave, Toronto",
+      "credit": "Photos: the listing on Zumper",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/01.webp",
+          "width": 533,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/02.webp",
+          "width": 533,
+          "height": 800,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/03.webp",
+          "width": 533,
+          "height": 800,
+          "label": "Garden and deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/05.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Sunroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/06.webp",
+          "width": 800,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/07.webp",
+          "width": 1050,
+          "height": 787,
+          "label": "Basement"
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/08.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/53-macgregor-ave/09.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-zu-30193450",
+      "slug": "11-mountview-ave",
+      "rank": 11,
+      "group": "best",
+      "score": 83,
+      "isNew": true,
+      "bends": "",
+      "address": "11 Mountview Ave",
+      "neighborhood": "High Park North",
+      "type": "Whole detached house, 2 storeys and basement",
+      "price": 4495,
+      "priceFormatted": "$4,495/mo",
+      "priceNote": "Bills extra. It was $3,995 last month, before the works were added.",
+      "beds": "3 + small sunny office",
+      "baths": "2",
+      "sqft": "About 1,500 plus basement",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "1 January 2027, 1 year lease",
+      "transit": "About 7 minutes on foot to Keele station on Line 2, then roughly 25 minutes to Spadina and King.",
+      "lat": 43.65509,
+      "lon": -79.46102,
+      "approx": false,
+      "subway": {
+        "station": "Keele (Line 2)",
+        "lat": 43.655423,
+        "lon": -79.460058,
+        "walkMin": 7,
+        "walkLabel": "7 min walk"
+      },
+      "oneLine": "A 1920s brick house with wood panelling, stained glass and a stone fireplace, 7 minutes from the subway and close to High Park.",
+      "photosSay": "French doors between small separate rooms, a plain old white kitchen, a breakfast nook with garden doors and a sunny little office. They were taken for the 2023 sale, so the furniture is gone and things may have changed.",
+      "garden": {
+        "key": "partial",
+        "label": "Partly in photos",
+        "text": "The front has lawn, old lilacs and dry-stone walls, and the back shows only through the breakfast room doors as planted terraces with trees beside a paved strip."
+      },
+      "watch": [
+        "The photos and wording come from the 2023 sale and we could not verify who is renting it out, so view it or have Samantha check before sending money",
+        "Ask for current photos of the back garden and proof that the floors, kitchen paint and worktop are finished",
+        "The ad does not mention the basement or its side door, so confirm the whole house is yours. The garage is not included"
+      ],
+      "listingUrl": "https://www.zumper.com/address/11-mountview-ave-toronto-on-m6p-2l5-can",
+      "mapQuery": "11 Mountview Ave, Toronto",
+      "credit": "Photos: the listing on Zumper",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/01.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/02.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/03.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Garden doors"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/04.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/05.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Hall"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/06.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Office"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/07.webp",
+          "width": 821,
+          "height": 662,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/08.webp",
+          "width": 821,
+          "height": 662,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/11-mountview-ave/09.webp",
+          "width": 821,
+          "height": 662,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-C14207796",
       "slug": "15-boyton-rd",
-      "rank": 8,
+      "rank": 12,
       "group": "best",
       "score": 82,
       "isNew": true,
@@ -989,7 +1401,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30542521/15-boyton-road-toronto-mount-pleasant-east",
       "mapQuery": "15 Boyton Rd, Toronto",
-      "credit": "Forest Hill Real Estate Inc. via realtor.ca",
+      "credit": "Photos: Forest Hill Real Estate Inc. via realtor.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/15-boyton-rd/01.webp",
@@ -1048,9 +1460,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-zu-65970043",
+      "slug": "255-booth-ave",
+      "rank": 13,
+      "group": "best",
+      "score": 82,
+      "isNew": true,
+      "bends": "far from the subway, relies on the Queen streetcar",
+      "address": "255 Booth Ave",
+      "neighborhood": "Leslieville, just north of Queen Street East",
+      "type": "Whole Victorian house, 2 storeys and basement",
+      "price": 3800,
+      "priceFormatted": "$3,800/mo",
+      "priceNote": "Bills extra",
+      "beds": "3",
+      "baths": "1.5",
+      "sqft": "1,100",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now, 12 months or longer preferred",
+      "transit": "About 4 minutes on foot to the Queen streetcar, then roughly 25 to 30 minutes to Spadina. The subway is a 29 minute walk.",
+      "lat": 43.66212,
+      "lon": -79.34412,
+      "approx": false,
+      "subway": {
+        "station": "Pape (Line 2)",
+        "lat": 43.6800489,
+        "lon": -79.3445666,
+        "walkMin": 29,
+        "walkLabel": "29 min walk"
+      },
+      "oneLine": "An old Victorian house with stained glass, a yellow garden room and an ivy-covered shed, for $3,800 with the streetcar round the corner.",
+      "photosSay": "Empty rooms with deep red woodwork, an arched stained-glass window facing green space, a skylit back room and a plain modern kitchen. The basement and bathrooms are not shown.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A narrow, wild back garden with soil, ivy on the fences, a big tree, a picnic table and a shed, in need of a good tidy."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "The copy on rentals.ca has been taken down, so ask first if it is still free and if they would wait until March",
+        "It is an old house, so with a small child ask about lead paint, heating and the state of the shed"
+      ],
+      "listingUrl": "https://www.zumper.com/listings/65970043/3-bedroom-leslieville-toronto-on",
+      "mapQuery": "255 Booth Ave, Toronto",
+      "credit": "Photos: the listing on Zumper",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Front room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/02.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/03.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/05.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/07.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/08.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/255-booth-ave/09.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-nesty-hph2",
       "slug": "furnished-victorian-house-high-park-and-the-junc",
-      "rank": 9,
+      "rank": 14,
       "group": "best",
       "score": 81,
       "isNew": true,
@@ -1151,9 +1666,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-nesty-delaware-home",
+      "slug": "delaware-home-dovercourt",
+      "rank": 15,
+      "group": "best",
+      "score": 81,
+      "isNew": true,
+      "bends": "no rent or date published yet",
+      "address": "Delaware Home, Dovercourt",
+      "neighborhood": "Dovercourt and Dufferin Grove",
+      "type": "Whole three-storey century house",
+      "price": 0,
+      "priceFormatted": "Rent on request",
+      "priceNote": "Ask about bills too",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "Size not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "No date given yet",
+      "transit": "In the Dovercourt and Dufferin Grove area. The exact address is not public, so ask for the walk to the subway",
+      "lat": 43.661,
+      "lon": -79.4275,
+      "approx": true,
+      "subway": {
+        "station": "Ossington",
+        "lat": 43.66243,
+        "lon": -79.42621,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A warm, furnished old family house with books, fireplaces, a child's bedroom and one of the prettiest gardens on this list.",
+      "photosSay": "Original staircase and doors, a carved fireplace, blue dining chairs, a smart grey kitchen and a child's room with a hanging chair. It looks like a home people love.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A thick lawn with ferns, shrubs and climbers round the edges, a shady tree over a stone patio, and wide wooden steps from the house."
+      },
+      "watch": [
+        "Ask first when it is free, as the agency gives no date",
+        "Ask the monthly rent for a 12-month stay, as it could be over budget",
+        "There are three floors of stairs and the third bedroom is made for a child"
+      ],
+      "listingUrl": "https://www.nesty.ca/delaware-home",
+      "mapQuery": "Dovercourt and Dufferin Grove, Toronto",
+      "credit": "Photos: Nesty Inc",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Back of house"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/07.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Child's room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-home-dovercourt/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14246378",
       "slug": "54-myrtle-ave",
-      "rank": 10,
+      "rank": 16,
       "group": "best",
       "score": 80,
       "isNew": false,
@@ -1286,7 +1904,7 @@ module.exports = {
     {
       "id": "self-W14216742",
       "slug": "36-humberside-ave-main-floor",
-      "rank": 11,
+      "rank": 17,
       "group": "best",
       "score": 80,
       "isNew": true,
@@ -1389,7 +2007,7 @@ module.exports = {
     {
       "id": "self-kj-1746996722",
       "slug": "main-floor-of-a-brick-semi-little-italy",
-      "rank": 12,
+      "rank": 18,
       "group": "best",
       "score": 80,
       "isNew": true,
@@ -1431,7 +2049,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/large-modern-2-bd-1-bth-apt-little-italy-dufferin-grove/1746996722",
       "mapQuery": "Little Italy, Toronto",
-      "credit": "Photos: owner via Kijiji",
+      "credit": "Photos: the owner, via Kijiji",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/main-floor-of-a-brick-semi-little-italy/01.webp",
@@ -1492,7 +2110,7 @@ module.exports = {
     {
       "id": "self-W14241888",
       "slug": "35-belvale-ave",
-      "rank": 13,
+      "rank": 19,
       "group": "best",
       "score": 79,
       "isNew": false,
@@ -1625,7 +2243,7 @@ module.exports = {
     {
       "id": "self-C14256422",
       "slug": "670-oriole-pkwy",
-      "rank": 14,
+      "rank": 20,
       "group": "best",
       "score": 79,
       "isNew": true,
@@ -1728,7 +2346,7 @@ module.exports = {
     {
       "id": "self-W14250632",
       "slug": "92-kennedy-ave",
-      "rank": 15,
+      "rank": 21,
       "group": "best",
       "score": 78,
       "isNew": false,
@@ -1855,7 +2473,7 @@ module.exports = {
     {
       "id": "self-C14223866",
       "slug": "409-sutherland-dr",
-      "rank": 16,
+      "rank": 22,
       "group": "best",
       "score": 78,
       "isNew": true,
@@ -1897,7 +2515,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30560208/409-sutherland-drive-toronto-leaside",
       "mapQuery": "409 Sutherland Dr, Toronto",
-      "credit": "Century 21 King's Quay Real Estate Inc.",
+      "credit": "Photos: Century 21 King's Quay Real Estate Inc.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/409-sutherland-dr/01.webp",
@@ -1958,7 +2576,7 @@ module.exports = {
     {
       "id": "self-W14211002",
       "slug": "66-burlington-st",
-      "rank": 17,
+      "rank": 23,
       "group": "best",
       "score": 78,
       "isNew": true,
@@ -2061,7 +2679,7 @@ module.exports = {
     {
       "id": "self-sh-153673",
       "slug": "corso-italia-family-home",
-      "rank": 18,
+      "rank": 24,
       "group": "best",
       "score": 77,
       "isNew": false,
@@ -2170,7 +2788,7 @@ module.exports = {
     {
       "id": "self-glouc-46",
       "slug": "furnished-bungalow-cedarvale",
-      "rank": 19,
+      "rank": 25,
       "group": "best",
       "score": 77,
       "isNew": true,
@@ -2212,7 +2830,7 @@ module.exports = {
       ],
       "listingUrl": "https://46gloucestergrove.com/",
       "mapQuery": "Cedarvale, Toronto",
-      "credit": "The owner, 46gloucestergrove.com",
+      "credit": "Photos: The owner, 46gloucestergrove.com",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-bungalow-cedarvale/01.webp",
@@ -2273,7 +2891,7 @@ module.exports = {
     {
       "id": "self-E14092856",
       "slug": "68-hastings-ave",
-      "rank": 20,
+      "rank": 26,
       "group": "best",
       "score": 76,
       "isNew": false,
@@ -2394,7 +3012,7 @@ module.exports = {
     {
       "id": "self-C14137052",
       "slug": "23-bowood-ave",
-      "rank": 21,
+      "rank": 27,
       "group": "best",
       "score": 76,
       "isNew": true,
@@ -2436,7 +3054,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30466198/23-bowood-avenue-toronto-lawrence-park-north",
       "mapQuery": "23 Bowood Ave, Toronto",
-      "credit": "RE/MAX Realtron Realty Inc. via realtor.ca",
+      "credit": "Photos: RE/MAX Realtron Realty Inc. via realtor.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/23-bowood-ave/01.webp",
@@ -2497,7 +3115,7 @@ module.exports = {
     {
       "id": "self-E13867532",
       "slug": "2-four-oaks-gate",
-      "rank": 22,
+      "rank": 28,
       "group": "best",
       "score": 74,
       "isNew": false,
@@ -2630,7 +3248,7 @@ module.exports = {
     {
       "id": "self-sh-184558",
       "slug": "st-clair-west-century-home",
-      "rank": 23,
+      "rank": 29,
       "group": "best",
       "score": 74,
       "isNew": false,
@@ -2761,9 +3379,421 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-40093047",
+      "slug": "blue-house-hillcrest-village",
+      "rank": 30,
+      "group": "landing",
+      "score": 87,
+      "isNew": true,
+      "bends": "150 nights at most, so 1 March runs to late July",
+      "address": "Blue house, Hillcrest Village",
+      "neighborhood": "St. Clair West and Oakwood",
+      "type": "Whole furnished house, the owners' own home",
+      "price": 2848,
+      "priceFormatted": "$2,848/mo",
+      "priceNote": "Airbnb's full monthly total for 15 March to 15 June. No separate bills are listed.",
+      "beds": "2 + office",
+      "baths": "1.5",
+      "sqft": "",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Open now, up to 150 nights",
+      "transit": "The host says the St. Clair streetcar is at the end of the street and the subway is about a 20 minute walk. Allow roughly 40 minutes to Spadina and King.",
+      "lat": 43.681,
+      "lon": -79.434,
+      "approx": true,
+      "subway": {
+        "station": "St. Clair West",
+        "lat": 43.684,
+        "lon": -79.4151,
+        "walkMin": 20,
+        "walkLabel": "20 min walk"
+      },
+      "oneLine": "A colourful, book-filled family house with a vegetable garden, furnished and under $3,000 a month, to land in while you look around.",
+      "photosSay": "Art on yellow walls, an archway into a sage-green kitchen with a wooden island, painted dressers and a small study. Some photos are older than others, and the furniture has changed between them.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A small fenced back garden with leafy beds, a paved corner for a table and umbrella, and a white shed."
+      },
+      "watch": [
+        "Ask if it is really free. The owners' longer-term ad on another site has been taken down",
+        "No reviews yet, so book and pay only through Airbnb",
+        "Hot water is marked as not offered, probably a slip, so ask"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/40093047",
+      "mapQuery": "St. Clair West and Oakwood, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living and dining"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/02.webp",
+          "width": 597,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/03.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Study"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Basement"
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/blue-house-hillcrest-village/09.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-ab-monarch",
+      "slug": "furnished-century-house-near-monarch-park",
+      "rank": 31,
+      "group": "landing",
+      "score": 86,
+      "isNew": true,
+      "bends": "dearer if you stay past June, no parking, advertised mainly for 1 to 3 months",
+      "address": "Furnished century house, near Monarch Park",
+      "neighborhood": "Monarch Park and Little India",
+      "type": "Whole older house",
+      "price": 5899,
+      "priceFormatted": "$5,899/mo",
+      "priceNote": "Monthly total on Airbnb for March to June, Wi-Fi included, about $6,460 a month if you stay to late September",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "Size not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Open from Mar 1 to about Sep 20, 2027",
+      "transit": "The host says a 24-hour transit route is about a minute away. The walk to the subway is not given",
+      "lat": 43.6765,
+      "lon": -79.326,
+      "approx": true,
+      "subway": {
+        "station": "Coxwell",
+        "lat": 43.684,
+        "lon": -79.323,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A warm, furnished old house with a long woodland garden full of ferns, hostas and tall trees.",
+      "photosSay": "Wooden columns divide the living and dining rooms, with shutters, a row of books under the window and a simple older kitchen. The three bedrooms are plain and light.",
+      "garden": {
+        "key": "seen",
+        "label": "Woodland garden",
+        "text": "A stone path runs through ferns and hostas to a shady seating corner, and there is a separate deck off the kitchen."
+      },
+      "watch": [
+        "A guest left early because the stairs to the front door and basement are very steep",
+        "The first 30 nights cannot be refunded once 48 hours have passed after booking",
+        "Ask the exact walk to Coxwell or Greenwood station, and for a price for a longer stay"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/1489101942472385431",
+      "mapQuery": "Monarch Park and Little India, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden path"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Front room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-century-house-near-monarch-park/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-ab-coxwell-garden",
+      "slug": "furnished-corner-house-near-coxwell-station",
+      "rank": 32,
+      "group": "landing",
+      "score": 85,
+      "isNew": true,
+      "bends": "Airbnb stay to December at the latest, mostly patio, one bedroom in the basement",
+      "address": "Furnished corner house, near Coxwell station",
+      "neighborhood": "Danforth and East York",
+      "type": "Whole brick house, the owner's own home",
+      "price": 4538,
+      "priceFormatted": "$4,538/mo",
+      "priceNote": "Monthly total on Airbnb for March to June, Wi-Fi and parking included, $4,638 a month if you stay to December",
+      "beds": "3, one in the basement",
+      "baths": "2",
+      "sqft": "Size not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Open from Mar 1 to Dec 1, 2027",
+      "transit": "About 3 to 5 min walk to Coxwell station on Line 2, going by a past guest and the host",
+      "lat": 43.6855,
+      "lon": -79.3225,
+      "approx": true,
+      "subway": {
+        "station": "Coxwell",
+        "lat": 43.684,
+        "lon": -79.323,
+        "walkMin": 5,
+        "walkLabel": "5 min walk"
+      },
+      "oneLine": "A furnished old brick house full of character, a few minutes from the subway, for $4,538 a month.",
+      "photosSay": "Leather sofa, French doors, a near-black dining room and a long galley kitchen, all with plenty of personality. Many photos are heavily filtered, so colours and light are hard to judge.",
+      "garden": {
+        "key": "partial",
+        "label": "Patio and beds",
+        "text": "The private fenced yard is mostly stone patio, edged with hostas, shrubs and trees, and there is lawn and planting at the front."
+      },
+      "watch": [
+        "The owner is thinking of selling, so get your end date in writing",
+        "The first 30 nights cannot be refunded once 48 hours have passed after booking",
+        "Ask for plain current photos, and about draughts and what stays in the basement"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/43557814",
+      "mapQuery": "Danforth and East York, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/02.webp",
+          "width": 800,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Patio"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/04.webp",
+          "width": 900,
+          "height": 786,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/05.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/07.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-corner-house-near-coxwell-station/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-ab-riverside-crib",
+      "slug": "furnished-family-house-riverside",
+      "rank": 33,
+      "group": "landing",
+      "score": 84,
+      "isNew": true,
+      "bends": "180 nights at most, a little over budget, streetcar only",
+      "address": "Furnished family house, Riverside",
+      "neighborhood": "Riverside and Leslieville",
+      "type": "Whole semi-detached brick house",
+      "price": 5888,
+      "priceFormatted": "$5,888/mo",
+      "priceNote": "Monthly total on Airbnb for March to June, bills and Wi-Fi included",
+      "beds": "3",
+      "baths": "1",
+      "sqft": "Size not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Open from Mar 1, 2027",
+      "transit": "Under 5 min walk to Queen St and its streetcar, going by a past guest. Not close to the subway",
+      "lat": 43.661,
+      "lon": -79.3475,
+      "approx": true,
+      "subway": {
+        "station": "Queen St E streetcar",
+        "lat": 43.6597,
+        "lon": -79.3475,
+        "walkMin": 5,
+        "walkLabel": "5 min walk"
+      },
+      "oneLine": "A calm, furnished family house already set up for a small child, with a lush garden and an unfinished basement.",
+      "photosSay": "A grey sofa, walnut sideboard, bookshelves and plants, with a white kitchen that opens onto the garden. The third bedroom has a cot and toys, and the rooms are a modest size.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A deck looks onto dense shrubs, ferns and mature trees, with a paved spot for a dining table, though there is only one proper photo of it."
+      },
+      "watch": [
+        "The first 30 nights cannot be refunded if you cancel after Jan 30",
+        "There is an open gas fire pit on the deck to keep off with a small child",
+        "The owners' things stay on shelves in the basement, so ask about using hand tools there"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/3031674",
+      "mapQuery": "Riverside and Leslieville, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/01.webp",
+          "width": 673,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Reading corner"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Child's room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/07.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Dining table"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/08.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-riverside/09.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-184547",
       "slug": "furnished-brick-semi-wychwood",
-      "rank": 24,
+      "rank": 34,
       "group": "landing",
       "score": 76,
       "isNew": true,
@@ -2805,7 +3835,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/184547",
       "mapQuery": "Wychwood, Toronto",
-      "credit": "Owner photos via SabbaticalHomes and Houssmax",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-brick-semi-wychwood/01.webp",
@@ -2864,9 +3894,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-980755424970469807",
+      "slug": "artist-s-house-with-vegetable-beds-the-junction",
+      "rank": 35,
+      "group": "landing",
+      "score": 75,
+      "isNew": true,
+      "bends": "120 nights at most, so you would move again by the end of June",
+      "address": "Artist's house with vegetable beds, the Junction",
+      "neighborhood": "The Junction / Junction Triangle",
+      "type": "Whole two-storey brick house, furnished",
+      "price": 4047,
+      "priceFormatted": "$4,047/mo",
+      "priceNote": "Airbnb monthly total for March to June. $3,960 a month if you stay to June 28. Parking included. Check for tax at checkout.",
+      "beds": "2",
+      "baths": "1",
+      "sqft": "Not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "March 1, 2027, open to June 28 when checked",
+      "transit": "About 20 minutes on foot to Dundas West station, measured from the middle of Airbnb's approximate map area. The listing says the West Toronto Railpath is about 5 minutes away.",
+      "lat": 43.6687,
+      "lon": -79.45902,
+      "approx": true,
+      "subway": {
+        "station": "Dundas West (Line 2, UP Express)",
+        "lat": 43.6569,
+        "lon": -79.4527,
+        "walkMin": 20,
+        "walkLabel": "20 min walk"
+      },
+      "oneLine": "A cheerful, furnished artist's house with a long back garden and vegetable beds, at a friendly price for your first few months.",
+      "photosSay": "A long garden with lawn, raised beds, a vine pergola and a rainbow-painted shed. Inside there is a navy kitchen, a pink living room wall, wide glass doors to the garden and houseplants everywhere.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A long green garden with lawn and three raised vegetable beds, plus a paved patio by the house. A blue tarp covers part of the grass in the photos."
+      },
+      "watch": [
+        "No reviews of this house yet, so book only through Airbnb and ask for a video tour before paying",
+        "The second bedroom has only a sofa bed, and sheets and towels are not provided",
+        "The host can take a few days to reply, and free cancellation lasts only 48 hours"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/980755424970469807",
+      "mapQuery": "The Junction , Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/01.webp",
+          "width": 1050,
+          "height": 702,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/03.webp",
+          "width": 1050,
+          "height": 702,
+          "label": "Vegetable beds"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/04.webp",
+          "width": 1050,
+          "height": 702,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/06.webp",
+          "width": 1050,
+          "height": 702,
+          "label": "Second bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/07.webp",
+          "width": 1050,
+          "height": 702,
+          "label": "Patio"
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/08.webp",
+          "width": 1050,
+          "height": 702,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/artist-s-house-with-vegetable-beds-the-junction/09.webp",
+          "width": 1050,
+          "height": 702,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-143334",
       "slug": "dufferin-grove-old-house",
-      "rank": 25,
+      "rank": 36,
       "group": "landing",
       "score": 74,
       "isNew": false,
@@ -2969,7 +4102,7 @@ module.exports = {
     {
       "id": "self-sh-181316",
       "slug": "furnished-house-by-the-ravine-east-york",
-      "rank": 26,
+      "rank": 37,
       "group": "landing",
       "score": 73,
       "isNew": true,
@@ -3005,13 +4138,13 @@ module.exports = {
         "text": "A deep lawn with mature trees, a planter, a bench and a small terrace outside the sunroom."
       },
       "watch": [
+        "The same house is on Airbnb at $5,627 a month, so book through the owner’s own listing at $4,700",
         "The basement is let to someone else, so ask who shares the garden and the laundry",
-        "Ask whether you could stay past September 1",
-        "An outside spiral stair and a balcony will need gates with a small child"
+        "Ask whether you could stay past September 1"
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/181316",
       "mapQuery": "East York, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-house-by-the-ravine-east-york/01.webp",
@@ -3072,7 +4205,7 @@ module.exports = {
     {
       "id": "self-sh-183752",
       "slug": "furnished-victorian-house-cabbagetown",
-      "rank": 27,
+      "rank": 38,
       "group": "landing",
       "score": 73,
       "isNew": true,
@@ -3114,7 +4247,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/183752",
       "mapQuery": "Cabbagetown, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-victorian-house-cabbagetown/01.webp",
@@ -3173,9 +4306,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-zu-15741580",
+      "slug": "furnished-house-mt-pleasant-rd-and-erskine-ave",
+      "rank": 39,
+      "group": "landing",
+      "score": 73,
+      "isNew": true,
+      "bends": "midtown, two bedrooms, monthly terms",
+      "address": "Furnished house, Mt Pleasant Rd and Erskine Ave",
+      "neighborhood": "Mount Pleasant East, near Yonge and Eglinton",
+      "type": "Whole furnished semi-detached house, rented privately",
+      "price": 4500,
+      "priceFormatted": "$4,500/mo",
+      "priceNote": "Plus gas, hydro, water and garbage.",
+      "beds": "2 plus an open den",
+      "baths": "1 plus 2 half baths",
+      "sqft": "1,200 (owner's figure)",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "1 January 2027, month by month",
+      "transit": "About 7 min walk to Mount Pleasant on Line 5, or 16 min to Eglinton on Line 1. Roughly 40 min to Spadina and King.",
+      "lat": 43.712,
+      "lon": -79.391,
+      "approx": true,
+      "subway": {
+        "station": "Mount Pleasant",
+        "lat": 43.7085,
+        "lon": -79.3901,
+        "walkMin": 7,
+        "walkLabel": "7 min walk"
+      },
+      "oneLine": "A furnished whole house with a green, fenced garden for $4,500 a month, with no fixed term, so you could try it and stay if it suits.",
+      "photosSay": "A bright, slim house with a brick fireplace, a galley kitchen looking onto a Japanese maple, and an upstairs deck. Some photos date from a 2021 sale, and the main bedroom has bold patterned wallpaper.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A long fenced garden with lawn, a winding stone path, a Japanese maple and a paved corner for a table, with a hot tub taking up part of it."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "The hot tub and the open staircase both need making safe with a small child",
+        "The main bathroom has a shower and no bath, and bills are extra"
+      ],
+      "listingUrl": "https://www.zumper.com/address/195-erskine-ave-toronto-on-m4p-1z5-can",
+      "mapQuery": "Mount Pleasant East, Toronto",
+      "credit": "Photos: the listing on Zumper",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden and hot tub"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/04.webp",
+          "width": 1008,
+          "height": 756,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/05.webp",
+          "width": 720,
+          "height": 540,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/07.webp",
+          "width": 1008,
+          "height": 756,
+          "label": "Upstairs deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/08.webp",
+          "width": 427,
+          "height": 304,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-mt-pleasant-rd-and-erskine-ave/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-42811",
       "slug": "victorian-house-ossington-and-dundas-west",
-      "rank": 28,
+      "rank": 40,
       "group": "landing",
       "score": 72,
       "isNew": true,
@@ -3217,7 +4453,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/42811",
       "mapQuery": "Ossington , Toronto",
-      "credit": "The owner, via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/victorian-house-ossington-and-dundas-west/01.webp",
@@ -3278,7 +4514,7 @@ module.exports = {
     {
       "id": "self-sh-166684",
       "slug": "furnished-house-riverdale",
-      "rank": 29,
+      "rank": 41,
       "group": "landing",
       "score": 72,
       "isNew": true,
@@ -3320,7 +4556,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/Rental/166684",
       "mapQuery": "Riverdale, Toronto",
-      "credit": "Photos: the owner via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-house-riverdale/01.webp",
@@ -3379,9 +4615,312 @@ module.exports = {
       ]
     },
     {
+      "id": "self-sh-58601",
+      "slug": "furnished-family-house-near-donlands",
+      "rank": 42,
+      "group": "landing",
+      "score": 72,
+      "isNew": true,
+      "bends": "ends in August, more bedrooms than you need",
+      "address": "Furnished family house, near Donlands",
+      "neighborhood": "The Danforth",
+      "type": "Whole detached house",
+      "price": 3000,
+      "priceFormatted": "$3,000/mo",
+      "priceNote": "From $3,000, utilities extra",
+      "beds": "4",
+      "baths": "2",
+      "sqft": "3,000 with the basement, says the owner",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "December 28, 2026 to August 10, 2027, flexible",
+      "transit": "7 to 8 min walk to both Donlands and Greenwood stations on Line 2, says the owner",
+      "lat": 43.681,
+      "lon": -79.334,
+      "approx": true,
+      "subway": {
+        "station": "Donlands",
+        "lat": 43.68085,
+        "lon": -79.33776,
+        "walkMin": 8,
+        "walkLabel": "8 min walk"
+      },
+      "oneLine": "A furnished house near the subway for $3,000, let by an academic family who say it suits children and have baby furniture.",
+      "photosSay": "A leather sofa by the fireplace, colourful rugs, a new white kitchen with an island and a small sunroom. Bedrooms are ordinary and a bit cluttered, and two are used as offices.",
+      "garden": {
+        "key": "unseen",
+        "label": "Not in photos",
+        "text": "The ad lists a garden, but the photos only give a glimpse of green and flowers through the back window."
+      },
+      "watch": [
+        "Ask for photos of the garden before anything else",
+        "The owners want at least five months, so March to August 10 just fits. Ask if they could go longer",
+        "Their car stays in the driveway, and utilities are on top of the rent"
+      ],
+      "listingUrl": "https://www.sabbaticalhomes.com/rental/58601",
+      "mapQuery": "The Danforth, Toronto",
+      "credit": "Photos: the owners, via SabbaticalHomes",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/04.webp",
+          "width": 589,
+          "height": 442,
+          "label": "Main bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Sunroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-near-donlands/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-ab-woodbine-crib",
+      "slug": "furnished-house-near-woodbine-park",
+      "rank": 43,
+      "group": "landing",
+      "score": 71,
+      "isNew": true,
+      "bends": "ends about May 25, under three months, streetcar only",
+      "address": "Furnished house, near Woodbine Park",
+      "neighborhood": "The Beach, west end",
+      "type": "Whole small house on a corner lot",
+      "price": 4499,
+      "priceFormatted": "$4,499/mo",
+      "priceNote": "Monthly total on Airbnb for March 1 to May 25, Wi-Fi and parking included",
+      "beds": "3 and a playroom",
+      "baths": "1.5",
+      "sqft": "Size not given, floor plan in photos",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Mar 1 to about May 25, 2027",
+      "transit": "About 3 min walk to the streetcar and buses, going by a past guest. Not close to the subway",
+      "lat": 43.6655,
+      "lon": -79.3115,
+      "approx": true,
+      "subway": {
+        "station": "Queen St E streetcar",
+        "lat": 43.6665,
+        "lon": -79.3125,
+        "walkMin": 3,
+        "walkLabel": "3 min walk"
+      },
+      "oneLine": "An easy, affordable first base near the beach with a cot, playroom and grassy yard while you view homes in person.",
+      "photosSay": "Simple, clean rooms with a white kitchen, leather sofas and a cot in an alcove, plus a full floor plan. It feels more like a rental than a home, and a recent guest says it looks older in person.",
+      "garden": {
+        "key": "seen",
+        "label": "Grass and trees",
+        "text": "One photo shows a proper lawn under big leafy trees with a table and chairs."
+      },
+      "watch": [
+        "Guests mention traffic and streetcar noise at night, and steep, narrow stairs",
+        "You reach the cot room by walking through the twin bedroom",
+        "The first 30 nights cannot be refunded if you cancel after Jan 30"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/21784631",
+      "mapQuery": "The Beach, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/02.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/03.webp",
+          "width": 1050,
+          "height": 751,
+          "label": "Floor plan"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/04.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Bedroom and cot"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/05.webp",
+          "width": 577,
+          "height": 800,
+          "label": "Playroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/07.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Twin room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/08.webp",
+          "width": 1050,
+          "height": 755,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-house-near-woodbine-park/09.webp",
+          "width": 1050,
+          "height": 701,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-ab-793642478857250882",
+      "slug": "garden-house-near-withrow-park",
+      "rank": 44,
+      "group": "landing",
+      "score": 68,
+      "isNew": true,
+      "bends": "three-month stay, and two bedrooms are in the basement",
+      "address": "Garden house near Withrow Park",
+      "neighborhood": "Riverdale",
+      "type": "Main and lower floors of a detached house",
+      "price": 5524,
+      "priceFormatted": "$5,524/mo",
+      "priceNote": "Airbnb's full monthly total for 1 March to 1 June. No separate bills are listed.",
+      "beds": "3 (2 downstairs)",
+      "baths": "2",
+      "sqft": "",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "1 March to about mid June",
+      "transit": "The host says Pape station is an 8 minute walk and the bus stop is 1 minute away. Allow roughly 35 minutes to Spadina and King.",
+      "lat": 43.6745,
+      "lon": -79.343,
+      "approx": true,
+      "subway": {
+        "station": "Pape",
+        "lat": 43.6799,
+        "lon": -79.345,
+        "walkMin": 8,
+        "walkLabel": "8 min walk"
+      },
+      "oneLine": "A furnished base with a lovely flower garden, 8 minutes from the subway, and eight guests who all gave it five stars.",
+      "photosSay": "Plain, homely rooms with old wooden furniture and small stained-glass windows. One bedroom opens onto the garden, and the other two are downstairs with small high windows.",
+      "garden": {
+        "key": "partial",
+        "label": "Lovely but shared",
+        "text": "Lawn, a curved brick path, flower beds and a pergola. The host's own list calls it a shared garden."
+      },
+      "watch": [
+        "Ask who shares the garden and whether someone lives upstairs",
+        "Two of the three bedrooms are below ground, down a flight of stairs",
+        "Nothing seems open past mid June, so ask about staying longer"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/793642478857250882",
+      "mapQuery": "Riverdale, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/01.webp",
+          "width": 1050,
+          "height": 791,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/02.webp",
+          "width": 603,
+          "height": 800,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/03.webp",
+          "width": 603,
+          "height": 800,
+          "label": "Garden and deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/04.webp",
+          "width": 603,
+          "height": 800,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/05.webp",
+          "width": 1050,
+          "height": 791,
+          "label": "Garden bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/06.webp",
+          "width": 603,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/07.webp",
+          "width": 603,
+          "height": 800,
+          "label": "Downstairs bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/08.webp",
+          "width": 603,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/garden-house-near-withrow-park/09.webp",
+          "width": 603,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14268196",
       "slug": "1-eastdale-ave",
-      "rank": 30,
+      "rank": 45,
       "group": "landing",
       "score": 67,
       "isNew": true,
@@ -3482,9 +5021,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-872261240629866851",
+      "slug": "skylit-house-near-jeff-healey-park",
+      "rank": 46,
+      "group": "landing",
+      "score": 67,
+      "isNew": true,
+      "bends": "far from the subway, and the price holds only until June",
+      "address": "Skylit house near Jeff Healey Park",
+      "neighborhood": "South Etobicoke",
+      "type": "Whole detached house",
+      "price": 5325,
+      "priceFormatted": "$5,325/mo",
+      "priceNote": "Airbnb monthly total for March to June. Rises to $6,569 a month if you stay to July",
+      "beds": "3, one in the basement",
+      "baths": "2",
+      "sqft": "Size not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "1 Mar to 1 Jun 2027 at this price",
+      "transit": "No subway nearby. Mimico GO is roughly 25 to 30 min on foot, so ask which bus is closest. The exact address is not published",
+      "lat": 43.63,
+      "lon": -79.49,
+      "approx": true,
+      "subway": {
+        "station": "Mimico GO",
+        "lat": 43.61643,
+        "lon": -79.49779,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A light, warm furnished house with a proper lawn, a cot and a high chair, well liked by guests and good for a first three months.",
+      "photosSay": "Pale wood, a stone fireplace, a butcher-block kitchen, a long dining table and a big bedroom under skylights. The indoor photos match recent reviews, while the outdoor ones look brightened.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A paved patio and deck lead to a large lawn with planted borders and tall trees."
+      },
+      "watch": [
+        "The hot tub has no gate or lock, and the stairs have open treads, so think this through with a small child",
+        "The third bedroom and second bathroom are in the basement",
+        "Guests say the lake is a half-hour walk, and there are security cameras outside"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/872261240629866851",
+      "mapQuery": "South Etobicoke, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Patio"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Study"
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/skylit-house-near-jeff-healey-park/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-184056",
       "slug": "garden-suite-sherwood-park",
-      "rank": 31,
+      "rank": 47,
       "group": "landing",
       "score": 65,
       "isNew": true,
@@ -3526,7 +5168,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/184056",
       "mapQuery": "Sherwood Park, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/garden-suite-sherwood-park/01.webp",
@@ -3587,7 +5229,7 @@ module.exports = {
     {
       "id": "self-sh-166095",
       "slug": "furnished-row-house-leslieville",
-      "rank": 32,
+      "rank": 48,
       "group": "landing",
       "score": 64,
       "isNew": true,
@@ -3629,7 +5271,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/166095",
       "mapQuery": "Leslieville, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-row-house-leslieville/01.webp",
@@ -3684,7 +5326,7 @@ module.exports = {
     {
       "id": "self-sh-182558",
       "slug": "family-house-oakwood-village",
-      "rank": 33,
+      "rank": 49,
       "group": "landing",
       "score": 61,
       "isNew": true,
@@ -3726,7 +5368,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/182558",
       "mapQuery": "Oakwood Village, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/family-house-oakwood-village/01.webp",
@@ -3785,9 +5427,215 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-40146547",
+      "slug": "cottage-row-house-on-a-leafy-lane-parkdale",
+      "rank": 50,
+      "group": "landing",
+      "score": 60,
+      "isNew": true,
+      "bends": "decking instead of a garden, and only open until about the end of June",
+      "address": "Cottage row house on a leafy lane, Parkdale",
+      "neighborhood": "Parkdale",
+      "type": "Whole small two-storey row house, furnished",
+      "price": 4481,
+      "priceFormatted": "$4,481/mo",
+      "priceNote": "Airbnb monthly total for March to June. $4,387 a month if you stay to June 30. Check for tax at checkout.",
+      "beds": "2",
+      "baths": "1",
+      "sqft": "Not given, compact",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "March 1, 2027, open to June 30 when checked",
+      "transit": "About 5 minutes on foot to the King streetcar, which runs along King to Spadina. Measured from the middle of Airbnb's approximate map area. The subway is too far to walk every day.",
+      "lat": 43.6357,
+      "lon": -79.43012,
+      "approx": true,
+      "subway": {
+        "station": "King streetcar (504)",
+        "lat": 43.6385,
+        "lon": -79.4293,
+        "walkMin": 5,
+        "walkLabel": "5 min walk"
+      },
+      "oneLine": "A tidy furnished cottage near the lake, with a ready-made child's room and a private deck under big trees.",
+      "photosSay": "A bright white kitchen, a dining table by the back door, a child's bedroom with a planet mural, and a fenced deck shaded by big trees with a small playhouse.",
+      "garden": {
+        "key": "partial",
+        "label": "All deck",
+        "text": "The back is a private fenced deck under mature trees, with climbers and a big pot but no lawn or beds."
+      },
+      "watch": [
+        "The back is all decking, which you have said you do not like",
+        "The stairs are steep, with no gate in the photos",
+        "Guests rate cleanliness at 4.1, lower than everything else, so ask about cleaning"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/40146547",
+      "mapQuery": "Parkdale, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Dining area"
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Child's room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/cottage-row-house-on-a-leafy-lane-parkdale/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-kj-1747500232",
+      "slug": "furnished-victorian-house-trinity-bellwoods-2",
+      "rank": 51,
+      "group": "landing",
+      "score": 59,
+      "isNew": true,
+      "bends": "ends in mid-May, no real garden",
+      "address": "Furnished Victorian house, Trinity Bellwoods",
+      "neighborhood": "Trinity Bellwoods",
+      "type": "Whole three-storey house",
+      "price": 5200,
+      "priceFormatted": "$5,200/mo",
+      "priceNote": "Utilities and internet included, says the owner's other ad",
+      "beds": "2 + nursery",
+      "baths": "3",
+      "sqft": "2,500",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "January 17 to May 16, 2027, some flexibility",
+      "transit": "Steps from the Queen Street streetcar, says the owner, and a short ride from Spadina and King",
+      "lat": 43.65,
+      "lon": -79.411,
+      "approx": true,
+      "subway": {
+        "station": "Queen St W streetcar",
+        "lat": 43.6471,
+        "lon": -79.4086,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A book-filled family home with a nursery and cot already set up, for about ten weeks from March while you look around in person.",
+      "photosSay": "High ceilings, original door frames, a round dining table, a white kitchen and a loft bedroom with a skylight. The photos were taken this winter and show a home that is lived in.",
+      "garden": {
+        "key": "partial",
+        "label": "Small paved yard",
+        "text": "All you can see is a small fenced yard of paving and bare soil through the kitchen doors, but Trinity Bellwoods Park is two blocks away."
+      },
+      "watch": [
+        "Ask how far past May 16 they would go, and whether a March start works for them",
+        "Open stairs run through three floors, so ask about gates",
+        "The owners would like their houseplants watered"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/fully-furnished-home-in-trinity-bellwoods-january-may-2027/1747500232",
+      "mapQuery": "Trinity Bellwoods, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Main bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Second bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/08.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-victorian-house-trinity-bellwoods-2/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-182658",
       "slug": "small-townhouse-south-riverdale",
-      "rank": 34,
+      "rank": 52,
       "group": "landing",
       "score": 58,
       "isNew": true,
@@ -3829,7 +5677,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/182658",
       "mapQuery": "South Riverdale, Toronto",
-      "credit": "The owner, via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/small-townhouse-south-riverdale/01.webp",
@@ -3890,7 +5738,7 @@ module.exports = {
     {
       "id": "self-sh-145367",
       "slug": "detached-house-riverside",
-      "rank": 35,
+      "rank": 53,
       "group": "landing",
       "score": 56,
       "isNew": true,
@@ -3932,7 +5780,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/145367",
       "mapQuery": "Riverside, Toronto",
-      "credit": "Photos: the owner via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/detached-house-riverside/01.webp",
@@ -3991,9 +5839,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-744935873767960019",
+      "slug": "single-storey-guest-house-the-junction",
+      "rank": 54,
+      "group": "landing",
+      "score": 52,
+      "isNew": true,
+      "bends": "shared garden, modern grey look, three months only",
+      "address": "Single-storey guest house, the Junction",
+      "neighborhood": "The Junction",
+      "type": "Detached guest house behind a main house",
+      "price": 3610,
+      "priceFormatted": "$3,610/mo",
+      "priceNote": "Airbnb monthly total for March to June, internet included",
+      "beds": "2, one with a fold-down bed",
+      "baths": "1",
+      "sqft": "About 750",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "1 Mar to 1 Jun 2027. Not open to July",
+      "transit": "The listing says the TTC is steps away, most likely a bus. Keele station (Line 2) is roughly 25 min on foot. The exact address is not published",
+      "lat": 43.665,
+      "lon": -79.47,
+      "approx": true,
+      "subway": {
+        "station": "Keele",
+        "lat": 43.65542,
+        "lon": -79.46006,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A lower-cost furnished base for the spring, all on one floor, next to a playground and close to the Junction's cafés.",
+      "photosSay": "A tidy modern suite with high ceilings, a grey kitchen, its own laundry and one proper bedroom. It is comfortable, with less character than the homes you liked.",
+      "garden": {
+        "key": "partial",
+        "label": "Shared with owners",
+        "text": "A large fenced yard with a big old tree, a patch of lawn and a concrete patio, shared with the main house."
+      },
+      "watch": [
+        "Listed for two guests, so confirm a small child is welcome before you book",
+        "Ask who else uses the yard and how often",
+        "Its two reviews are from 2023, so ask for recent photos"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/744935873767960019",
+      "mapQuery": "The Junction, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Patio"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Entrance"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Second bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/single-storey-guest-house-the-junction/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-W14163776",
       "slug": "32-wenonah-drive",
-      "rank": 36,
+      "rank": 55,
       "group": "bends",
       "score": 83,
       "isNew": true,
@@ -4096,7 +6047,7 @@ module.exports = {
     {
       "id": "self-nesty-parkdale-house",
       "slug": "parkdale-house-parkdale",
-      "rank": 37,
+      "rank": 56,
       "group": "bends",
       "score": 76,
       "isNew": true,
@@ -4138,7 +6089,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.nesty.ca/parkdale-house",
       "mapQuery": "Parkdale, Toronto",
-      "credit": "Nesty Inc",
+      "credit": "Photos: Nesty Inc",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/parkdale-house-parkdale/01.webp",
@@ -4199,7 +6150,7 @@ module.exports = {
     {
       "id": "self-E14172026",
       "slug": "41-cummings-st",
-      "rank": 38,
+      "rank": 57,
       "group": "bends",
       "score": 74,
       "isNew": true,
@@ -4300,9 +6251,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-kj-1746305828",
+      "slug": "1881-house-old-port-credit",
+      "rank": 58,
+      "group": "bends",
+      "score": 74,
+      "isNew": true,
+      "bends": "outside the city, by the lake",
+      "address": "1881 house, Old Port Credit",
+      "neighborhood": "Port Credit, Mississauga",
+      "type": "Semi-detached century house, owner-listed",
+      "price": 3500,
+      "priceFormatted": "$3,500/mo",
+      "priceNote": "Plus electricity. The owner pays gas and water.",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1,000",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Since 1 December, one-year lease",
+      "transit": "Roughly 15 minutes on foot to Port Credit GO, estimated from the neighbourhood. With the train to Union, allow about an hour to Spadina and King.",
+      "lat": 43.549,
+      "lon": -79.589,
+      "approx": true,
+      "subway": {
+        "station": "Port Credit GO",
+        "lat": 43.5556,
+        "lon": -79.5857,
+        "walkMin": 15,
+        "walkLabel": "15 min walk"
+      },
+      "oneLine": "A white 1881 house behind two enormous old trees, a block from Lake Ontario, with a wood stove and an attic bedroom.",
+      "photosSay": "A sunroom with a stove and a big window onto green, a country kitchen opening to the deck, and old leaded windows. Most indoor photos come from an old agency listing, so it will look different now.",
+      "garden": {
+        "key": "seen",
+        "label": "Old trees, lawn",
+        "text": "Grass and a gravel drive under huge trees at the front, and a painted deck among trees at the back."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "Most indoor photos are years old, so ask for new ones",
+        "Ask if the grounds are shared with the other half, and how the wood stove can be guarded with a small child"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bdrm-2-baths-semi-detached-home-set-well-back-from-the-road/1746305828",
+      "mapQuery": "Port Credit, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/02.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "Sunroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/03.webp",
+          "width": 448,
+          "height": 336,
+          "label": "Deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/04.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/05.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "Attic bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/06.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "Main bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/07.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/08.webp",
+          "width": 1024,
+          "height": 683,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/1881-house-old-port-credit/09.webp",
+          "width": 448,
+          "height": 336,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-nesty-concord-house",
       "slug": "furnished-brick-house-just-off-ossington",
-      "rank": 39,
+      "rank": 59,
       "group": "bends",
       "score": 73,
       "isNew": true,
@@ -4405,7 +6459,7 @@ module.exports = {
     {
       "id": "self-E14172458",
       "slug": "4-valdane-dr",
-      "rank": 40,
+      "rank": 60,
       "group": "bends",
       "score": 73,
       "isNew": true,
@@ -4508,7 +6562,7 @@ module.exports = {
     {
       "id": "self-E14252572",
       "slug": "41-saulter-st-upper",
-      "rank": 41,
+      "rank": 61,
       "group": "bends",
       "score": 71,
       "isNew": true,
@@ -4550,7 +6604,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30590067/upper-41-saulter-street-toronto-south-riverdale",
       "mapQuery": "41 Saulter St, Upper, Toronto",
-      "credit": "RE/MAX Hallmark Realty Ltd.",
+      "credit": "Photos: RE/MAX Hallmark Realty Ltd.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/41-saulter-st-upper/01.webp",
@@ -4611,7 +6665,7 @@ module.exports = {
     {
       "id": "self-C14243752",
       "slug": "10-duplex-cres",
-      "rank": 42,
+      "rank": 62,
       "group": "bends",
       "score": 71,
       "isNew": true,
@@ -4653,7 +6707,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.zolo.ca/toronto-real-estate/10-duplex-crescent",
       "mapQuery": "10 Duplex Cres, Toronto",
-      "credit": "Royal LePage Estate Realty via zolo.ca",
+      "credit": "Photos: Royal LePage Estate Realty via zolo.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/10-duplex-cres/01.webp",
@@ -4714,7 +6768,7 @@ module.exports = {
     {
       "id": "self-rif-langford",
       "slug": "164-langford-ave",
-      "rank": 43,
+      "rank": 63,
       "group": "bends",
       "score": 71,
       "isNew": true,
@@ -4817,7 +6871,7 @@ module.exports = {
     {
       "id": "self-W14230900",
       "slug": "9-atherton-cres",
-      "rank": 44,
+      "rank": 64,
       "group": "bends",
       "score": 70,
       "isNew": true,
@@ -4920,7 +6974,7 @@ module.exports = {
     {
       "id": "self-rif-hillside",
       "slug": "62-hillside-dr",
-      "rank": 45,
+      "rank": 65,
       "group": "bends",
       "score": 70,
       "isNew": true,
@@ -5023,7 +7077,7 @@ module.exports = {
     {
       "id": "self-nesty-little-portugal-home",
       "slug": "little-portugal-home-by-dufferin-grove-park",
-      "rank": 46,
+      "rank": 66,
       "group": "bends",
       "score": 68,
       "isNew": true,
@@ -5065,7 +7119,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.nesty.ca/little-portugal-home",
       "mapQuery": "Little Portugal, Toronto",
-      "credit": "Nesty Inc",
+      "credit": "Photos: Nesty Inc",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/little-portugal-home-by-dufferin-grove-park/01.webp",
@@ -5126,7 +7180,7 @@ module.exports = {
     {
       "id": "self-E14253218",
       "slug": "22-beaufort-rd",
-      "rank": 47,
+      "rank": 67,
       "group": "bends",
       "score": 68,
       "isNew": true,
@@ -5229,7 +7283,7 @@ module.exports = {
     {
       "id": "self-E13886534",
       "slug": "6-45-birchmount-rd",
-      "rank": 48,
+      "rank": 68,
       "group": "bends",
       "score": 68,
       "isNew": true,
@@ -5332,7 +7386,7 @@ module.exports = {
     {
       "id": "self-E14230622",
       "slug": "684-birchmount-rd-upper",
-      "rank": 49,
+      "rank": 69,
       "group": "bends",
       "score": 67,
       "isNew": true,
@@ -5435,7 +7489,7 @@ module.exports = {
     {
       "id": "self-C14246414",
       "slug": "23-new-st",
-      "rank": 50,
+      "rank": 70,
       "group": "bends",
       "score": 66,
       "isNew": true,
@@ -5477,7 +7531,7 @@ module.exports = {
       ],
       "listingUrl": "https://property.ca/toronto/23-new-street-toronto",
       "mapQuery": "23 New St, Toronto",
-      "credit": "Right At Home Realty via property.ca",
+      "credit": "Photos: Right At Home Realty via property.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/23-new-st/01.webp",
@@ -5538,7 +7592,7 @@ module.exports = {
     {
       "id": "self-W14135320",
       "slug": "2687-lake-shore-blvd-w",
-      "rank": 51,
+      "rank": 71,
       "group": "bends",
       "score": 66,
       "isNew": true,
@@ -5641,7 +7695,7 @@ module.exports = {
     {
       "id": "self-E14227390",
       "slug": "1-19-glen-everest-rd",
-      "rank": 52,
+      "rank": 72,
       "group": "bends",
       "score": 66,
       "isNew": true,
@@ -5744,7 +7798,7 @@ module.exports = {
     {
       "id": "self-sh-155084",
       "slug": "furnished-brick-house-weston",
-      "rank": 53,
+      "rank": 73,
       "group": "bends",
       "score": 66,
       "isNew": true,
@@ -5786,7 +7840,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/155084",
       "mapQuery": "Weston, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-brick-house-weston/01.webp",
@@ -5835,7 +7889,7 @@ module.exports = {
     {
       "id": "self-W14133346",
       "slug": "75-glen-agar-dr",
-      "rank": 54,
+      "rank": 74,
       "group": "bends",
       "score": 65,
       "isNew": true,
@@ -5877,7 +7931,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30462474/75-glen-agar-drive-toronto-princess-rosethorn",
       "mapQuery": "75 Glen Agar Dr, Toronto",
-      "credit": "Century 21 Skylark Real Estate Ltd.",
+      "credit": "Photos: Century 21 Skylark Real Estate Ltd.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/75-glen-agar-dr/01.webp",
@@ -5936,9 +7990,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-C14213368",
+      "slug": "9b-humewood-dr-unit-41",
+      "rank": 75,
+      "group": "bends",
+      "score": 64,
+      "isNew": true,
+      "bends": "a flat with a shared garden and shared laundry",
+      "address": "9B Humewood Dr, Unit 41",
+      "neighborhood": "Humewood-Cedarvale, by St Clair West",
+      "type": "Main-level flat in an older four-storey building",
+      "price": 2800,
+      "priceFormatted": "$2,800/mo",
+      "priceNote": "Heat and water included. Hydro and cooking gas extra, parking $100.",
+      "beds": "2 plus a den",
+      "baths": "1",
+      "sqft": "700-1,100",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now",
+      "transit": "13 min walk to St Clair West on Line 1, with the St Clair streetcar close by. Roughly 40 min to Spadina and King.",
+      "lat": 43.68248,
+      "lon": -79.42638,
+      "approx": false,
+      "subway": {
+        "station": "St Clair West",
+        "lat": 43.68425,
+        "lon": -79.4154,
+        "walkMin": 13,
+        "walkLabel": "13 min walk"
+      },
+      "oneLine": "A main-level flat with a fireplace, stained glass and its own covered porch, sharing a beautiful old garden, for $2,800 with heat.",
+      "photosSay": "Bay-windowed rooms with original trim, a brick fireplace, a claw-foot bath and an old white galley kitchen. A few photos have added furniture, but most rooms are also shown empty.",
+      "garden": {
+        "key": "partial",
+        "label": "Shared garden",
+        "text": "A mature garden with a big tree, stone-edged beds, benches and a pond, shared with the rest of the building."
+      },
+      "watch": [
+        "The garden has an open pond, so a small child would need watching closely",
+        "Laundry is coin-operated and shared with the building",
+        "No dishwasher or air conditioning is listed, and the second bedroom is about 10 by 8 ft"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30548859/41-9b-humewood-drive-toronto-humewood-cedarvale",
+      "mapQuery": "9B Humewood Dr, Unit 41, Toronto",
+      "credit": "Photos: Landlord Realty, via realtor.ca",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/01.webp",
+          "width": 1050,
+          "height": 699,
+          "label": "Shared garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/02.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/03.webp",
+          "width": 1050,
+          "height": 699,
+          "label": "Garden terrace"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Covered porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/06.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/9b-humewood-dr-unit-41/09.webp",
+          "width": 1050,
+          "height": 699,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-nesty-roncesvalles-home",
       "slug": "furnished-house-parkdale-and-roncesvalles-border",
-      "rank": 55,
+      "rank": 76,
       "group": "bends",
       "score": 63,
       "isNew": true,
@@ -5980,7 +8137,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.nesty.ca/roncesvalles-home",
       "mapQuery": "Roncesvalles , Toronto",
-      "credit": "Nesty Inc",
+      "credit": "Photos: Nesty Inc",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-house-parkdale-and-roncesvalles-border/01.webp",
@@ -6041,7 +8198,7 @@ module.exports = {
     {
       "id": "self-W14268418",
       "slug": "15-twenty-fifth-st",
-      "rank": 56,
+      "rank": 77,
       "group": "bends",
       "score": 63,
       "isNew": true,
@@ -6144,7 +8301,7 @@ module.exports = {
     {
       "id": "self-W14188132",
       "slug": "185-briarhill-dr",
-      "rank": 57,
+      "rank": 78,
       "group": "bends",
       "score": 62,
       "isNew": true,
@@ -6247,7 +8404,7 @@ module.exports = {
     {
       "id": "self-W14232634",
       "slug": "130-allenby-ave",
-      "rank": 58,
+      "rank": 79,
       "group": "bends",
       "score": 62,
       "isNew": true,
@@ -6350,7 +8507,7 @@ module.exports = {
     {
       "id": "self-C14249594",
       "slug": "138-dupont-st-upper-unit",
-      "rank": 59,
+      "rank": 80,
       "group": "bends",
       "score": 62,
       "isNew": true,
@@ -6451,9 +8608,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-kj-1746510366",
+      "slug": "upper-unit-of-a-brick-house-kingston-road-near-v",
+      "rank": 81,
+      "group": "bends",
+      "score": 61,
+      "isNew": true,
+      "bends": "far from the subway, upper unit with shared laundry",
+      "address": "Upper unit of a brick house, Kingston Road near Victoria Park",
+      "neighborhood": "Hunt Club, Birch Cliff",
+      "type": "Upper unit of a detached house",
+      "price": 3000,
+      "priceFormatted": "$3,000/mo",
+      "priceNote": "The ad text says $3,150. Power, heat and water extra",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1,500",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Now",
+      "transit": "Close to the TTC on Kingston Road, says the ad. The subway is a bus ride away",
+      "lat": 43.682,
+      "lon": -79.281,
+      "approx": true,
+      "subway": {
+        "station": "Victoria Park",
+        "lat": 43.69443,
+        "lon": -79.28924,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "Three bedrooms with a large lawn under old trees, furnished if you want it, at a low rent in the far east end.",
+      "photosSay": "Shiny dark floors, old radiators, a wooden kitchen with a small table and tidy bedrooms, one of them a child's room. The photos are from summer and have been retouched.",
+      "garden": {
+        "key": "seen",
+        "label": "Large treed lawn",
+        "text": "A broad lawn with mature trees and a wooden fence, though the grass looks greener in the photo than it probably is."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "The owner once wrote that they use the lower level from time to time, so ask who comes and goes and who shares the garden",
+        "Settle the rent in writing, as the ad gives both $3,000 and $3,150"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/price-drop-3-bed-2-bath-house-furnished-or-unfurnished/1746510366",
+      "mapQuery": "Hunt Club, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/01.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/02.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/03.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/04.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/05.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/06.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Child's room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/07.webp",
+          "width": 1050,
+          "height": 701,
+          "label": "Third bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/08.webp",
+          "width": 1050,
+          "height": 701,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/upper-unit-of-a-brick-house-kingston-road-near-v/09.webp",
+          "width": 1050,
+          "height": 701,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-W13815510",
       "slug": "52-seventh-st",
-      "rank": 60,
+      "rank": 82,
       "group": "bends",
       "score": 59,
       "isNew": true,
@@ -6556,7 +8816,7 @@ module.exports = {
     {
       "id": "self-W14252080",
       "slug": "906-beechwood-ave",
-      "rank": 61,
+      "rank": 83,
       "group": "bends",
       "score": 56,
       "isNew": true,
@@ -6657,9 +8917,100 @@ module.exports = {
       ]
     },
     {
+      "id": "self-kj-1745933136",
+      "slug": "one-floor-of-a-brick-duplex-facing-high-park",
+      "rank": 84,
+      "group": "bends",
+      "score": 55,
+      "isNew": true,
+      "bends": "one floor of a duplex, garden not shown, shared basement laundry",
+      "address": "One floor of a brick duplex, facing High Park",
+      "neighborhood": "High Park and Roncesvalles",
+      "type": "One whole floor of a two-unit house",
+      "price": 3900,
+      "priceFormatted": "$3,900/mo",
+      "priceNote": "Heat and water included, garage and parking too",
+      "beds": "3",
+      "baths": "1",
+      "sqft": "1,200",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "January 1, 2027",
+      "transit": "Near the subway and a short walk to Roncesvalles, says the owner. Ask for the exact walk",
+      "lat": 43.65,
+      "lon": -79.456,
+      "approx": true,
+      "subway": {
+        "station": "Keele",
+        "lat": 43.6555,
+        "lon": -79.4598,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "An old-fashioned, light-filled floor of a house across from High Park, with a brick fireplace, three bedrooms, a garage and heating included.",
+      "photosSay": "Wood floors, tall windows, a big pine table and a kitchen with a bright blue floor. The photos show a previous household, so expect it to look different now.",
+      "garden": {
+        "key": "unseen",
+        "label": "Not in photos",
+        "text": "The ad mentions a fenced back yard with no photo and no word on who may use it, though High Park is across the road."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "Its ads on two other sites have been taken down, so it may already be let",
+        "Ask which floor it is and whether you may use the back yard"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/x/1745933136",
+      "mapQuery": "High Park and Roncesvalles, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/01.webp",
+          "width": 480,
+          "height": 640,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/02.webp",
+          "width": 480,
+          "height": 640,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/04.webp",
+          "width": 399,
+          "height": 640,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/05.webp",
+          "width": 480,
+          "height": 640,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/06.webp",
+          "width": 480,
+          "height": 640,
+          "label": "Hallway"
+        },
+        {
+          "src": "/assets/toronto/self-serve/one-floor-of-a-brick-duplex-facing-high-park/07.webp",
+          "width": 480,
+          "height": 640,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-180195",
       "slug": "brick-coach-house-parkdale",
-      "rank": 62,
+      "rank": 85,
       "group": "bends",
       "score": 54,
       "isNew": true,
@@ -6701,7 +9052,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/180195",
       "mapQuery": "Parkdale, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/brick-coach-house-parkdale/01.webp",
@@ -6762,7 +9113,7 @@ module.exports = {
     {
       "id": "self-nesty-lakeshore-house",
       "slug": "furnished-house-opposite-a-lakeside-park-etobico",
-      "rank": 63,
+      "rank": 86,
       "group": "bends",
       "score": 52,
       "isNew": true,
@@ -6863,9 +9214,306 @@ module.exports = {
       ]
     },
     {
+      "id": "self-C14202816",
+      "slug": "54-heathdale-rd",
+      "rank": 87,
+      "group": "bends",
+      "score": 52,
+      "isNew": true,
+      "bends": "large, unfurnished and over budget, with the ravine behind it",
+      "address": "54 Heathdale Rd",
+      "neighborhood": "Humewood-Cedarvale",
+      "type": "Detached 2.5-storey Tudor-style house",
+      "price": 6500,
+      "priceFormatted": "$6,500/mo",
+      "priceNote": "Down from $7,000 in August. Sites disagree on whether heating is included.",
+      "beds": "5",
+      "baths": "3",
+      "sqft": "2,500-3,000",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now (possession was given as November 23, 2026)",
+      "transit": "About 17 minutes on foot to St Clair West station, or 18 to Cedarvale station, both on Line 1.",
+      "lat": 43.6902354,
+      "lon": -79.4259985,
+      "approx": false,
+      "subway": {
+        "station": "St Clair West (Line 1)",
+        "lat": 43.6842,
+        "lon": -79.4154,
+        "walkMin": 17,
+        "walkLabel": "17 min walk"
+      },
+      "oneLine": "A storybook Tudor house backing onto the trees of Cedarvale Ravine, bigger than you want but with a rare setting.",
+      "photosSay": "Stained glass, a wall of old bookshelves, a dark green kitchen and terracotta tiles. The back looks straight into ravine woods, photographed in snow.",
+      "garden": {
+        "key": "partial",
+        "label": "Seen in snow",
+        "text": "The back garden has an arbour, a fence and tall ravine trees behind it, but the only photo shows it under snow. The front has a small lawn and big shrubs."
+      },
+      "watch": [
+        "Five bedrooms to furnish and heat, so ask who pays for gas",
+        "It has come up for rent every year since 2023, so ask why tenants move on",
+        "Ask for a summer photo of the back garden and check the slope and fence with a small child in mind"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30537225/54-heathdale-road-toronto-humewood-cedarvale",
+      "mapQuery": "54 Heathdale Rd, Toronto",
+      "credit": "Photos: Fox Marin Associates Ltd.",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/01.webp",
+          "width": 640,
+          "height": 480,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden and ravine"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/03.webp",
+          "width": 1050,
+          "height": 696,
+          "label": "Library"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/04.webp",
+          "width": 1050,
+          "height": 698,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/05.webp",
+          "width": 1050,
+          "height": 696,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/06.webp",
+          "width": 1050,
+          "height": 696,
+          "label": "Breakfast room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/07.webp",
+          "width": 1050,
+          "height": 698,
+          "label": "Top-floor bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/54-heathdale-rd/09.webp",
+          "width": 1050,
+          "height": 698,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-coady-48",
+      "slug": "48-coady-ave",
+      "rank": 88,
+      "group": "more",
+      "score": 77,
+      "isNew": true,
+      "bends": "far from the subway, four bedrooms, private ad",
+      "address": "48 Coady Ave",
+      "neighborhood": "Leslieville",
+      "type": "Main, second and third floors of a detached brick house",
+      "price": 3900,
+      "priceFormatted": "$3,900/mo",
+      "priceNote": "Utilities included, internet probably extra",
+      "beds": "4",
+      "baths": "2.5",
+      "sqft": "Size not given",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Feb 1, 2027",
+      "transit": "28 min walk to Donlands station, but the Queen streetcar and Jones bus are about 3 to 5 min away",
+      "lat": 43.66388,
+      "lon": -79.33492,
+      "approx": false,
+      "subway": {
+        "station": "Donlands",
+        "lat": 43.6809,
+        "lon": -79.3378,
+        "walkMin": 28,
+        "walkLabel": "28 min walk"
+      },
+      "oneLine": "A plain brick house with a deep porch and a leafy fenced yard, near the Queen streetcar, with utilities included for $3,900.",
+      "photosSay": "Separate living and dining rooms, a bay window, a dark wood kitchen and a big attic bedroom with its own bathroom. It looks clean and a little dated, and the photos are from the 2025 listing or earlier.",
+      "garden": {
+        "key": "seen",
+        "label": "Lawn and trees",
+        "text": "The older photos show a fenced lawn with stone paving, ivy and tall trees, but the current ad does not mention the yard."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "Ask for photos taken now, and confirm the yard is yours alone",
+        "The basement was left out of the 2025 lease, so ask who lives there"
+      ],
+      "listingUrl": "https://www.facebook.com/marketplace/item/1918863499309131/",
+      "mapQuery": "48 Coady Ave, Toronto",
+      "credit": "Photos: Keller Williams Portfolio Realty, January 2025 listing",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Back of house"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Attic bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/48-coady-ave/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-kj-1740562054",
+      "slug": "292-sutherland-dr",
+      "rank": 89,
+      "group": "more",
+      "score": 75,
+      "isNew": true,
+      "bends": "Leaside instead of the West End, and the Eglinton line instead of Line 2",
+      "address": "292 Sutherland Dr",
+      "neighborhood": "Leaside",
+      "type": "Whole semi-detached house, 2 storeys and basement",
+      "price": 4000,
+      "priceFormatted": "$4,000/mo",
+      "priceNote": "Bills extra",
+      "beds": "3 + den",
+      "baths": "1.5",
+      "sqft": "1,400",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now, 1 year lease",
+      "transit": "About 9 minutes on foot to Laird on the Eglinton line, then Line 1 south. Allow about 45 to 50 minutes to Spadina and King.",
+      "lat": 43.70747,
+      "lon": -79.36528,
+      "approx": false,
+      "subway": {
+        "station": "Laird (Line 5)",
+        "lat": 43.7132181,
+        "lon": -79.3650287,
+        "walkMin": 9,
+        "walkLabel": "9 min walk"
+      },
+      "oneLine": "An ordinary family house with a wide fenced garden, a covered back porch and big trees, 9 minutes from the new Eglinton line.",
+      "photosSay": "A lived-in home with bookshelves and plants, an older white galley kitchen with doors to the garden, and a bedroom that opens onto a balcony. Outside, paint is peeling and the brickwork needs care.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A wide fenced back garden with grass, evergreens, a stone path and a small shed, with a concrete parking pad at the far end."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "It has been advertised since July, so ask why it has not been let",
+        "The porch photo looks years old, so ask for new pictures and check the balcony rails and outside steps for a small child"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/292-sutherland-dr-for-rent/1740562054",
+      "mapQuery": "292 Sutherland Dr, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Back porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/03.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/05.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/292-sutherland-dr/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-W14147684",
       "slug": "26-creston-rd",
-      "rank": 64,
+      "rank": 90,
       "group": "more",
       "score": 73,
       "isNew": true,
@@ -6968,7 +9616,7 @@ module.exports = {
     {
       "id": "self-C14034108",
       "slug": "323-rumsey-rd",
-      "rank": 65,
+      "rank": 91,
       "group": "more",
       "score": 72,
       "isNew": true,
@@ -7069,9 +9717,209 @@ module.exports = {
       ]
     },
     {
+      "id": "self-kj-1747847522",
+      "slug": "brick-family-house-old-weston-road-area",
+      "rank": 92,
+      "group": "more",
+      "score": 72,
+      "isNew": true,
+      "bends": "far from the subway, unfurnished",
+      "address": "Brick family house, Old Weston Road area",
+      "neighborhood": "Keelesdale",
+      "type": "Whole semi-detached house",
+      "price": 3400,
+      "priceFormatted": "$3,400/mo",
+      "priceNote": "Utilities extra, down from $3,500",
+      "beds": "3",
+      "baths": "1.5",
+      "sqft": "1,200",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "January 1, 2027",
+      "transit": "The bus stops at the door, then five stops to the Eglinton line, says the owner. The UP train at Mount Dennis is close too",
+      "lat": 43.68,
+      "lon": -79.47,
+      "approx": true,
+      "subway": {
+        "station": "Eglinton line, by bus",
+        "lat": 43.6905,
+        "lon": -79.4745,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "An honest old brick house with a proper soil garden, a child's slide, a big garage and warm wooden doors, all for $3,400.",
+      "photosSay": "Old radiators, solid wood doors, black and white bathroom tiles and a carved mantelpiece downstairs. The kitchen is new and was still being finished when the photos were taken.",
+      "garden": {
+        "key": "seen",
+        "label": "Soil garden",
+        "text": "A wide bed of dark soil, some grass, a tall hedge and a wooden deck, photographed bare in late autumn."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "Time the trip downtown, as it starts with a bus",
+        "It is free from January 1, so ask if they would wait until March"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/entire-3-bedroom-house-for-rent/1747847522",
+      "mapQuery": "Keelesdale, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Basement room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Back door"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/07.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/brick-family-house-old-weston-road-area/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-ab-nursery",
+      "slug": "furnished-family-house-east-york",
+      "rank": 93,
+      "group": "more",
+      "score": 72,
+      "isNew": true,
+      "bends": "no price or dates yet, tenants in the basement, more patio than lawn",
+      "address": "Furnished family house, East York",
+      "neighborhood": "East York, near Stan Wadlow Park",
+      "type": "Main and upper floors of a brick house",
+      "price": 0,
+      "priceFormatted": "Rent on request",
+      "priceNote": "Rent not shown, ask the owners",
+      "beds": "3",
+      "baths": "1.5",
+      "sqft": "Size not given",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "No open dates shown yet, ask about March 2027",
+      "transit": "Exact spot not published. Woodbine station is probably the nearest subway, so ask how long the walk or bus takes",
+      "lat": 43.697,
+      "lon": -79.313,
+      "approx": true,
+      "subway": {
+        "station": "Woodbine",
+        "lat": 43.6864,
+        "lon": -79.3126,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A lovely furnished family home with a full nursery, worth one message to ask about price and dates.",
+      "photosSay": "Stone fireplace, small stained-glass windows, exposed brick, vintage rugs and a long wooden table by a renovated kitchen. The nursery has a cot, a changing table and a comfortable chair.",
+      "garden": {
+        "key": "partial",
+        "label": "Patio, new beds",
+        "text": "A fenced yard under big trees, mostly brick paving and gravel, with a deck and newly planted beds."
+      },
+      "watch": [
+        "New listing with no reviews that we could not verify, so view it or have Samantha check before sending money",
+        "Ask the monthly price and whether March onwards is possible",
+        "The parking spot is in the back yard, so ask how cars and play space fit together"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/1775690076880917012",
+      "mapQuery": "East York, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/02.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Nursery"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Deck and beds"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Nursery chair"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/08.webp",
+          "width": 450,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/furnished-family-house-east-york/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14231962",
       "slug": "34-doris-dr",
-      "rank": 66,
+      "rank": 94,
       "group": "more",
       "score": 71,
       "isNew": true,
@@ -7172,9 +10020,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-W14029270",
+      "slug": "1008-st-clarens-ave",
+      "rank": 95,
+      "group": "more",
+      "score": 70,
+      "isNew": true,
+      "bends": "far from the subway, more bedrooms than you need",
+      "address": "1008 St Clarens Ave",
+      "neighborhood": "Corso Italia",
+      "type": "Three floors of a detached brick house",
+      "price": 4000,
+      "priceFormatted": "$4,000/mo",
+      "priceNote": "All bills extra, cut from $4,500 in October",
+      "beds": "4",
+      "baths": "1",
+      "sqft": "1,500-2,000",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now",
+      "transit": "7 min walk to the St. Clair streetcar, or 22 min on foot to Lansdowne station on Line 2",
+      "lat": 43.67368,
+      "lon": -79.44851,
+      "approx": false,
+      "subway": {
+        "station": "Lansdowne",
+        "lat": 43.65935,
+        "lon": -79.44319,
+        "walkMin": 22,
+        "walkLabel": "22 min walk"
+      },
+      "oneLine": "A shady garden with a big tree, a baby swing, flower beds and a small studio, behind a roomy brick house at $4,000.",
+      "photosSay": "The honest photos show empty white rooms, warm wood floors upstairs and an attic bedroom under the eaves. Most of the cosy furnished photos were made on a computer, including the kitchen.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A mature tree with a swing, a strip of grass, planted beds, a brick path and a patio with stone benches, and the lease includes it."
+      },
+      "watch": [
+        "The number on the house in the front photo is 1006, so have the agent confirm which house you are renting",
+        "Ask if anyone lives in a basement and whether the studio is yours alone",
+        "Four bedrooms share one bathroom"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30397637/1008-st-clarens-avenue-toronto-corso-italia-davenport",
+      "mapQuery": "1008 St Clarens Ave, Toronto",
+      "credit": "Photos: RE/MAX West Realty Inc.",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Patio"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Attic bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Second bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/1008-st-clarens-ave/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-sh-185062",
       "slug": "brick-family-house-hillcrest-and-oakwood",
-      "rank": 67,
+      "rank": 96,
       "group": "more",
       "score": 69,
       "isNew": true,
@@ -7216,7 +10167,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/185062",
       "mapQuery": "Hillcrest , Toronto",
-      "credit": "Photos: owner, via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/brick-family-house-hillcrest-and-oakwood/01.webp",
@@ -7269,9 +10220,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-ab-33137950",
+      "slug": "detached-brick-house-facing-dovercourt-park",
+      "rank": 97,
+      "group": "more",
+      "score": 69,
+      "isNew": true,
+      "bends": "near the top of the budget, mostly paved garden, booked through Airbnb",
+      "address": "Detached brick house facing Dovercourt Park",
+      "neighborhood": "Dovercourt Park",
+      "type": "Whole detached three-storey house",
+      "price": 5932,
+      "priceFormatted": "$5,932/mo",
+      "priceNote": "Airbnb monthly total for March to June, utilities and internet included. $5,642 a month if you book a full year",
+      "beds": "2 plus attic room",
+      "baths": "1 full, 2 half",
+      "sqft": "About 2,500, per the owner",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Free from 1 Mar 2027, for up to a year",
+      "transit": "About 10 min walk from the park to Dufferin station (Line 2). The exact address is not published",
+      "lat": 43.665,
+      "lon": -79.43,
+      "approx": true,
+      "subway": {
+        "station": "Dufferin",
+        "lat": 43.66026,
+        "lon": -79.43539,
+        "walkMin": 99,
+        "walkLabel": "Walk not confirmed"
+      },
+      "oneLine": "A furnished brick house with a deep front porch facing a park, open for a full year, and the owner offers a crib.",
+      "photosSay": "Porch with a wooden bench, gas fireplace, bay window over the trees and a dark kitchen with red tiles. The phone photos are undated and could be several years old.",
+      "garden": {
+        "key": "partial",
+        "label": "Green, mostly paved",
+        "text": "A narrow back garden with trees and thick shrubs over paving slabs, plus a planted bed at the front and the park across the street."
+      },
+      "watch": [
+        "Owner listing with no reviews that we could not verify, so get a video call or have Samantha view it before you pay",
+        "Ask for recent photos, and check the hot water, which Airbnb marks as not offered",
+        "Three floors of stairs and a roof deck with a gas fire pit to keep shut with a small child"
+      ],
+      "listingUrl": "https://www.airbnb.ca/rooms/33137950",
+      "mapQuery": "Dovercourt Park, Toronto",
+      "credit": "Photos: the host, via Airbnb",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/02.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Attic room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/detached-brick-house-facing-dovercourt-park/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14163492",
       "slug": "639-mortimer-ave",
-      "rank": 68,
+      "rank": 98,
       "group": "more",
       "score": 68,
       "isNew": false,
@@ -7404,7 +10458,7 @@ module.exports = {
     {
       "id": "self-vi-249247",
       "slug": "two-floors-of-a-house-corso-italia",
-      "rank": 69,
+      "rank": 99,
       "group": "more",
       "score": 68,
       "isNew": true,
@@ -7505,9 +10559,318 @@ module.exports = {
       ]
     },
     {
+      "id": "self-kj-1747017809",
+      "slug": "bungalow-old-east-york",
+      "rank": 100,
+      "group": "more",
+      "score": 68,
+      "isNew": true,
+      "bends": "a longer walk or a bus to the subway, by a busy crossing",
+      "address": "Bungalow, Old East York",
+      "neighborhood": "Old East York, near O'Connor Drive and Donlands Avenue",
+      "type": "Whole detached bungalow with finished basement",
+      "price": 2995,
+      "priceFormatted": "$2,995/mo",
+      "priceNote": "Bills extra",
+      "beds": "2 upstairs, 2 in the basement",
+      "baths": "2",
+      "sqft": "1,500 including the basement, says the ad",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now, 1 year lease",
+      "transit": "About 15 to 20 minutes on foot to Donlands station, or the 8 and 51 buses across the street. Allow about 50 minutes to Spadina and King.",
+      "lat": 43.69,
+      "lon": -79.34,
+      "approx": true,
+      "subway": {
+        "station": "Donlands (Line 2)",
+        "lat": 43.6809354,
+        "lon": -79.3379107,
+        "walkMin": 15,
+        "walkLabel": "15 min walk"
+      },
+      "oneLine": "A whole brick bungalow with a big lawn and a vegetable bed for under $3,000, which leaves money for furniture.",
+      "photosSay": "Sunny empty rooms with a wide arch, old radiators, a bay window and a leaded side window. The kitchen is small and newer, and the basement bedrooms are plain with small barred windows.",
+      "garden": {
+        "key": "seen",
+        "label": "Garden in photos",
+        "text": "A deep, flat lawn with tall trees along one side and a raised bed, overlooked by a large brick building at the back."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "The form says furnished but the photos show empty rooms, so ask which is right",
+        "It is close to a busy junction and shops, so listen for traffic. No pets"
+      ],
+      "listingUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/for-rent:-entire-home:-bungalow-in-old-east-york/1747017809",
+      "mapQuery": "Old East York, Toronto",
+      "credit": "Photos: the owner, via Kijiji",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/02.webp",
+          "width": 413,
+          "height": 532,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/03.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/04.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/05.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Basement"
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/07.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/08.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/bungalow-old-east-york/09.webp",
+          "width": 600,
+          "height": 800,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-C14257084",
+      "slug": "340-howland-ave-main-floor",
+      "rank": 101,
+      "group": "more",
+      "score": 68,
+      "isNew": true,
+      "bends": "one floor of a house, plain inside",
+      "address": "340 Howland Ave, main floor",
+      "neighborhood": "North Annex",
+      "type": "Main floor of a brick row house",
+      "price": 3400,
+      "priceFormatted": "$3,400/mo",
+      "priceNote": "Heat and hydro included",
+      "beds": "2",
+      "baths": "1",
+      "sqft": "700-1,100",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "February 1, 2027",
+      "transit": "9 min walk to Dupont station on Line 1",
+      "lat": 43.67556,
+      "lon": -79.41314,
+      "approx": false,
+      "subway": {
+        "station": "Dupont",
+        "lat": 43.6747,
+        "lon": -79.40698,
+        "walkMin": 9,
+        "walkLabel": "9 min walk"
+      },
+      "oneLine": "A small ground-floor home with its own way out to a deck and a treed yard, 9 minutes from the subway, with heat and power included.",
+      "photosSay": "One long wall of old brick, a simple white kitchen at the front and two plain bedrooms. The back bedroom has glass doors to the deck.",
+      "garden": {
+        "key": "partial",
+        "label": "Deck and yard",
+        "text": "A large wooden deck steps down to a fenced yard of rough grass and soil under tall trees, with a green shed."
+      },
+      "watch": [
+        "You reach the garden through the second bedroom",
+        "Ask in writing whether the yard and shed are only for this flat",
+        "Ask about noise from the neighbours upstairs"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30594688/main-340-howland-avenue-toronto-casa-loma",
+      "mapQuery": "340 Howland Ave, main floor, Toronto",
+      "credit": "Photos: Freeman Real Estate Ltd.",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Brick wall"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Garden bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/340-howland-ave-main-floor/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-tr-400047",
+      "slug": "110-edgewood-ave",
+      "rank": 102,
+      "group": "more",
+      "score": 68,
+      "isNew": true,
+      "bends": "bigger and grander than you want, far from the subway",
+      "address": "110 Edgewood Ave",
+      "neighborhood": "Upper Beaches",
+      "type": "Whole detached house, built 2013",
+      "price": 5500,
+      "priceFormatted": "$5,500/mo",
+      "priceNote": "Water and internet included, other bills extra",
+      "beds": "3 + office",
+      "baths": "2.5",
+      "sqft": "2,200",
+      "furnishedKey": "yes",
+      "furnishedLabel": "Furnished",
+      "available": "Shown as available now, short or long lease",
+      "transit": "22 min walk to Coxwell station on Line 2, with streetcars nearby on Dundas, Gerrard and Queen",
+      "lat": 43.67314,
+      "lon": -79.31513,
+      "approx": false,
+      "subway": {
+        "station": "Coxwell",
+        "lat": 43.68415,
+        "lon": -79.32315,
+        "walkMin": 22,
+        "walkLabel": "22 min walk"
+      },
+      "oneLine": "A fully furnished house among tall trees, a walk from the beach, with a lease length you can agree and a rent of $5,500.",
+      "photosSay": "Bright cream rooms with dark wood floors, a gas fireplace, a big kitchen with an island and leafy views from the bedrooms. It is comfortable and a little grand.",
+      "garden": {
+        "key": "partial",
+        "label": "Deck, patio, trees",
+        "text": "A raised deck and a paved seating area lead to a patch of lawn under tall trees, so there is real green but plenty of paving too."
+      },
+      "watch": [
+        "Owner listing we could not verify, so view it or have Samantha check before sending money",
+        "There is a door under the deck and an older ad called this unit A, so ask who uses the lower level",
+        "Agree the start date, as the ad has run for years between short lets"
+      ],
+      "listingUrl": "https://rentals.ca/toronto/110-edgewood-avenue",
+      "mapQuery": "110 Edgewood Ave, Toronto",
+      "credit": "Photos: the owner, via Rentals.ca",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/01.webp",
+          "width": 457,
+          "height": 336,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/02.webp",
+          "width": 465,
+          "height": 342,
+          "label": "Deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/03.webp",
+          "width": 488,
+          "height": 373,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/04.webp",
+          "width": 479,
+          "height": 351,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/05.webp",
+          "width": 457,
+          "height": 348,
+          "label": "Main bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/06.webp",
+          "width": 471,
+          "height": 348,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/07.webp",
+          "width": 303,
+          "height": 376,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/08.webp",
+          "width": 306,
+          "height": 376,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/110-edgewood-ave/09.webp",
+          "width": 477,
+          "height": 345,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14268200",
       "slug": "184-westwood-ave",
-      "rank": 70,
+      "rank": 103,
       "group": "more",
       "score": 67,
       "isNew": false,
@@ -7616,7 +10979,7 @@ module.exports = {
     {
       "id": "self-nx6-478-crawford",
       "slug": "furnished-row-house-little-italy",
-      "rank": 71,
+      "rank": 104,
       "group": "more",
       "score": 67,
       "isNew": true,
@@ -7658,7 +11021,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.nx6.com/crawford/project-one-f5w4d-4ez64",
       "mapQuery": "Little Italy, Toronto",
-      "credit": "Owner photos via nx6.com",
+      "credit": "Photos: the owner, via nx6.com",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-row-house-little-italy/01.webp",
@@ -7719,7 +11082,7 @@ module.exports = {
     {
       "id": "self-C14211274",
       "slug": "284-albany-ave",
-      "rank": 72,
+      "rank": 105,
       "group": "more",
       "score": 67,
       "isNew": true,
@@ -7820,9 +11183,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-E14228702",
+      "slug": "47-king-edward-ave",
+      "rank": 106,
+      "group": "more",
+      "score": 67,
+      "isNew": true,
+      "bends": "plain inside, laid out almost like two flats",
+      "address": "47 King Edward Ave",
+      "neighborhood": "East York, by the Danforth",
+      "type": "Whole detached house",
+      "price": 3650,
+      "priceFormatted": "$3,650/mo",
+      "priceNote": "Heating, hydro and water extra",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1,500-2,000 (the sale listing says 1,100-1,500)",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Flexible",
+      "transit": "8 min walk to Woodbine station on Line 2",
+      "lat": 43.68943,
+      "lon": -79.31074,
+      "approx": false,
+      "subway": {
+        "station": "Woodbine",
+        "lat": 43.68641,
+        "lon": -79.31262,
+        "walkMin": 8,
+        "walkLabel": "8 min walk"
+      },
+      "oneLine": "A whole house 8 minutes from the subway, with a long fenced lawn and a big bare basement that would make a very good workshop.",
+      "photosSay": "A white front porch, a bay window, simple rooms in grey and white, and wooden worktops. The basement is clean and unfinished, with windows and its own door.",
+      "garden": {
+        "key": "seen",
+        "label": "Long lawn",
+        "text": "A long, flat, fully fenced lawn with a covered deck and a small blue shed, and almost no planting yet."
+      },
+      "watch": [
+        "The house is also for sale at $1,199,900, so ask what happens to your lease if it sells",
+        "There is a second kitchen upstairs and one bedroom is on the main floor",
+        "Heating, power and water come on top of the rent"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30564942/47-king-edward-avenue-toronto-woodbine-lumsden",
+      "mapQuery": "47 King Edward Ave, Toronto",
+      "credit": "Photos: Century 21 Parkland Ltd.",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Front porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Covered deck"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Basement"
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/47-king-edward-ave/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14239898",
       "slug": "123-kenilworth-ave",
-      "rank": 73,
+      "rank": 107,
       "group": "more",
       "score": 66,
       "isNew": false,
@@ -7955,7 +11421,7 @@ module.exports = {
     {
       "id": "self-C14255764",
       "slug": "123-kendal-ave",
-      "rank": 74,
+      "rank": 108,
       "group": "more",
       "score": 66,
       "isNew": false,
@@ -8064,7 +11530,7 @@ module.exports = {
     {
       "id": "self-W14272498",
       "slug": "25-mcclinchy-ave",
-      "rank": 75,
+      "rank": 109,
       "group": "more",
       "score": 66,
       "isNew": true,
@@ -8106,7 +11572,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30610765/25-mcclinchy-avenue-toronto-kingsway-south",
       "mapQuery": "25 McClinchy Ave, Toronto",
-      "credit": "HomeLife Superstars Real Estate Limited via realtor.ca",
+      "credit": "Photos: HomeLife Superstars Real Estate Limited via realtor.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/25-mcclinchy-ave/01.webp",
@@ -8167,7 +11633,7 @@ module.exports = {
     {
       "id": "self-vi-185545",
       "slug": "two-bedroom-flat-with-yard-the-annex",
-      "rank": 76,
+      "rank": 110,
       "group": "more",
       "score": 66,
       "isNew": true,
@@ -8270,7 +11736,7 @@ module.exports = {
     {
       "id": "self-C14239678",
       "slug": "158a-strachan-ave",
-      "rank": 77,
+      "rank": 111,
       "group": "more",
       "score": 65,
       "isNew": true,
@@ -8373,7 +11839,7 @@ module.exports = {
     {
       "id": "self-nesty-trinity-bellwoods-home",
       "slug": "furnished-victorian-house-trinity-bellwoods",
-      "rank": 78,
+      "rank": 112,
       "group": "more",
       "score": 65,
       "isNew": true,
@@ -8476,7 +11942,7 @@ module.exports = {
     {
       "id": "self-sh-178139",
       "slug": "furnished-brick-townhouse-the-beaches",
-      "rank": 79,
+      "rank": 113,
       "group": "more",
       "score": 65,
       "isNew": true,
@@ -8518,7 +11984,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.sabbaticalhomes.com/rental/178139",
       "mapQuery": "The Beaches, Toronto",
-      "credit": "Owner photos via SabbaticalHomes",
+      "credit": "Photos: the owners, via SabbaticalHomes",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/furnished-brick-townhouse-the-beaches/01.webp",
@@ -8579,7 +12045,7 @@ module.exports = {
     {
       "id": "self-E14164246",
       "slug": "5-dieppe-rd",
-      "rank": 80,
+      "rank": 114,
       "group": "more",
       "score": 63,
       "isNew": true,
@@ -8621,7 +12087,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30495730/5-dieppe-road-s-toronto-danforth-village-east-york",
       "mapQuery": "5 Dieppe Rd, Toronto",
-      "credit": "RE/MAX West Realty Inc.",
+      "credit": "Photos: RE/MAX West Realty Inc.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/5-dieppe-rd/01.webp",
@@ -8682,7 +12148,7 @@ module.exports = {
     {
       "id": "self-E14112964",
       "slug": "79-blantyre-ave-upper",
-      "rank": 81,
+      "rank": 115,
       "group": "more",
       "score": 63,
       "isNew": true,
@@ -8785,7 +12251,7 @@ module.exports = {
     {
       "id": "self-W14082240",
       "slug": "103-keele-st",
-      "rank": 82,
+      "rank": 116,
       "group": "more",
       "score": 63,
       "isNew": true,
@@ -8886,9 +12352,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-W14189940",
+      "slug": "116-medland-st-unit-b",
+      "rank": 117,
+      "group": "more",
+      "score": 63,
+      "isNew": true,
+      "bends": "a flat in a shared house, with a yard that may be shared",
+      "address": "116 Medland St, Unit B",
+      "neighborhood": "The Junction, near High Park",
+      "type": "Main floor of a brick house split into three",
+      "price": 2695,
+      "priceFormatted": "$2,695/mo",
+      "priceNote": "Plus 40% of the utilities and your own internet.",
+      "beds": "2",
+      "baths": "1",
+      "sqft": "700 to 1,100",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Flexible, on the market now",
+      "transit": "14 minutes on foot to High Park station and 16 to Keele. Allow about 45 minutes to Spadina and King.",
+      "lat": 43.66156,
+      "lon": -79.46551,
+      "approx": false,
+      "subway": {
+        "station": "High Park",
+        "lat": 43.65394,
+        "lon": -79.46667,
+        "walkMin": 14,
+        "walkLabel": "14 min walk"
+      },
+      "oneLine": "The ground floor of an old brick house, with a door from the kitchen to a big yard under a huge tree, for $2,695.",
+      "photosSay": "Empty, plain and bright, with tall windows, a basic white kitchen and a sunny room looking over the yard. Nothing is staged.",
+      "garden": {
+        "key": "partial",
+        "label": "Big, partly paved",
+        "text": "A deep fenced yard with a very large tree and a stone-edged bed. Much of the ground is paving under the leaves."
+      },
+      "watch": [
+        "Two other flats in the house, so ask who uses the yard",
+        "The listing mentions no storage or workshop space",
+        "Unfurnished, no parking, basic kitchen"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30523088/unit-b-116-medland-street-toronto-junction-area",
+      "mapQuery": "116 Medland St, Unit B, Toronto",
+      "credit": "Photos: REMAX Your Community Realty",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/01.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Yard"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Yard and tree"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/116-medland-st-unit-b/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-W14261318",
       "slug": "307-high-park-ave-main-and-upper-floors",
-      "rank": 83,
+      "rank": 118,
       "group": "more",
       "score": 62,
       "isNew": true,
@@ -8930,7 +12499,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.zolo.ca/toronto-real-estate/307-high-park-avenue/main",
       "mapQuery": "307 High Park Ave, main and upper floors, Toronto",
-      "credit": "CultureLink Realty Inc. via zolo.ca",
+      "credit": "Photos: CultureLink Realty Inc. via zolo.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/307-high-park-ave-main-and-upper-floors/01.webp",
@@ -8991,7 +12560,7 @@ module.exports = {
     {
       "id": "self-E14128356",
       "slug": "970-greenwood-ave",
-      "rank": 84,
+      "rank": 119,
       "group": "more",
       "score": 62,
       "isNew": true,
@@ -9092,9 +12661,215 @@ module.exports = {
       ]
     },
     {
+      "id": "self-W14104560",
+      "slug": "474-old-weston-rd",
+      "rank": 120,
+      "group": "more",
+      "score": 62,
+      "isNew": true,
+      "bends": "north of the Junction and a long walk from the subway",
+      "address": "474 Old Weston Rd",
+      "neighborhood": "Weston-Pellam Park, north of the Junction",
+      "type": "Whole semi-detached house",
+      "price": 3750,
+      "priceFormatted": "$3,750/mo",
+      "priceNote": "Plus utilities. Reduced from $3,875.",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1,100-1,500",
+      "furnishedKey": "part",
+      "furnishedLabel": "Part furnished",
+      "available": "Now",
+      "transit": "4 min walk to the St Clair streetcar, which runs to Line 1. The nearest subway station on foot is Caledonia, 27 min. Allow 50 to 60 min to Spadina and King.",
+      "lat": 43.67624,
+      "lon": -79.46405,
+      "approx": false,
+      "subway": {
+        "station": "Caledonia",
+        "lat": 43.6923,
+        "lon": -79.465,
+        "walkMin": 27,
+        "walkLabel": "27 min walk"
+      },
+      "oneLine": "A warmly renovated three-bedroom brick house with a garage, a garden shed and some furniture you can use, for $3,750.",
+      "photosSay": "Open living and dining rooms, a dark blue kitchen, old iron radiators and a bedroom with an octagonal window. The furniture was added by computer, so the rooms will look barer than this.",
+      "garden": {
+        "key": "partial",
+        "label": "Small and bare",
+        "text": "A small fenced back lawn with a wooden shed, shown in winter with brown grass and no real planting."
+      },
+      "watch": [
+        "Ask for unstaged photos and a list of the furniture that stays",
+        "The garden needs planting, so ask for a summer photo",
+        "It faces a through road, so check the traffic noise"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30430143/474-old-weston-road-toronto-weston-pellam-park",
+      "mapQuery": "474 Old Weston Rd, Toronto",
+      "credit": "Photos: Babiak Team Real Estate Brokerage, via realtor.ca",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/01.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/02.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/03.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/04.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Dining room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/05.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/06.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/07.webp",
+          "width": 1050,
+          "height": 591,
+          "label": "Garage"
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/08.webp",
+          "width": 1050,
+          "height": 591,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/474-old-weston-rd/09.webp",
+          "width": 1050,
+          "height": 591,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-W14110642",
+      "slug": "15-government-rd",
+      "rank": 121,
+      "group": "more",
+      "score": 62,
+      "isNew": true,
+      "bends": "far from the subway, unfurnished",
+      "address": "15 Government Rd",
+      "neighborhood": "The Kingsway",
+      "type": "Whole detached house, split over three levels",
+      "price": 5100,
+      "priceFormatted": "$5,100/mo",
+      "priceNote": "Listing sites disagree on whether heating is included",
+      "beds": "2 + den",
+      "baths": "2",
+      "sqft": "1,100-1,500",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now, date to be agreed",
+      "transit": "26 min walk to Old Mill station on Line 2, so you would lean on a bus or a bike",
+      "lat": 43.66011,
+      "lon": -79.50447,
+      "approx": false,
+      "subway": {
+        "station": "Old Mill",
+        "lat": 43.65,
+        "lon": -79.4949,
+        "walkMin": 26,
+        "walkLabel": "26 min walk"
+      },
+      "oneLine": "A plain two-bedroom house wrapped in big lawns, old trees and planted beds, with a garage and a quiet, leafy street.",
+      "photosSay": "Empty, light rooms with shutters and big windows onto greenery, a simple white kitchen and a dark wood-panelled entrance hall. The outdoor photos are from spring and the colours have been pushed hard.",
+      "garden": {
+        "key": "seen",
+        "label": "Big green garden",
+        "text": "Lawns on several sides with hedges, tall trees, planted beds and a stone table, though the front and side are open to the street."
+      },
+      "watch": [
+        "Some copies of the listing ask for a lease of three years or more, so confirm that 12 months is fine",
+        "Ask who cuts the grass and looks after the beds",
+        "No pets, and ask which bills are included"
+      ],
+      "listingUrl": "https://www.zolo.ca/toronto-real-estate/15-government-road",
+      "mapQuery": "15 Government Rd, Toronto",
+      "credit": "Photos: The Diamond Realty Inc.",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/01.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Front beds"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Side garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Entrance hall"
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/08.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/15-government-rd/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-vi-249259",
       "slug": "detached-house-seaton-village",
-      "rank": 85,
+      "rank": 122,
       "group": "more",
       "score": 60,
       "isNew": true,
@@ -9136,7 +12911,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.viewit.ca/BloorManning-Toronto-3bdrm-VIT=249259",
       "mapQuery": "Seaton Village, Toronto",
-      "credit": "The landlord, via Viewit.ca",
+      "credit": "Photos: The landlord, via Viewit.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/detached-house-seaton-village/01.webp",
@@ -9197,7 +12972,7 @@ module.exports = {
     {
       "id": "self-W14250254",
       "slug": "54-delemere-ave-main-floor",
-      "rank": 86,
+      "rank": 123,
       "group": "more",
       "score": 60,
       "isNew": true,
@@ -9239,7 +13014,7 @@ module.exports = {
       ],
       "listingUrl": "https://property.ca/toronto/54-delemere-avenue-york/unit-MainLevel-W14250254",
       "mapQuery": "54 Delemere Ave, main floor, Toronto",
-      "credit": "Homelife Regional Realty Ltd. via property.ca",
+      "credit": "Photos: Homelife Regional Realty Ltd. via property.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/54-delemere-ave-main-floor/01.webp",
@@ -9300,7 +13075,7 @@ module.exports = {
     {
       "id": "self-W14242282",
       "slug": "36-second-st-unit-2",
-      "rank": 87,
+      "rank": 124,
       "group": "more",
       "score": 60,
       "isNew": true,
@@ -9403,7 +13178,7 @@ module.exports = {
     {
       "id": "self-E14195920",
       "slug": "8b-frater-ave",
-      "rank": 88,
+      "rank": 125,
       "group": "more",
       "score": 60,
       "isNew": true,
@@ -9506,7 +13281,7 @@ module.exports = {
     {
       "id": "self-C14254692",
       "slug": "225-christie-st",
-      "rank": 89,
+      "rank": 126,
       "group": "more",
       "score": 59,
       "isNew": true,
@@ -9548,7 +13323,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30592184/225-christie-street-toronto-annex",
       "mapQuery": "225 Christie St, Toronto",
-      "credit": "Red Realty Group Inc.",
+      "credit": "Photos: Red Realty Group Inc.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/225-christie-st/01.webp",
@@ -9607,9 +13382,215 @@ module.exports = {
       ]
     },
     {
+      "id": "self-W13828678",
+      "slug": "71-bernice-cres",
+      "rank": 127,
+      "group": "more",
+      "score": 59,
+      "isNew": true,
+      "bends": "far from the subway, and the garden is not shown",
+      "address": "71 Bernice Cres",
+      "neighborhood": "Rockcliffe-Smythe, near Scarlett Rd and St Clair",
+      "type": "Whole detached bungalow with part-finished basement",
+      "price": 2500,
+      "priceFormatted": "$2,500/mo",
+      "priceNote": "Down from $3,250 in September. Heat and power extra.",
+      "beds": "2 + 1 in the basement",
+      "baths": "1",
+      "sqft": "700 to 1,100",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "Now",
+      "transit": "Jane station is a 36 minute walk, so you would take a bus first. Allow about an hour to Spadina and King.",
+      "lat": 43.66727,
+      "lon": -79.49762,
+      "approx": false,
+      "subway": {
+        "station": "Jane (Line 2)",
+        "lat": 43.6498853,
+        "lon": -79.484244,
+        "walkMin": 36,
+        "walkLabel": "36 min walk"
+      },
+      "oneLine": "A small, charming bungalow with arches, panelled doors and a claw-foot bath for $2,500, if you can live with a long bus and subway trip.",
+      "photosSay": "Empty, unstaged rooms with warm wood, paper lanterns and a glazed front porch, plus a new white kitchen with dark green tiles.",
+      "garden": {
+        "key": "unseen",
+        "label": "Not in photos",
+        "text": "One bedroom window shows a shed and a wooden fence, and older listings mention a fenced back yard, but there is no picture of it."
+      },
+      "watch": [
+        "Ask for a photo of the back garden before anything else",
+        "Try the bus trip at rush hour",
+        "It has been on the market for three months with two price cuts, so ask why"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30328238/71-bernice-crescent-toronto-rockcliffe-smythe",
+      "mapQuery": "71 Bernice Cres, Toronto",
+      "credit": "Photos: RE/MAX Professionals Inc., via realtor.ca",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/01.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/02.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/03.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Back bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Porch"
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/06.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bathroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/07.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/71-bernice-cres/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "self-W14258094",
+      "slug": "51-mcmurray-ave-unit-2",
+      "rank": 128,
+      "group": "more",
+      "score": 56,
+      "isNew": true,
+      "bends": "shared garden, newer building, a longer walk to the subway",
+      "address": "51 McMurray Ave, Unit 2",
+      "neighborhood": "The Junction",
+      "type": "Main floor of a 2018 house, owners in the building",
+      "price": 3450,
+      "priceFormatted": "$3,450/mo",
+      "priceNote": "Heat and water included. Electricity extra, internet $50 and parking $100 if you want them.",
+      "beds": "2",
+      "baths": "2",
+      "sqft": "About 1,100",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "1 February, 12-month lease",
+      "transit": "20 minutes on foot to High Park station, with buses nearby. Allow about 50 minutes to Spadina and King.",
+      "lat": 43.66674,
+      "lon": -79.47125,
+      "approx": false,
+      "subway": {
+        "station": "High Park",
+        "lat": 43.65394,
+        "lon": -79.46667,
+        "walkMin": 20,
+        "walkLabel": "20 min walk"
+      },
+      "oneLine": "An easy, warm main floor with heat included, owners in the building, a lawn outside and a playground next to it.",
+      "photosSay": "One open living room and kitchen with bookshelves, a wooden table and an electric fire. The bedroom furniture looks added by computer.",
+      "garden": {
+        "key": "partial",
+        "label": "Shared lawn, patio",
+        "text": "A fenced side garden with grass under a big tree and a paved terrace with a table, shared with the other households."
+      },
+      "watch": [
+        "Ask how many households share the garden",
+        "The listing mentions no storage or workshop space",
+        "Unfurnished, the furniture shown is not included"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30595761/2-51-mcmurray-avenue-toronto-junction-area",
+      "mapQuery": "51 McMurray Ave, Unit 2, Toronto",
+      "credit": "Photos: Right At Home Realty",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/01.webp",
+          "width": 1050,
+          "height": 787,
+          "label": "Shared garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/02.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/03.webp",
+          "width": 1050,
+          "height": 787,
+          "label": "Patio and lawn"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/04.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/05.webp",
+          "width": 1050,
+          "height": 788,
+          "label": "Bookshelves"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/06.webp",
+          "width": 600,
+          "height": 800,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Playground"
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/08.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/51-mcmurray-ave-unit-2/09.webp",
+          "width": 1050,
+          "height": 788,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14255686",
       "slug": "45-prince-philip-blvd",
-      "rank": 90,
+      "rank": 129,
       "group": "more",
       "score": 55,
       "isNew": true,
@@ -9712,7 +13693,7 @@ module.exports = {
     {
       "id": "self-C14236064",
       "slug": "415-ontario-st",
-      "rank": 91,
+      "rank": 130,
       "group": "more",
       "score": 55,
       "isNew": true,
@@ -9815,7 +13796,7 @@ module.exports = {
     {
       "id": "self-E14143238",
       "slug": "10-hamstead-ave",
-      "rank": 92,
+      "rank": 131,
       "group": "more",
       "score": 54,
       "isNew": true,
@@ -9857,7 +13838,7 @@ module.exports = {
       ],
       "listingUrl": "https://www.realtor.ca/real-estate/30472968/10-hamstead-avenue-toronto-woodbine-lumsden",
       "mapQuery": "10 Hamstead Ave, Toronto",
-      "credit": "RE/MAX Crossroads Realty Inc.",
+      "credit": "Photos: RE/MAX Crossroads Realty Inc.",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/10-hamstead-ave/01.webp",
@@ -9916,9 +13897,112 @@ module.exports = {
       ]
     },
     {
+      "id": "self-W14267178",
+      "slug": "278-caledonia-rd",
+      "rank": 132,
+      "group": "more",
+      "score": 54,
+      "isNew": true,
+      "bends": "further north, with a long trip downtown",
+      "address": "278 Caledonia Rd",
+      "neighborhood": "Caledonia-Fairbank, near Rogers Rd",
+      "type": "Whole detached bungalow with finished basement",
+      "price": 3900,
+      "priceFormatted": "$3,900/mo",
+      "priceNote": "Assume bills are extra",
+      "beds": "2 + 1 in the basement",
+      "baths": "2",
+      "sqft": "700 to 1,100 plus basement",
+      "furnishedKey": "no",
+      "furnishedLabel": "Unfurnished",
+      "available": "31 December 2026",
+      "transit": "About 19 minutes on foot to Caledonia on the Eglinton line, or 12 minutes to the St Clair streetcar. Allow about an hour to Spadina and King.",
+      "lat": 43.6829,
+      "lon": -79.4583,
+      "approx": false,
+      "subway": {
+        "station": "Caledonia (Line 5)",
+        "lat": 43.6921312,
+        "lon": -79.4656844,
+        "walkMin": 19,
+        "walkLabel": "19 min walk"
+      },
+      "oneLine": "A simple small bungalow for growing and making things, with a real vegetable plot, a garage on the lane and a whole basement.",
+      "photosSay": "Clean, plain cream rooms, a sunny front bedroom and an older dark wood kitchen. The basement is tiled and has a second kitchen.",
+      "garden": {
+        "key": "partial",
+        "label": "Half paved",
+        "text": "A concrete patio with a long bench comes first, then a fenced soil plot for vegetables with shrubs around it, bare in the winter photos."
+      },
+      "watch": [
+        "Confirm the whole house is yours, because an earlier version of the ad called the laundry shared",
+        "It was for sale at $879,000 this year and did not sell, so ask if the owner still plans to sell",
+        "It is on a bus route, so check the traffic noise in the front bedroom"
+      ],
+      "listingUrl": "https://www.realtor.ca/real-estate/30605223/278-caledonia-road-toronto-caledonia-fairbank",
+      "mapQuery": "278 Caledonia Rd, Toronto",
+      "credit": "Photos: PSR Brokerage, via realtor.ca",
+      "photos": [
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/01.webp",
+          "width": 1050,
+          "height": 705,
+          "label": "Front"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/02.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Vegetable plot"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/03.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Garden"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/04.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Living room"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/05.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/06.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Bedroom"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/07.webp",
+          "width": 1050,
+          "height": 700,
+          "label": "Patio"
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/08.webp",
+          "width": 1050,
+          "height": 655,
+          "label": ""
+        },
+        {
+          "src": "/assets/toronto/self-serve/278-caledonia-rd/09.webp",
+          "width": 1050,
+          "height": 700,
+          "label": ""
+        }
+      ]
+    },
+    {
       "id": "self-E14233668",
       "slug": "31-woodrow-ave",
-      "rank": 93,
+      "rank": 133,
       "group": "more",
       "score": 51,
       "isNew": true,
@@ -9960,7 +14044,7 @@ module.exports = {
       ],
       "listingUrl": "https://property.ca/toronto/31-woodrow-avenue-toronto/e14233668",
       "mapQuery": "31 Woodrow Ave, Toronto",
-      "credit": "Real Estate Homeward via property.ca",
+      "credit": "Photos: Real Estate Homeward via property.ca",
       "photos": [
         {
           "src": "/assets/toronto/self-serve/31-woodrow-ave/01.webp",
