@@ -1,0 +1,38 @@
+---
+permalink: /toronto/subway-walk/index.html
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>15 minutes’ walk from the subway</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+html,body{margin:0;height:100%;font:15px/1.45 Inter,system-ui,sans-serif;color:#16241d;background:#f4f1e8}
+body{display:flex;flex-direction:column}header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding:12px 16px}
+h1{margin:0;font:400 24px/1.15 Georgia,serif}header p{margin:2px 0 0;color:#56635c;font-size:13px}
+.key,.lines{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px}.key i{display:inline-block;width:14px;height:14px;margin-right:5px;border-radius:2px;vertical-align:-2px}
+button{min-height:36px;padding:6px 11px;border:1px solid #b9b5a9;border-radius:3px;background:#fff;color:#16241d;font:600 13px/1.2 inherit;font-family:inherit;cursor:pointer}button i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:50%;background:var(--c)}button[aria-pressed=false]{opacity:.5;text-decoration:line-through}button:focus-visible{outline:3px solid #b98a2f;outline-offset:2px}
+#map{flex:1;min-height:320px}#map .leaflet-tile-pane{filter:grayscale(1) brightness(1.06)}
+.pin{display:grid;box-sizing:border-box;width:max-content;min-width:28px;height:28px;padding:0 6px;transform:translate(-50%,-50%);place-items:center;border:2px solid #fff;border-radius:14px;background:#16392d;color:#fff;font:700 11px/1 Inter,sans-serif;box-shadow:0 1px 5px rgba(0,0,0,.4)}
+</style></head><body>
+<header><div><h1>15 minutes’ walk from the subway</h1><p>Real streets and paths, at a normal pace. Numbers are the six homes we liked.</p></div>
+<div class="key" id="key"></div><div class="lines" id="lines" role="group" aria-label="Lines shown"></div></header>
+<div id="map" aria-label="Map of areas within 15 minutes’ walk of a TTC station"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/assets/toronto/subway-walk.js?v=1"></script>
+<script>
+const homes = [{"n":73,"a":"Furnished house, Parkdale and Roncesvalles border","lat":43.6405,"lon":-79.4445,"approx":true},{"n":134,"a":"16 Springdale Blvd","lat":43.68591,"lon":-79.33302,"approx":false},{"n":4,"a":"Delaware House, Bloorcourt","lat":43.661,"lon":-79.4275,"approx":true},{"n":19,"a":"Delaware Home, Dovercourt","lat":43.661,"lon":-79.4275,"approx":true},{"n":11,"a":"Furnished Victorian house, High Park and the Junction","lat":43.657383,"lon":-79.470961,"approx":true},{"n":64,"a":"164 Langford Ave","lat":43.684,"lon":-79.34239,"approx":false}];
+const map = L.map("map", { zoomSnap: 0.25 });
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
+map.setView([43.69, -79.41], 11);
+fetch("/assets/toronto/subway-walk.json?v=1").then((r) => r.json()).then((data) => {
+  const walk = subwayWalk(map, data);
+  map.fitBounds(innerWidth < 700 ? [[43.63, -79.51], [43.735, -79.29]] : walk.bounds(), { padding: [16, 16] });
+  document.getElementById("key").innerHTML = [...walk.bands].reverse().map(([m, c], i) => `<span><i style="background:${c};opacity:.75"></i>${["Up to 5 min", "5 to 10", "10 to 15"][i]}</span>`).join("");
+  Object.keys(data.stops).forEach((l) => {
+    const b = document.createElement("button"); b.type = "button"; b.style.setProperty("--c", walk.colors[l]); b.innerHTML = `<i></i>Line ${l}${l === "6" ? " (tram)" : ""}`; b.setAttribute("aria-pressed", "true");
+    b.onclick = () => b.setAttribute("aria-pressed", String(walk.toggle(l))); document.getElementById("lines").append(b);
+  });
+  // Homes that share a rough spot share a pin.
+  const spots = Object.values(Object.groupBy(homes, (h) => `${h.lat},${h.lon}`)).map((g) => ({ ...g[0], n: g.map((h) => h.n).sort((a, b) => a - b).join(" · "), a: g.map((h) => h.a).join("<br>") }));
+  spots.forEach((h) => L.marker([h.lat, h.lon], { icon: L.divIcon({ className: "", html: `<span class="pin">${h.n}</span>`, iconSize: null }) }).addTo(map).bindPopup(`<strong>${h.a}</strong><br>${h.approx ? "Rough location, address not published" : ""}`));
+  document.body.dataset.ready = "1";
+});
+</script></body></html>

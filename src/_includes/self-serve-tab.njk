@@ -104,7 +104,7 @@
   </div>
   <p class="ss-shown" aria-live="polite"><b id="ss-count">{{ ss.near }}</b> of {{ ss.year }} homes shown</p>
   <div id="ss-map" class="broker-map ss-map" aria-label="Map of the homes shown and the subway stations"></div>
-  <p class="ss-map-key"><span style="--c:#16392d">The six we liked</span><span style="--c:#66756e">Everything else</span><span style="--c:#1f8a4c">Line 2</span>{% for l in ss.lines %}<span style="--c:{{ l.color }}">{{ l.name }}</span>{% endfor %}</p>
+  <p class="ss-map-key"><span style="--c:#16392d">The six we liked</span><span style="--c:#66756e">Everything else</span><span style="--c:#8fb8e8">Shaded blue: within 15 min walk of a station, darker is closer</span><a href="/toronto/subway-walk/" target="_blank" rel="noopener">Open the whole-city map ↗</a></p>
   <div class="ss-grid" id="ss-list">
   {% for home in ss.homes %}{% if home.section == "year" %}{{ miniCard(home) }}{% endif %}{% endfor %}
   </div>
@@ -129,4 +129,4 @@
   <div class="ss-grid">{% for home in ss.homes %}{% if home.section == "passed" %}{{ miniCard(home) }}{% endif %}{% endfor %}</div>
 </details>
 
-<footer class="broker-footer"><p>House order comes from ratings of the listing photos. Walks to the subway count Lines 1, 2, 4 and 5, not streetcars or GO trains. “About” means the address isn’t published, so the walk is measured from the neighbourhood. Listings and rents were checked on {{ ss.checked }}.</p></footer>
+<footer class="broker-footer"><p>House order comes from ratings of the listing photos. Walks follow real streets to the nearest station on Lines 1, 2, 4 and 5, not streetcars or GO trains. “About” means the address isn’t published, so the walk is measured from the neighbourhood. Listings and rents were checked on {{ ss.checked }}.</p></footer>

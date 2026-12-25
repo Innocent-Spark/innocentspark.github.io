@@ -417,12 +417,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Greenwood",
-        "walkMin": 7,
+        "walkMin": 10,
         "about": false,
-        "lat": 43.6825599,
-        "lon": -79.3302652,
-        "walkLabel": "7 min walk",
-        "label": "7 min walk to Greenwood"
+        "lat": 43.6827268,
+        "lon": -79.3303212,
+        "walkLabel": "10 min walk",
+        "label": "10 min walk to Greenwood"
       },
       "oneLine": "A finished white and tile kitchen that opens to a real lawn, a few minutes from the subway.",
       "photosSay": "Brass and wood in the kitchen, a round table under stained glass, a piano, simple bright bedrooms and a planted front garden.",
@@ -540,8 +540,8 @@ module.exports = {
         "station": "Ossington",
         "walkMin": 5,
         "about": true,
-        "lat": 43.6623783,
-        "lon": -79.42633,
+        "lat": 43.662226,
+        "lon": -79.42692,
         "walkLabel": "About 5 min walk",
         "label": "About 5 min walk to Ossington"
       },
@@ -656,8 +656,8 @@ module.exports = {
         "station": "Ossington",
         "walkMin": 5,
         "about": true,
-        "lat": 43.6623783,
-        "lon": -79.42633,
+        "lat": 43.662226,
+        "lon": -79.42692,
         "walkLabel": "About 5 min walk",
         "label": "About 5 min walk to Ossington"
       },
@@ -772,8 +772,8 @@ module.exports = {
         "station": "High Park",
         "walkMin": 10,
         "about": true,
-        "lat": 43.6538668,
-        "lon": -79.4668644,
+        "lat": 43.6538777,
+        "lon": -79.4669769,
         "walkLabel": "About 10 min walk",
         "label": "About 10 min walk to High Park"
       },
@@ -886,12 +886,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Donlands",
-        "walkMin": 10,
+        "walkMin": 8,
         "about": false,
-        "lat": 43.680854,
-        "lon": -79.337769,
-        "walkLabel": "10 min walk",
-        "label": "10 min walk to Donlands"
+        "lat": 43.6811869,
+        "lon": -79.3378179,
+        "walkLabel": "8 min walk",
+        "label": "8 min walk to Donlands"
       },
       "oneLine": "Furnished from March 1, with a front porch, a generous hall, a floor plan and the subway 10 minutes away, but the rent is high.",
       "photosSay": "Leaded windows, a painted mantel with exposed brick, a big wooden dining table and a white kitchen with a skylight. Two of the bedrooms are up in the attic.",
@@ -1371,12 +1371,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Mount Dennis (Line 5)",
-        "walkMin": 8,
+        "walkMin": 9,
         "about": false,
-        "lat": 43.68777,
-        "lon": -79.48789,
-        "walkLabel": "8 min walk",
-        "label": "8 min walk to Mount Dennis (Line 5)"
+        "lat": 43.6879956,
+        "lon": -79.4862032,
+        "walkLabel": "9 min walk",
+        "label": "9 min walk to Mount Dennis (Line 5)"
       },
       "oneLine": "A warm, colourful brick house with a wide porch, a proper entry hall and a long garden, and you can rent it with the furniture for $4,600.",
       "photosSay": "Dark wood trim, a white brick fireplace, a coral and pink kitchen that opens to the garden, and bedrooms full of plants. It is somebody's real home, with no staging.",
@@ -1484,12 +1484,12 @@ module.exports = {
       "approx": true,
       "subway": {
         "station": "Christie",
-        "walkMin": 20,
+        "walkMin": 15,
         "about": true,
-        "lat": 43.6641066,
-        "lon": -79.4183969,
-        "walkLabel": "About 20 min walk",
-        "label": "About 20 min walk to Christie"
+        "lat": 43.6641193,
+        "lon": -79.418289,
+        "walkLabel": "About 15 min walk",
+        "label": "About 15 min walk to Christie"
       },
       "oneLine": "One of the loveliest gardens on the list behind an old brick house full of books and wooden furniture, but it only comes free in mid-May.",
       "photosSay": "Panelled doors, radiators, a wide old staircase, a white kitchen, a freestanding tub and attic rooms lined with shelves. It feels grown-up and lived in.",
@@ -2049,12 +2049,12 @@ module.exports = {
       "approx": true,
       "subway": {
         "station": "Chester",
-        "walkMin": 5,
+        "walkMin": 10,
         "about": true,
-        "lat": 43.6782277,
-        "lon": -79.3525143,
-        "walkLabel": "About 5 min walk",
-        "label": "About 5 min walk to Chester"
+        "lat": 43.6782071,
+        "lon": -79.3525058,
+        "walkLabel": "About 10 min walk",
+        "label": "About 10 min walk to Chester"
       },
       "oneLine": "A furnished house with bills paid at $3,700 and a glass-walled kitchen facing thick greenery, good for a first seven months.",
       "photosSay": "A kitchen with a glass roof, a pale sofa beside a tall copper fireplace, art and books in most rooms, and an attic bedroom looking into the trees.",
@@ -2277,8 +2277,8 @@ module.exports = {
         "station": "Castle Frank",
         "walkMin": 15,
         "about": true,
-        "lat": 43.6734986,
-        "lon": -79.3690458,
+        "lat": 43.6735314,
+        "lon": -79.3690403,
         "walkLabel": "About 15 min walk",
         "label": "About 15 min walk to Castle Frank"
       },
@@ -2846,12 +2846,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Avenue (Line 5)",
-        "walkMin": 6,
+        "walkMin": 5,
         "about": false,
-        "lat": 43.705,
-        "lon": -79.40863,
-        "walkLabel": "6 min walk",
-        "label": "6 min walk to Avenue (Line 5)"
+        "lat": 43.7047072,
+        "lon": -79.4086228,
+        "walkLabel": "5 min walk",
+        "label": "5 min walk to Avenue (Line 5)"
       },
       "oneLine": "Old wood trim, a brick fireplace and a long, leafy garden that climbs to a timber summer house, for the same rent as 89 Fern.",
       "photosSay": "French doors, radiators, leaded glass and a glazed front porch. The kitchen opens to a sunny eating area with a wall of glass onto the patio.",
@@ -3669,12 +3669,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Woodbine",
-        "walkMin": 3,
+        "walkMin": 4,
         "about": false,
-        "lat": 43.6865,
-        "lon": -79.3128,
-        "walkLabel": "3 min walk",
-        "label": "3 min walk to Woodbine"
+        "lat": 43.6865006,
+        "lon": -79.3129062,
+        "walkLabel": "4 min walk",
+        "label": "4 min walk to Woodbine"
       },
       "oneLine": "A small, ordinary, cosy house with a long green garden, 3 minutes from the subway, for $3,000.",
       "photosSay": "Someone clearly enjoys living here: drawings on the fridge, a round kitchen table, small separate rooms and good light. Nothing fancy.",
@@ -3812,12 +3812,12 @@ module.exports = {
       "approx": true,
       "subway": {
         "station": "Dufferin",
-        "walkMin": 15,
+        "walkMin": 10,
         "about": true,
-        "lat": 43.6602635,
-        "lon": -79.4353869,
-        "walkLabel": "About 15 min walk",
-        "label": "About 15 min walk to Dufferin"
+        "lat": 43.6602397,
+        "lon": -79.435396,
+        "walkLabel": "About 10 min walk",
+        "label": "About 10 min walk to Dufferin"
       },
       "oneLine": "A cheerful furnished house with a planted garden beside a good park, if a bright upstairs office can be the child's room.",
       "photosSay": "Plaster arches, a green velvet sofa, trailing plants and rugs downstairs. Upstairs there is a mustard and white bedroom with stained glass, and an office with doors to a small balcony.",
@@ -4260,8 +4260,8 @@ module.exports = {
         "station": "O'Connor (Line 5)",
         "walkMin": 10,
         "about": false,
-        "lat": 43.7248261,
-        "lon": -79.3016823,
+        "lat": 43.7247794,
+        "lon": -79.3022795,
         "walkLabel": "10 min walk",
         "label": "10 min walk to O'Connor (Line 5)"
       },
@@ -4730,8 +4730,8 @@ module.exports = {
         "station": "Greenwood",
         "walkMin": 15,
         "about": true,
-        "lat": 43.6825599,
-        "lon": -79.3302652,
+        "lat": 43.6827268,
+        "lon": -79.3303212,
         "walkLabel": "About 15 min walk",
         "label": "About 15 min walk to Greenwood"
       },
@@ -5293,12 +5293,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "St. Clair West",
-        "walkMin": 17,
+        "walkMin": 15,
         "about": false,
-        "lat": 43.6842,
-        "lon": -79.4154,
-        "walkLabel": "17 min walk",
-        "label": "17 min walk to St. Clair West"
+        "lat": 43.6842942,
+        "lon": -79.4149805,
+        "walkLabel": "15 min walk",
+        "label": "15 min walk to St. Clair West"
       },
       "oneLine": "A storybook Tudor house backing onto the trees of Cedarvale Ravine, bigger than you want but with a rare setting.",
       "photosSay": "Stained glass, a wall of old bookshelves, a dark green kitchen and terracotta tiles. The back looks straight into ravine woods, photographed in snow.",
@@ -5406,12 +5406,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Birchmount (Line 5)",
-        "walkMin": 14,
+        "walkMin": 15,
         "about": false,
-        "lat": 43.7302,
-        "lon": -79.276953,
-        "walkLabel": "14 min walk",
-        "label": "14 min walk to Birchmount (Line 5)"
+        "lat": 43.7300877,
+        "lon": -79.2775351,
+        "walkLabel": "15 min walk",
+        "label": "15 min walk to Birchmount (Line 5)"
       },
       "oneLine": "The garden is close to a private park, with willows, vegetable beds and a lawn big enough for football, all for your use only.",
       "photosSay": "The garden is the star. Inside there are leather sofas, plants, a white kitchen with a gas stove and the laundry in it, and simple upstairs bedrooms with a small office.",
@@ -6084,12 +6084,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Yorkdale",
-        "walkMin": 12,
+        "walkMin": 15,
         "about": false,
-        "lat": 43.7247,
-        "lon": -79.44755,
-        "walkLabel": "12 min walk",
-        "label": "12 min walk to Yorkdale"
+        "lat": 43.7239732,
+        "lon": -79.4473177,
+        "walkLabel": "15 min walk",
+        "label": "15 min walk to Yorkdale"
       },
       "oneLine": "A plain little brick house with a huge lawn, a vegetable patch, a shed and an unfinished basement for woodworking, at a very fair rent.",
       "photosSay": "Honest photos of a home someone lives in, with a wall of pictures, a long wooden table and bedrooms under the sloping roof. The kitchen is simple and white.",
@@ -6310,12 +6310,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Keele",
-        "walkMin": 7,
+        "walkMin": 4,
         "about": false,
-        "lat": 43.655423,
-        "lon": -79.460058,
-        "walkLabel": "7 min walk",
-        "label": "7 min walk to Keele"
+        "lat": 43.6555445,
+        "lon": -79.4596015,
+        "walkLabel": "4 min walk",
+        "label": "4 min walk to Keele"
       },
       "oneLine": "A 1920s brick house with wood panelling, stained glass and a stone fireplace, 7 minutes from the subway and close to High Park.",
       "photosSay": "French doors between small separate rooms, a plain old white kitchen, a breakfast nook with garden doors and a sunny little office. They were taken for the 2023 sale, so the furniture is gone and things may have changed.",
@@ -6679,12 +6679,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Eglinton",
-        "walkMin": 5,
+        "walkMin": 3,
         "about": false,
-        "lat": 43.7054,
-        "lon": -79.3983,
-        "walkLabel": "5 min walk",
-        "label": "5 min walk to Eglinton"
+        "lat": 43.706129,
+        "lon": -79.3984644,
+        "walkLabel": "3 min walk",
+        "label": "3 min walk to Eglinton"
       },
       "oneLine": "A furnished brick house 5 minutes from the subway, with a wide lawn and a swing set already there, for six to twelve months.",
       "photosSay": "Leaded windows, a stone fireplace and a small porch, with a bright white kitchen and plain, sparse furniture. It is clean and practical more than characterful.",
@@ -6792,12 +6792,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "College",
-        "walkMin": 16,
+        "walkMin": 15,
         "about": false,
-        "lat": 43.660661,
-        "lon": -79.382795,
-        "walkLabel": "16 min walk",
-        "label": "16 min walk to College"
+        "lat": 43.6606688,
+        "lon": -79.3827748,
+        "walkLabel": "15 min walk",
+        "label": "15 min walk to College"
       },
       "oneLine": "A central red-brick house with a tall, sunny living room, an ivy-covered back garden and a sauna, at the top of your budget.",
       "photosSay": "A pointed brick front, a double-height living room with a fireplace, a long wooden table and dark kitchen cupboards. The staircases are open, with gaps between the steps and glass sides.",
@@ -7133,8 +7133,8 @@ module.exports = {
         "station": "St. Clair West",
         "walkMin": 15,
         "about": true,
-        "lat": 43.6850034,
-        "lon": -79.4153079,
+        "lat": 43.6842942,
+        "lon": -79.4149805,
         "walkLabel": "About 15 min walk",
         "label": "About 15 min walk to St. Clair West"
       },
@@ -7246,8 +7246,8 @@ module.exports = {
         "station": "Eglinton",
         "walkMin": 5,
         "about": false,
-        "lat": 43.7053528,
-        "lon": -79.3983076,
+        "lat": 43.706129,
+        "lon": -79.3984644,
         "walkLabel": "5 min walk",
         "label": "5 min walk to Eglinton"
       },
@@ -7357,12 +7357,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Rosedale",
-        "walkMin": 7,
+        "walkMin": 8,
         "about": false,
-        "lat": 43.6769,
-        "lon": -79.3889,
-        "walkLabel": "7 min walk",
-        "label": "7 min walk to Rosedale"
+        "lat": 43.6770149,
+        "lon": -79.3886371,
+        "walkLabel": "8 min walk",
+        "label": "8 min walk to Rosedale"
       },
       "oneLine": "An old white house at the end of a quiet lane, with a walled courtyard full of plants and two subway stations close by.",
       "photosSay": "Someone's real home, with a fireplace, a long wooden table, a white kitchen opening to the courtyard and a big attic room under the roof. There is no staging.",
@@ -7583,12 +7583,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Dufferin",
-        "walkMin": 7,
+        "walkMin": 8,
         "about": false,
-        "lat": 43.6602,
-        "lon": -79.4355,
-        "walkLabel": "7 min walk",
-        "label": "7 min walk to Dufferin"
+        "lat": 43.6602397,
+        "lon": -79.435396,
+        "walkLabel": "8 min walk",
+        "label": "8 min walk to Dufferin"
       },
       "oneLine": "A plain, warm brick semi with a porch bench and a proper soil garden, 7 minutes from the subway.",
       "photosSay": "Covered porch, bay window, French doors between small separate rooms, and a friendly kitchen with wood cabinets and patterned tiles. Lived-in, not flipped.",
@@ -7728,8 +7728,8 @@ module.exports = {
         "station": "Dundas West",
         "walkMin": 11,
         "about": false,
-        "lat": 43.6568,
-        "lon": -79.4527,
+        "lat": 43.6574458,
+        "lon": -79.4511391,
         "walkLabel": "11 min walk",
         "label": "11 min walk to Dundas West"
       },
@@ -7952,12 +7952,12 @@ module.exports = {
       "approx": true,
       "subway": {
         "station": "Ossington",
-        "walkMin": 10,
+        "walkMin": 5,
         "about": true,
-        "lat": 43.6623783,
-        "lon": -79.42633,
-        "walkLabel": "About 10 min walk",
-        "label": "About 10 min walk to Ossington"
+        "lat": 43.662226,
+        "lon": -79.42692,
+        "walkLabel": "About 5 min walk",
+        "label": "About 5 min walk to Ossington"
       },
       "oneLine": "A furnished brick house with a deep front porch facing a park, open for a full year, and the owner offers a crib.",
       "photosSay": "Porch with a wooden bench, gas fireplace, bay window over the trees and a dark kitchen with red tiles. The phone photos are undated and could be several years old.",
@@ -8178,12 +8178,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Lawrence",
-        "walkMin": 6,
+        "walkMin": 3,
         "about": false,
-        "lat": 43.7251,
-        "lon": -79.4022,
-        "walkLabel": "6 min walk",
-        "label": "6 min walk to Lawrence"
+        "lat": 43.7263497,
+        "lon": -79.4024188,
+        "walkLabel": "3 min walk",
+        "label": "3 min walk to Lawrence"
       },
       "oneLine": "A small detached brick house with a deep porch, a garden and a garage, 6 minutes from the subway, for $4,500.",
       "photosSay": "Stained glass by the stairs, a white brick fireplace, plate rails in the dining room and an older cream kitchen that opens to a sunny breakfast room. The rooms are empty and honestly shown.",
@@ -8404,12 +8404,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Mount Pleasant (Line 5)",
-        "walkMin": 15,
+        "walkMin": 14,
         "about": false,
-        "lat": 43.7089,
-        "lon": -79.3903,
-        "walkLabel": "15 min walk",
-        "label": "15 min walk to Mount Pleasant (Line 5)"
+        "lat": 43.7085057,
+        "lon": -79.3901659,
+        "walkLabel": "14 min walk",
+        "label": "14 min walk to Mount Pleasant (Line 5)"
       },
       "oneLine": "A leafy brick semi with a long, green, fully fenced garden and a sunroom looking onto it, for $550 a month less than 89 Fern Ave.",
       "photosSay": "Separate living and dining rooms, a plain white kitchen, three modest bedrooms and a bright back room with big windows. Each furnished picture is AI staged, and the same rooms are also shown empty.",
@@ -8624,12 +8624,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Donlands",
-        "walkMin": 19,
+        "walkMin": 16,
         "about": false,
-        "lat": 43.681,
-        "lon": -79.3377,
-        "walkLabel": "19 min walk",
-        "label": "19 min walk to Donlands"
+        "lat": 43.6811869,
+        "lon": -79.3378179,
+        "walkLabel": "16 min walk",
+        "label": "16 min walk to Donlands"
       },
       "oneLine": "A compact, properly lived-in house with a sunny deck off the kitchen and a long, narrow garden.",
       "photosSay": "Books, records, plants and warm light. An older wood kitchen opens straight onto the deck. These are honest phone photos with no staging.",
@@ -8995,8 +8995,8 @@ module.exports = {
         "station": "Main Street",
         "walkMin": 9,
         "about": false,
-        "lat": 43.6890489,
-        "lon": -79.3016043,
+        "lat": 43.6890355,
+        "lon": -79.3015866,
         "walkLabel": "9 min walk",
         "label": "9 min walk to Main Street"
       },
@@ -9219,12 +9219,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Woodbine",
-        "walkMin": 13,
+        "walkMin": 15,
         "about": false,
-        "lat": 43.6865,
-        "lon": -79.3128,
-        "walkLabel": "13 min walk",
-        "label": "13 min walk to Woodbine"
+        "lat": 43.6865006,
+        "lon": -79.3129062,
+        "walkLabel": "15 min walk",
+        "label": "15 min walk to Woodbine"
       },
       "oneLine": "A friendly little bungalow with a wide porch and a blue wooden garage that would make a good workshop.",
       "photosSay": "Small, cheerful rooms, a full-width porch and big trees behind. A bit dated, in a nice way.",
@@ -9590,8 +9590,8 @@ module.exports = {
         "station": "Main Street",
         "walkMin": 16,
         "about": false,
-        "lat": 43.689,
-        "lon": -79.3017,
+        "lat": 43.6890355,
+        "lon": -79.3015866,
         "walkLabel": "16 min walk",
         "label": "16 min walk to Main Street"
       },
@@ -9703,8 +9703,8 @@ module.exports = {
         "station": "High Park",
         "walkMin": 16,
         "about": false,
-        "lat": 43.654,
-        "lon": -79.4668,
+        "lat": 43.6538777,
+        "lon": -79.4669769,
         "walkLabel": "16 min walk",
         "label": "16 min walk to High Park"
       },
@@ -10599,12 +10599,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Woodbine",
-        "walkMin": 8,
+        "walkMin": 9,
         "about": false,
-        "lat": 43.68641,
-        "lon": -79.31262,
-        "walkLabel": "8 min walk",
-        "label": "8 min walk to Woodbine"
+        "lat": 43.6865006,
+        "lon": -79.3129062,
+        "walkLabel": "9 min walk",
+        "label": "9 min walk to Woodbine"
       },
       "oneLine": "A whole house 8 minutes from the subway, with a long fenced lawn and a big bare basement that would make a very good workshop.",
       "photosSay": "A white front porch, a bay window, simple rooms in grey and white, and wooden worktops. The basement is clean and unfinished, with windows and its own door.",
@@ -10940,8 +10940,8 @@ module.exports = {
         "station": "Laird (Line 5)",
         "walkMin": 3,
         "about": false,
-        "lat": 43.71325,
-        "lon": -79.36528,
+        "lat": 43.7136337,
+        "lon": -79.3648275,
         "walkLabel": "3 min walk",
         "label": "3 min walk to Laird (Line 5)"
       },
@@ -11392,8 +11392,8 @@ module.exports = {
         "station": "Coxwell",
         "walkMin": 6,
         "about": false,
-        "lat": 43.6841,
-        "lon": -79.323,
+        "lat": 43.6842723,
+        "lon": -79.3230943,
         "walkLabel": "6 min walk",
         "label": "6 min walk to Coxwell"
       },
@@ -11503,12 +11503,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Dupont",
-        "walkMin": 5,
+        "walkMin": 6,
         "about": false,
-        "lat": 43.6747,
-        "lon": -79.40698,
-        "walkLabel": "5 min walk",
-        "label": "5 min walk to Dupont"
+        "lat": 43.6749598,
+        "lon": -79.4071085,
+        "walkLabel": "6 min walk",
+        "label": "6 min walk to Dupont"
       },
       "oneLine": "The smart choice on this list, renovated and part furnished, 5 minutes from the subway with leafy fences around a stone patio.",
       "photosSay": "Pale wood floors, a soft cream kitchen with marble-look counters, large bedrooms and simple furniture. The outside is an ordinary brick townhouse behind a big spruce.",
@@ -12213,8 +12213,8 @@ module.exports = {
         "station": "Greenwood",
         "walkMin": 17,
         "about": false,
-        "lat": 43.6826,
-        "lon": -79.3303,
+        "lat": 43.6827268,
+        "lon": -79.3303212,
         "walkLabel": "17 min walk",
         "label": "17 min walk to Greenwood"
       },
@@ -12326,8 +12326,8 @@ module.exports = {
         "station": "St. Clair West",
         "walkMin": 13,
         "about": false,
-        "lat": 43.68425,
-        "lon": -79.4154,
+        "lat": 43.6842942,
+        "lon": -79.4149805,
         "walkLabel": "13 min walk",
         "label": "13 min walk to St. Clair West"
       },
@@ -12550,12 +12550,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Christie",
-        "walkMin": 8,
+        "walkMin": 9,
         "about": false,
-        "lat": 43.6641,
-        "lon": -79.4184,
-        "walkLabel": "8 min walk",
-        "label": "8 min walk to Christie"
+        "lat": 43.6641193,
+        "lon": -79.418289,
+        "walkLabel": "9 min walk",
+        "label": "9 min walk to Christie"
       },
       "oneLine": "A freshly renovated three-bedroom home with a small lawn, 8 minutes from the subway in a neighbourhood you would enjoy.",
       "photosSay": "White walls, a white and oak kitchen with doors to the back, a green powder room and plenty of built-in cupboards. It is smart and polished, with little left of the old house.",
@@ -12772,8 +12772,8 @@ module.exports = {
         "station": "Dupont",
         "walkMin": 9,
         "about": false,
-        "lat": 43.6747,
-        "lon": -79.40698,
+        "lat": 43.6749598,
+        "lon": -79.4071085,
         "walkLabel": "9 min walk",
         "label": "9 min walk to Dupont"
       },
@@ -12885,8 +12885,8 @@ module.exports = {
         "station": "Royal York",
         "walkMin": 13,
         "about": false,
-        "lat": 43.6482,
-        "lon": -79.5113,
+        "lat": 43.648411,
+        "lon": -79.5100841,
         "walkLabel": "13 min walk",
         "label": "13 min walk to Royal York"
       },
@@ -13026,12 +13026,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Laird (Line 5)",
-        "walkMin": 9,
+        "walkMin": 10,
         "about": false,
-        "lat": 43.7132181,
-        "lon": -79.3650287,
-        "walkLabel": "9 min walk",
-        "label": "9 min walk to Laird (Line 5)"
+        "lat": 43.7136337,
+        "lon": -79.3648275,
+        "walkLabel": "10 min walk",
+        "label": "10 min walk to Laird (Line 5)"
       },
       "oneLine": "An ordinary family house with a wide fenced garden, a covered back porch and big trees, 9 minutes from the new Eglinton line.",
       "photosSay": "A lived-in home with bookshelves and plants, an older white galley kitchen with doors to the garden, and a bedroom that opens onto a balcony. Outside, paint is peeling and the brickwork needs care.",
@@ -13126,13 +13126,13 @@ module.exports = {
       "lon": -79.46551,
       "approx": false,
       "subway": {
-        "station": "High Park",
-        "walkMin": 14,
+        "station": "Keele",
+        "walkMin": 13,
         "about": false,
-        "lat": 43.65394,
-        "lon": -79.46667,
-        "walkLabel": "14 min walk",
-        "label": "14 min walk to High Park"
+        "lat": 43.6555445,
+        "lon": -79.4596015,
+        "walkLabel": "13 min walk",
+        "label": "13 min walk to Keele"
       },
       "oneLine": "The ground floor of an old brick house, with a door from the kitchen to a big yard under a huge tree, for $2,695.",
       "photosSay": "Empty, plain and bright, with tall windows, a basic white kitchen and a sunny room looking over the yard. Nothing is staged.",
@@ -13242,8 +13242,8 @@ module.exports = {
         "station": "Christie",
         "walkMin": 10,
         "about": true,
-        "lat": 43.6641066,
-        "lon": -79.4183969,
+        "lat": 43.6641193,
+        "lon": -79.418289,
         "walkLabel": "About 10 min walk",
         "label": "About 10 min walk to Christie"
       },
@@ -13569,8 +13569,8 @@ module.exports = {
         "station": "Pape",
         "walkMin": 12,
         "about": false,
-        "lat": 43.6799,
-        "lon": -79.3447,
+        "lat": 43.6798128,
+        "lon": -79.3447188,
         "walkLabel": "12 min walk",
         "label": "12 min walk to Pape"
       },
@@ -13801,8 +13801,8 @@ module.exports = {
         "station": "Runnymede",
         "walkMin": 4,
         "about": false,
-        "lat": 43.6517,
-        "lon": -79.4759,
+        "lat": 43.6518309,
+        "lon": -79.4754733,
         "walkLabel": "4 min walk",
         "label": "4 min walk to Runnymede"
       },
@@ -13938,8 +13938,8 @@ module.exports = {
         "station": "Runnymede",
         "walkMin": 12,
         "about": false,
-        "lat": 43.65176,
-        "lon": -79.4759,
+        "lat": 43.6518309,
+        "lon": -79.4754733,
         "walkLabel": "12 min walk",
         "label": "12 min walk to Runnymede"
       },
@@ -14050,12 +14050,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Laird (Line 5)",
-        "walkMin": 10,
+        "walkMin": 14,
         "about": false,
-        "lat": 43.71359,
-        "lon": -79.36488,
-        "walkLabel": "10 min walk",
-        "label": "10 min walk to Laird (Line 5)"
+        "lat": 43.7136337,
+        "lon": -79.3648275,
+        "walkLabel": "14 min walk",
+        "label": "14 min walk to Laird (Line 5)"
       },
       "oneLine": "A plain one-level brick house with a deep garden full of trees and a big unfinished basement room for woodworking.",
       "photosSay": "Empty rooms with old wood floors, a marble fireplace, a large front window and a clean, dated white kitchen. The basement is worn, with old carpet and a rough utility room.",
@@ -14504,8 +14504,8 @@ module.exports = {
         "station": "Keele",
         "walkMin": 15,
         "about": true,
-        "lat": 43.655569,
-        "lon": -79.4595795,
+        "lat": 43.6555445,
+        "lon": -79.4596015,
         "walkLabel": "About 15 min walk",
         "label": "About 15 min walk to Keele"
       },
@@ -14829,12 +14829,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Greenwood",
-        "walkMin": 9,
+        "walkMin": 10,
         "about": false,
-        "lat": 43.6825599,
-        "lon": -79.3302652,
-        "walkLabel": "9 min walk",
-        "label": "9 min walk to Greenwood"
+        "lat": 43.6827268,
+        "lon": -79.3303212,
+        "walkLabel": "10 min walk",
+        "label": "10 min walk to Greenwood"
       },
       "oneLine": "A porch-fronted semi nine minutes from the subway, with a large garden described but not shown. Worth one message to ask for photos.",
       "photosSay": "Freshly redone white rooms with a brick fireplace, a small stained-glass window, a dark wood staircase and a simple wood-fronted kitchen. All the rooms are empty.",
@@ -14944,8 +14944,8 @@ module.exports = {
         "station": "Dupont",
         "walkMin": 3,
         "about": false,
-        "lat": 43.6748,
-        "lon": -79.4069,
+        "lat": 43.6749598,
+        "lon": -79.4071085,
         "walkLabel": "3 min walk",
         "label": "3 min walk to Dupont"
       },
@@ -15174,12 +15174,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Coxwell",
-        "walkMin": 11,
+        "walkMin": 12,
         "about": false,
-        "lat": 43.68415,
-        "lon": -79.32304,
-        "walkLabel": "11 min walk",
-        "label": "11 min walk to Coxwell"
+        "lat": 43.6842723,
+        "lon": -79.3230943,
+        "walkLabel": "12 min walk",
+        "label": "12 min walk to Coxwell"
       },
       "oneLine": "A nearly new house with a sunny fenced lawn, 11 minutes from the subway, if you fancy something modern and low effort.",
       "photosSay": "Very high ceilings, a long glossy white and wood kitchen, glass railings and grey walls. All the rooms are empty and it feels cool more than cosy.",
@@ -15402,8 +15402,8 @@ module.exports = {
         "station": "Royal York",
         "walkMin": 17,
         "about": false,
-        "lat": 43.6483,
-        "lon": -79.5113,
+        "lat": 43.648411,
+        "lon": -79.5100841,
         "walkLabel": "17 min walk",
         "label": "17 min walk to Royal York"
       },
@@ -15513,12 +15513,12 @@ module.exports = {
       "approx": false,
       "subway": {
         "station": "Keele",
-        "walkMin": 5,
+        "walkMin": 6,
         "about": false,
-        "lat": 43.6554764,
-        "lon": -79.460021,
-        "walkLabel": "5 min walk",
-        "label": "5 min walk to Keele"
+        "lat": 43.6555445,
+        "lon": -79.4596015,
+        "walkLabel": "6 min walk",
+        "label": "6 min walk to Keele"
       },
       "oneLine": "An older brick house with its original staircase, minutes from the subway and High Park, if the back turns out to be a garden.",
       "photosSay": "A dark wood staircase and front door, a fireplace, radiators, an old wooden kitchen with an archway and a blue bathroom. The rooms are empty and a bit tired.",
@@ -15628,8 +15628,8 @@ module.exports = {
         "station": "Dupont",
         "walkMin": 9,
         "about": false,
-        "lat": 43.6747,
-        "lon": -79.407,
+        "lat": 43.6749598,
+        "lon": -79.4071085,
         "walkLabel": "9 min walk",
         "label": "9 min walk to Dupont"
       },
@@ -15720,7 +15720,7 @@ module.exports = {
       "section": "year"
     }
   ],
-  "near": 42,
+  "near": 45,
   "year": 101,
   "part": 24,
   "passed": 3,

@@ -152,3 +152,4 @@
 .ss-camera { position: relative; display: block; width: 22px; height: 22px; } .ss-camera::before { position: absolute; inset: 0; background: #fff; clip-path: polygon(50% 0, 100% 100%, 50% 78%, 0 100%); content: ""; } .ss-camera::after { position: absolute; inset: 3px 4px 3px; background: #c0471b; clip-path: polygon(50% 0, 100% 100%, 50% 78%, 0 100%); content: ""; }
 @media (max-width: 860px) { .ss-street-frame { grid-template-columns: minmax(0, 1fr); } .ss-street-frame iframe { height: 260px; } .ss-street-map { height: 240px; } }
 .ss-pin-raised { position: relative; } .ss-pin-raised::after { position: absolute; top: 29px; left: 50%; width: 3px; height: 16px; margin-left: -1.5px; background: var(--green-deep); content: ""; }
+.ss-map-key a { color: var(--green-deep); font-weight: 600; }

@@ -126,7 +126,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!window.L) return;
     map = L.map("ss-map", { scrollWheelZoom: false });
     drawTiles(map);
-    drawLines(map);
+    if (window.subwayWalk) fetch("/assets/toronto/subway-walk.json?v=1").then((r) => r.json()).then((d) => window.subwayWalk(map, d)).catch(() => drawLines(map));
+    else drawLines(map);
     homes.filter((h) => h.section === "pick" || h.section === "year").forEach((h) => {
       const size = h.section === "pick" ? 30 : 24;
       const pin = L.marker([h.lat, h.lon], { title: h.address, icon: L.divIcon({ className: "", html: `<span class="ss-pin is-${h.section}">${h.num}</span>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2] }), zIndexOffset: h.section === "pick" ? 1000 : 0 });
