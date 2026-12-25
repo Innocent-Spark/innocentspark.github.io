@@ -26,15 +26,17 @@
 </div>
 
 <div id="ss-map" class="broker-map ss-map" aria-label="Map of the self-serve homes and TTC Line 2 stations"></div>
+<p class="ss-map-key"><span style="--c:#16392d">Best fits</span><span style="--c:#9a6a1c">A first base</span><span style="--c:#a9552b">Bends the rules</span><span style="--c:#66756e">More to browse</span><span style="--c:#1f8a4c">Line 2 stations</span></p>
 
 <div class="listings-toolbar ss-toolbar">
   <div class="listings-toolbar-copy">
-    <p class="kicker"><span></span> Ranked by fit, from the photos</p>
+    <p class="kicker"><span></span> Ranked by fit within each group</p>
     <h2><span id="ss-count">{{ ss.homes | length }}</span> homes to look at</h2>
   </div>
   <div class="listings-controls">
     <div class="listing-filters ss-filters" role="group" aria-label="Filter self-serve homes">
       <button type="button" class="is-selected" data-ss-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-ss-filter="new" aria-pressed="false">New</button>
       <button type="button" data-ss-filter="subway" aria-pressed="false">≤ 12 min to subway</button>
       <button type="button" data-ss-filter="garden" aria-pressed="false">Garden in photos</button>
       <button type="button" data-ss-filter="under4" aria-pressed="false">Under $4,000</button>
@@ -44,9 +46,47 @@
   </div>
 </div>
 
-<div class="ss-stack">
-  {% for home in ss.homes %}
-  <article class="ss-card" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}" data-price="{{ home.price }}" data-walk="{{ home.subway.walkMin }}" data-garden="{{ home.garden.key }}" data-furnished="{{ home.furnishedKey }}">
+{% for group in ss.groups %}
+<section class="ss-group" data-ss-group="{{ group.key }}">
+  <div class="ss-group-head">
+    <h3>{{ group.title }} <span>{{ group.count }}</span></h3>
+    <p>{{ group.text }}</p>
+  </div>
+  <div class="{% if group.compact %}ss-grid{% else %}ss-stack{% endif %}">
+  {% for home in ss.homes %}{% if home.group == group.key %}{% if group.compact %}
+  <article class="ss-card ss-mini" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}" data-group="{{ home.group }}" data-new="{{ home.isNew }}" data-price="{{ home.price }}" data-walk="{{ home.subway.walkMin }}" data-garden="{{ home.garden.key }}" data-furnished="{{ home.furnishedKey }}">
+    <div class="ss-mini-photos">
+      {% for photo in home.photos %}{% if loop.index0 < 3 %}
+      <button class="listing-photo-btn ss-photo" type="button" data-gallery="{{ home.id }}" data-index="{{ loop.index0 }}" aria-label="Open photo {{ loop.index }} of {{ home.photos | length }}, {{ home.address }}">
+        <img src="{{ photo.src }}" alt="{{ home.address }}, {{ photo.label or 'photo ' + loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+        {% if loop.index0 == 2 and home.photos | length > 3 %}<span class="ss-photo-more">+{{ home.photos | length - 3 }}</span>{% endif %}
+      </button>
+      {% endif %}{% endfor %}
+    </div>
+    <div class="ss-mini-body">
+      <div class="ss-mini-head">
+        <h4>{{ home.rank }}. {{ home.address }}{% if home.isNew %} <em class="ss-new">New</em>{% endif %}</h4>
+        <span class="ss-price">{% if home.price %}{{ home.priceFormatted }}{% else %}Ask{% endif %}</span>
+      </div>
+      <p class="ss-mini-facts">{{ home.neighborhood }} · {{ home.beds }} bed · {{ home.furnishedLabel }} · {{ home.available }}</p>
+      <p>{{ home.oneLine }}</p>
+      {% if home.bends %}<p class="ss-bends"><strong>Bends the rules:</strong> {{ home.bends }}</p>{% endif %}
+      <p><em class="ss-garden is-{{ home.garden.key }}">{{ home.garden.label }}</em> {{ home.garden.text }}</p>
+      <p class="ss-mini-transit">{{ home.transit }}</p>
+      {% if home.priceNote %}<p class="ss-mini-transit">Rent: {{ home.priceNote }}</p>{% endif %}
+      <details><summary>Check first</summary><ul>{% for w in home.watch %}<li>{{ w }}</li>{% endfor %}</ul><p class="ss-credit">{{ home.credit }}</p></details>
+      <div class="ss-foot">
+        <div class="ss-vote" role="group" aria-label="Your verdict on {{ home.address }}">
+          <button type="button" data-vote="yes" aria-pressed="false">Yes</button>
+          <button type="button" data-vote="maybe" aria-pressed="false">Maybe</button>
+          <button type="button" data-vote="no" aria-pressed="false">No</button>
+        </div>
+        <a class="action-btn is-primary" href="{{ home.listingUrl }}" target="_blank" rel="noopener">Listing ↗</a>
+      </div>
+    </div>
+  </article>
+  {% else %}
+  <article class="ss-card" data-group="{{ home.group }}" data-new="{{ home.isNew }}" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}" data-price="{{ home.price }}" data-walk="{{ home.subway.walkMin }}" data-garden="{{ home.garden.key }}" data-furnished="{{ home.furnishedKey }}">
     <div class="ss-photos">
       {% for photo in home.photos %}{% if loop.index0 < 5 %}
       <button class="listing-photo-btn ss-photo" type="button" data-gallery="{{ home.id }}" data-index="{{ loop.index0 }}" aria-label="Open photo {{ loop.index }} of {{ home.photos | length }}, {{ home.address }}">
@@ -61,13 +101,15 @@
       <div class="ss-head">
         <span class="listing-code-badge ss-rank">{{ home.rank }}</span>
         <div class="ss-title">
-          <h3>{{ home.address }}</h3>
+          <h3>{{ home.address }}{% if home.isNew %} <em class="ss-new">New</em>{% endif %}</h3>
           <p>{{ home.neighborhood }} · {{ home.type }}</p>
         </div>
-        <span class="ss-price">{{ home.priceFormatted }}{% if home.priceNote %}<small>{{ home.priceNote }}</small>{% endif %}</span>
+        <span class="ss-price">{{ home.priceFormatted }}</span>
       </div>
 
       <p class="ss-oneline">{{ home.oneLine }}</p>
+
+      {% if home.bends %}<p class="ss-bends"><strong>Bends the rules:</strong> {{ home.bends }}</p>{% endif %}
 
       <div class="listing-facts-strip">
         <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
@@ -76,6 +118,7 @@
         <span class="spec-chip">{{ home.available }}</span>
       </div>
       <p class="ss-transit">{{ home.transit }}</p>
+      {% if home.priceNote %}<p class="ss-transit">Rent: {{ home.priceNote }}</p>{% endif %}
 
       <div class="ss-cols">
         <div><h4>What the photos show</h4><p>{{ home.photosSay }}</p></div>
@@ -97,8 +140,10 @@
       <p class="ss-credit">{{ home.credit }}</p>
     </div>
   </article>
-  {% endfor %}
-</div>
+  {% endif %}{% endif %}{% endfor %}
+  </div>
+</section>
+{% endfor %}
 <p id="ss-empty" class="ss-empty" hidden>No homes match this filter yet. Mark a home “Yes” or “Maybe” to see it here.</p>
 
 <div class="ss-share">
@@ -109,6 +154,13 @@
   <button type="button" id="ss-copy" class="action-btn is-primary">Copy my picks</button>
   <textarea id="ss-copy-text" aria-label="Your picks as text" readonly hidden></textarea>
 </div>
+
+{% if ss.later | length %}
+<details class="ss-misses" open>
+  <summary>Not free yet, but worth asking about ({{ ss.later | length }})</summary>
+  <ul>{% for m in ss.later %}<li><a href="{{ m.url }}" target="_blank" rel="noopener"><strong>{{ m.address }}</strong></a> <span>{{ m.price }}</span><p>{{ m.reason }}</p></li>{% endfor %}</ul>
+</details>
+{% endif %}
 
 {% if ss.nearMisses | length %}
 <details class="ss-misses">
