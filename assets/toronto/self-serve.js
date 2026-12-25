@@ -10,8 +10,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const pins = new Map();
   let map = null;
   let filter = "all";
+  let area = null;
 
   const matches = (h) => {
+    if (area && h.area !== area) return false;
     if (filter === "new") return h.isNew;
     if (filter === "subway") return h.subway.walkMin <= 12;
     if (filter === "garden") return h.garden.key === "seen";
@@ -58,6 +60,77 @@ document.addEventListener("DOMContentLoaded", () => {
     filterButtons.forEach((x) => { x.classList.toggle("is-selected", x === b); x.setAttribute("aria-pressed", String(x === b)); });
     render();
     frameMap();
+  }));
+
+  // Live Street View loads only when asked for, one at a time.
+  let openStreet = null;
+  function closeStreet() {
+    if (!openStreet) return;
+    openStreet.frame.replaceChildren();
+    openStreet.frame.hidden = true;
+    openStreet.button.setAttribute("aria-expanded", "false");
+    openStreet.button.textContent = "See the street here";
+    openStreet = null;
+  }
+  document.querySelectorAll("[data-street]").forEach((button) => button.addEventListener("click", () => {
+    const wasOpen = openStreet && openStreet.button === button;
+    closeStreet();
+    if (wasOpen) return;
+    const frame = button.closest(".ss-street").querySelector(".ss-street-frame");
+    const view = document.createElement("iframe");
+    view.src = button.dataset.street;
+    view.title = button.dataset.streetTitle;
+    view.allowFullscreen = true;
+    view.referrerPolicy = "no-referrer-when-downgrade";
+    frame.append(view);
+    frame.hidden = false;
+    button.setAttribute("aria-expanded", "true");
+    button.textContent = "Close the street";
+    openStreet = { button, frame };
+  }));
+
+  // Whose order: cards move within their group and the numbers and pins follow.
+  const orderButtons = [...document.querySelectorAll("[data-ss-order]")];
+  function setOrder(who) {
+    orderButtons.forEach((x) => { const on = x.dataset.ssOrder === who; x.classList.toggle("is-selected", on); x.setAttribute("aria-pressed", String(on)); });
+    let n = 0;
+    document.querySelectorAll("[data-ss-group]").forEach((g) => {
+      const list = g.querySelector(".ss-stack, .ss-grid");
+      [...list.querySelectorAll(".ss-card")].sort((a, b) => Number(b.dataset[who]) - Number(a.dataset[who])).forEach((c) => {
+        n += 1;
+        list.appendChild(c);
+        c.querySelector(".ss-num").textContent = n;
+        const home = homes.find((h) => h.id === c.dataset.ssId);
+        home.rank = n;
+        const el = pins.get(home.id) && pins.get(home.id).getElement();
+        if (el) el.querySelector(".ss-pin").textContent = n;
+      });
+    });
+  }
+  orderButtons.forEach((b) => b.addEventListener("click", () => setOrder(b.dataset.ssOrder)));
+
+  const areaButtons = [...document.querySelectorAll("[data-ss-area]")];
+  const areaNote = document.getElementById("ss-area-note");
+  function setArea(name) {
+    area = name;
+    areaButtons.forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.ssArea === name)));
+    areaNote.hidden = !name;
+    areaNote.innerHTML = "";
+    if (name) {
+      areaNote.append(`Only ${name}. `);
+      const clear = document.createElement("button");
+      clear.type = "button";
+      clear.textContent = "Show all areas";
+      clear.addEventListener("click", () => setArea(null));
+      areaNote.append(clear);
+    }
+    render();
+    frameMap();
+  }
+  areaButtons.forEach((b) => b.addEventListener("click", () => {
+    const same = area === b.dataset.ssArea;
+    setArea(same ? null : b.dataset.ssArea);
+    if (!same) document.querySelector(".ss-toolbar").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }));
 
   const copyBtn = document.getElementById("ss-copy");
