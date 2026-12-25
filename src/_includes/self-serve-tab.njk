@@ -3,7 +3,7 @@
       <div class="ss-street">
         <div><h4>{% if home.street.house or not home.approx %}The street{% else %}The area{% endif %}</h4>{% if home.street.line %}<p>{{ home.street.line }}{% if home.street.surprise %} {{ home.street.surprise }}{% endif %}</p>{% endif %}
         <p class="ss-street-meta">{% if home.street.house %}{% if not home.street.sure %}Probably this house, check the number. {% endif %}{% elif home.street.spot %}Nearby, not the house: {{ home.street.spot }}. {% else %}Opens near the address. {% endif %}{% if home.street.captured %}Google photo from {{ home.street.captured }}.{% endif %}</p></div>
-        <div class="ss-street-actions">{% if home.street.embed %}<button type="button" class="action-btn" data-street="{{ home.street.embed }}" data-street-title="Street View, {{ home.address }}" aria-expanded="false">See the street here</button>{% endif %}<a class="action-btn" href="{{ home.street.url }}" target="_blank" rel="noopener">Street View ↗</a></div>
+        <div class="ss-street-actions">{% if home.street.embed %}<button type="button" class="action-btn" data-street="{{ home.street.embed }}" data-street-title="Street View, {{ home.address }}" aria-expanded="false">See the street and map</button>{% endif %}<a class="action-btn" href="{{ home.street.url }}" target="_blank" rel="noopener">Street View ↗</a></div>
         <div class="ss-street-frame" hidden></div>
       </div>
 {% endmacro %}
@@ -71,10 +71,10 @@
         <a class="action-btn is-primary" href="{{ home.listingUrl }}" target="_blank" rel="noopener">Original listing on {{ home.source }} ↗</a>
         <a class="action-btn" href="https://www.google.com/maps/search/?api=1&amp;query={{ (home.mapQuery) | urlencode }}" target="_blank" rel="noopener">Google Maps ↗</a>
       </div>
-      <details class="ss-more"><summary>Garden, street and things to check</summary>
+      {{ streetBlock(home) }}
+      <details class="ss-more"><summary>Garden and things to check</summary>
         <p>{{ home.photosSay }}</p><p>{{ home.garden.text }}</p>
         <ul>{% for w in home.watch %}<li>{{ w }}</li>{% endfor %}</ul>
-        {{ streetBlock(home) }}
         <p class="ss-credit">{{ home.credit }}</p>
       </details>
     </div>

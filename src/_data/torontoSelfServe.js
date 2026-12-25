@@ -501,13 +501,13 @@ module.exports = {
         }
       ],
       "street": {
-        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.68591,-79.33302",
-        "embed": "",
-        "line": "",
+        "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.6856,-79.33295&heading=345",
+        "embed": "https://www.google.com/maps?layer=c&cbll=43.68591,-79.33302&cbp=11,0,0,0,0&output=svembed",
+        "line": "Old houses with covered porches and thickly planted front gardens.",
         "surprise": "",
         "captured": "",
-        "house": false,
-        "sure": false,
+        "house": true,
+        "sure": true,
         "spot": ""
       },
       "num": 134,

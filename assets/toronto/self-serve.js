@@ -53,14 +53,44 @@ document.addEventListener("DOMContentLoaded", () => {
       .forEach((c) => list.appendChild(c));
   }));
 
+  const drawLines = (target) => [{ name: "Line 2", color: "#1f8a4c", stations: line2 }, ...lines].forEach((l) => {
+    L.polyline(l.stations.map((s) => [s.lat, s.lon]), { color: l.color, weight: 4, opacity: 0.75, interactive: false }).addTo(target);
+    l.stations.forEach((s) => L.circleMarker([s.lat, s.lon], { radius: 4, color: "#fff", weight: 2, fillColor: l.color, fillOpacity: 1 }).addTo(target).bindTooltip(`${s.name}, ${l.name}`));
+  });
+  const drawTiles = (target) => L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "&copy; OpenStreetMap contributors" }).addTo(target);
+
+  // The map beside Street View: the home, where the photo was taken and which way it looks, and the subway.
+  function streetMap(el, note, h) {
+    note.textContent = `${h.approx ? "The address isn’t published, so the circle shows the rough area. " : ""}The arrow is where the street photo was taken. ${h.subway.label}.`;
+    if (!window.L) { el.remove(); return null; }
+    const m = L.map(el, { scrollWheelZoom: false });
+    drawTiles(m);
+    drawLines(m);
+    const home = [h.lat, h.lon];
+    if (h.approx) L.circle(home, { radius: 350, color: "#16392d", weight: 2, fillColor: "#16392d", fillOpacity: 0.12, interactive: false }).addTo(m);
+    L.marker(home, { title: h.address, icon: L.divIcon({ className: "", html: `<span class="ss-pin is-pick ss-pin-raised">${h.num}</span>`, iconSize: [30, 30], iconAnchor: [15, 46] }) }).addTo(m).bindTooltip(h.address);
+    const q = new URL(h.street.url).searchParams;
+    const camera = q.get("viewpoint").split(",").map(Number);
+    L.marker(camera, { title: "Street photo taken here", zIndexOffset: 500, icon: L.divIcon({ className: "", html: `<span class="ss-camera" style="transform:rotate(${Number(q.get("heading")) || 0}deg)"></span>`, iconSize: [22, 22], iconAnchor: [11, 11] }) }).addTo(m).bindTooltip("Street photo taken here");
+    // Show the station too when it is walkable; otherwise stay close enough to read the streets.
+    const points = [home, camera];
+    if (h.subway.walkMin <= 20) {
+      points.push([h.subway.lat, h.subway.lon]);
+      L.marker([h.subway.lat, h.subway.lon], { interactive: false, icon: L.divIcon({ className: "", iconSize: [0, 0] }) }).addTo(m).bindTooltip(h.subway.station, { permanent: true, direction: "top", offset: [0, -4] });
+    }
+    m.fitBounds(points, { paddingTopLeft: [36, 60], paddingBottomRight: [36, 36], maxZoom: 16 });
+    return m;
+  }
+
   // Live Street View loads only when asked for, one at a time.
   let openStreet = null;
   function closeStreet() {
     if (!openStreet) return;
+    if (openStreet.where) openStreet.where.remove();
     openStreet.frame.replaceChildren();
     openStreet.frame.hidden = true;
     openStreet.button.setAttribute("aria-expanded", "false");
-    openStreet.button.textContent = "See the street here";
+    openStreet.button.textContent = "See the street and map";
     openStreet = null;
   }
   document.querySelectorAll("[data-street]").forEach((button) => button.addEventListener("click", () => {
@@ -73,11 +103,16 @@ document.addEventListener("DOMContentLoaded", () => {
     view.title = button.dataset.streetTitle;
     view.allowFullscreen = true;
     view.referrerPolicy = "no-referrer-when-downgrade";
-    frame.append(view);
+    const place = document.createElement("div");
+    place.className = "ss-street-map";
+    const note = document.createElement("p");
+    note.className = "ss-street-note";
+    frame.append(view, place, note);
     frame.hidden = false;
+    const where = streetMap(place, note, homes.find((h) => h.id === button.closest(".ss-card").dataset.ssId));
     button.setAttribute("aria-expanded", "true");
-    button.textContent = "Close the street";
-    openStreet = { button, frame };
+    button.textContent = "Close";
+    openStreet = { button, frame, where };
   }));
 
   function frameMap() {
@@ -90,11 +125,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (map) { map.invalidateSize(); return; }
     if (!window.L) return;
     map = L.map("ss-map", { scrollWheelZoom: false });
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
-    [{ name: "Line 2", color: "#1f8a4c", stations: line2 }, ...lines].forEach((l) => {
-      L.polyline(l.stations.map((s) => [s.lat, s.lon]), { color: l.color, weight: 4, opacity: 0.75, interactive: false }).addTo(map);
-      l.stations.forEach((s) => L.circleMarker([s.lat, s.lon], { radius: 4, color: "#fff", weight: 2, fillColor: l.color, fillOpacity: 1 }).addTo(map).bindTooltip(`${s.name}, ${l.name}`));
-    });
+    drawTiles(map);
+    drawLines(map);
     homes.filter((h) => h.section === "pick" || h.section === "year").forEach((h) => {
       const size = h.section === "pick" ? 30 : 24;
       const pin = L.marker([h.lat, h.lon], { title: h.address, icon: L.divIcon({ className: "", html: `<span class="ss-pin is-${h.section}">${h.num}</span>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2] }), zIndexOffset: h.section === "pick" ? 1000 : 0 });
