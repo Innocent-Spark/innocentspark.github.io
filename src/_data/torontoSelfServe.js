@@ -11450,7 +11450,7 @@ module.exports = {
       }
     },
     {
-      "id": "self-nx6-478-crawford",
+      "id": "self-nx6-little-italy",
       "slug": "furnished-row-house-little-italy",
       "rank": 91,
       "group": "more",
