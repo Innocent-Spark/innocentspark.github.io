@@ -8,30 +8,33 @@
 <section class="sb-block">
   <h3>Two unfurnished homes we’d look for again</h3>
   <p class="sb-lead">Both have already leased. These are examples from your November list.</p>
-  <p class="sb-lead">At <a href="/toronto/#home-4-runnymede-rd" target="_blank" rel="noopener">4 Runnymede Road</a> we liked the two bedrooms, landscaped garden and basement with room for a workbench. Runnymede station was a nine-minute walk away.</p>
-  <p class="sb-lead"><a href="/toronto/#home-15-willard-gdns" target="_blank" rel="noopener">15 Willard Gardens</a> was on a quiet cul-de-sac near the trails, nine minutes from Jane station. We liked the basement and garage, and the floor plan made it easy to see how we’d use them.</p>
+  <p class="sb-lead">We liked the landscaped garden and the basement with room for a workbench in <a href="/toronto/#home-4-runnymede-rd" target="_blank" rel="noopener">the two-bedroom house</a>.</p>
+  <p class="sb-lead">In <a href="/toronto/#home-15-willard-gdns" target="_blank" rel="noopener">the house with a basement and garage</a>, the floor plan made it easy to picture where we’d set up a workshop.</p>
 </section>
 
 {% for g in torontoBrief.groups %}
 <section class="sb-block">
   <h3>{{ g.title }}</h3>
-  <p class="sb-lead">{{ g.note }}</p>
-  <div class="sb-list">
+  {% if g.note %}<p class="sb-lead">{{ g.note }}</p>{% endif %}
+  <div class="sb-list{% if g.styleOnly %} sb-examples{% endif %}">
   {% for b in g.homes %}{% for home in torontoSelfServe.homes %}{% if home.id == b.id %}
+    {% set caption = b.title or home.address %}
     <article class="ss-card sb-home" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}">
       {% if briefStandalone %}
-      <a class="sb-photos" href="{{ home.listingUrl }}" target="_blank" rel="noopener" aria-label="Open the listing for {{ home.address }}">{% for photo in home.photos %}{% if loop.index0 < 3 %}<img src="{{ photo.src }}" alt="{{ home.address }}, {{ photo.label or 'photo ' + loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}">{% endif %}{% endfor %}</a>
+      <a class="sb-photos" href="{{ home.listingUrl }}" target="_blank" rel="noopener" aria-label="Open the listing for {{ caption }}">{% for photo in home.photos %}{% if loop.index0 < 3 %}<img src="{{ photo.src }}" alt="{{ caption }}, {{ photo.label or 'photo ' + loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}">{% endif %}{% endfor %}</a>
       {% else %}
-      <div class="sb-photos">{{ photoButtons(home, 3) }}</div>
+      <div class="sb-photos">{{ photoButtons(home, 3, caption) }}</div>
       {% endif %}
       <div class="sb-copy">
         <div class="ss-mini-head">
-          <h4><span class="sb-num">{{ home.num }}</span> <a href="{{ home.listingUrl }}" target="_blank" rel="noopener">{{ home.address }}</a></h4>
+          <h4><span class="sb-num">{{ home.num }}</span> <a href="{{ home.listingUrl }}" target="_blank" rel="noopener">{{ caption }}</a></h4>
         </div>
+        {% if not g.styleOnly %}
         <p class="sb-facts">{{ home.beds | replace(" + office", " bed + office") }}{% if "office" not in (home.beds | string) %} bed{% endif %} · {{ home.baths }} bath · {{ home.furnishedLabel }}<br>{{ home.subway.label }}{% if torontoBrief.day[home.id].tram %} · Streetcar {{ torontoBrief.day[home.id].tram }}{% endif %} · Office {{ home.officeMin }} min</p>
-        <p>{{ b.why }}</p>
+        {% endif %}
+        {% if b.why %}<p>{{ b.why }}</p>{% endif %}
         {% if b.limit %}<p>{{ b.limit }}</p>{% endif %}
-        {% if not briefStandalone %}{{ streetBlock(home) }}{% endif %}
+        {% if not briefStandalone and not g.styleOnly %}{{ streetBlock(home) }}{% endif %}
       </div>
     </article>
   {% endif %}{% endfor %}{% endfor %}
@@ -62,8 +65,8 @@
   <p class="sb-lead">Walking times to playgrounds, libraries and EarlyON centres are in minutes.</p>
   <div class="sb-scroll"><table class="sb-table">
     <thead><tr><th scope="col">Home</th><th scope="col">Playground</th><th scope="col">Library</th><th scope="col">EarlyON centre</th><th scope="col">Cafés within 10 min</th><th scope="col">Office by TTC</th></tr></thead>
-    <tbody>{% for g in torontoBrief.groups %}{% for b in g.homes %}{% for home in torontoSelfServe.homes %}{% if home.id == b.id %}{% set a = torontoBrief.day[home.id] %}
-      <tr><th scope="row"><span class="sb-num">{{ home.num }}</span> {{ home.neighborhood }}</th><td>{{ a.play }}</td><td>{{ a.library }}</td><td>{{ a.early }}</td><td>{{ a.cafes }}</td><td>{{ home.officeMin }} min</td></tr>{% endif %}{% endfor %}{% endfor %}{% endfor %}
+    <tbody>{% for g in torontoBrief.groups %}{% if not g.styleOnly %}{% for b in g.homes %}{% for home in torontoSelfServe.homes %}{% if home.id == b.id %}{% set a = torontoBrief.day[home.id] %}
+      <tr><th scope="row"><span class="sb-num">{{ home.num }}</span> {{ home.neighborhood }}</th><td>{{ a.play }}</td><td>{{ a.library }}</td><td>{{ a.early }}</td><td>{{ a.cafes }}</td><td>{{ home.officeMin }} min</td></tr>{% endif %}{% endfor %}{% endfor %}{% endif %}{% endfor %}
       <tr><th scope="row"><span class="sb-num is-ref">S</span> {{ ref.neighborhood }}</th><td>{{ ref.day.play }}</td><td>{{ ref.day.library }}</td><td>{{ ref.day.early }}</td><td>{{ ref.day.cafes }}</td><td>{{ ref.day.office }} min</td></tr>
     </tbody>
   </table></div>

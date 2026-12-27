@@ -7,10 +7,10 @@
         <div class="ss-street-frame" hidden></div>
       </div>
 {% endmacro %}
-{% macro photoButtons(home, n) %}
+{% macro photoButtons(home, n, caption) %}
       {% for photo in home.photos %}{% if loop.index0 < n %}
-      <button class="listing-photo-btn ss-photo" type="button" data-gallery="{{ home.id }}" data-index="{{ loop.index0 }}" aria-label="Open photo {{ loop.index }} of {{ home.photos | length }}, {{ home.address }}">
-        <img src="{{ photo.src }}" alt="{{ home.address }}, {{ photo.label or 'photo ' + loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+      <button class="listing-photo-btn ss-photo" type="button" data-gallery="{{ home.id }}" data-index="{{ loop.index0 }}" aria-label="Open photo {{ loop.index }} of {{ home.photos | length }}, {{ caption or home.address }}">
+        <img src="{{ photo.src }}" alt="{{ caption or home.address }}, {{ photo.label or 'photo ' + loop.index }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
         {% if loop.index0 == n - 1 and home.photos | length > n %}<span class="ss-photo-more">+{{ home.photos | length - n }}</span>{% endif %}
       </button>
       {% endif %}{% endfor %}

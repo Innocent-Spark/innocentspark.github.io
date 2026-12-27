@@ -455,16 +455,16 @@ module.exports = {
           "label": "Living room"
         },
         {
-          "src": "/assets/toronto/self-serve/delaware-house-bloorcourt/03.webp",
-          "width": 1050,
-          "height": 699,
-          "label": "Garden deck"
-        },
-        {
           "src": "/assets/toronto/self-serve/delaware-house-bloorcourt/04.webp",
           "width": 1050,
           "height": 700,
           "label": "Kitchen"
+        },
+        {
+          "src": "/assets/toronto/self-serve/delaware-house-bloorcourt/03.webp",
+          "width": 1050,
+          "height": 699,
+          "label": "Garden deck"
         },
         {
           "src": "/assets/toronto/self-serve/delaware-house-bloorcourt/05.webp",
@@ -1038,6 +1038,12 @@ module.exports = {
           "label": "Front"
         },
         {
+          "src": "/assets/toronto/self-serve/164-langford-ave/05.webp",
+          "width": 1000,
+          "height": 667,
+          "label": "Kitchen"
+        },
+        {
           "src": "/assets/toronto/self-serve/164-langford-ave/03.webp",
           "width": 1000,
           "height": 667,
@@ -1048,12 +1054,6 @@ module.exports = {
           "width": 1000,
           "height": 667,
           "label": "Dining room"
-        },
-        {
-          "src": "/assets/toronto/self-serve/164-langford-ave/05.webp",
-          "width": 1000,
-          "height": 667,
-          "label": "Kitchen"
         },
         {
           "src": "/assets/toronto/self-serve/164-langford-ave/06.webp",
@@ -1357,7 +1357,7 @@ module.exports = {
         "walkLabel": "6 min walk",
         "label": "6 min walk to Dupont"
       },
-      "oneLine": "The smart choice on this list, renovated and part furnished, 5 minutes from the subway with leafy fences around a stone patio.",
+      "oneLine": "We’ve ruled out this upper unit.",
       "photosSay": "Pale wood floors, a soft cream kitchen with marble-look counters, large bedrooms and simple furniture. The outside is an ordinary brick townhouse behind a big spruce.",
       "garden": {
         "key": "partial",
@@ -1441,9 +1441,8 @@ module.exports = {
       "num": 10,
       "fit": 55.4,
       "source": "property.ca",
-      "section": "pick",
+      "section": "passed",
       "officeMin": 27,
-      "order": 9,
       "oldNum": 82
     },
     {
@@ -15956,7 +15955,7 @@ module.exports = {
   "near": 48,
   "year": 94,
   "part": 24,
-  "passed": 7,
+  "passed": 8,
   "later": [
     {
       "address": "Hampton Cottage, East York",

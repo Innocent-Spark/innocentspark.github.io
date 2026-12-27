@@ -26,19 +26,20 @@ module.exports = {
     {
       title: "Homes we like for their character",
       note: "These examples give you a feel for the interiors and gardens we like.",
+      styleOnly: true,
       homes: [
-        { id: "self-nesty-delaware-home", why: "The living room feels warm and lived-in. We love the lawn with planted borders." },
-        { id: "self-nesty-delaware-house", why: "We like the way the kitchen opens onto the garden, with its path through the hydrangeas." },
-        { id: "self-nesty-hph2", why: "We like the light in the living room and the big, leafy back garden." },
-        { id: "self-nesty-little-portugal-home", why: "The house feels cheerful, with flowers around the patio and Dufferin Grove Park next door." }
+        { id: "self-nesty-delaware-home", title: "A warm, lived-in sitting room", why: "We love the carved fireplace and the planted borders around the lawn." },
+        { id: "self-nesty-delaware-house", title: "A kitchen that opens onto the garden", why: "There’s room for a long wooden table, and a path winds through the hydrangeas outside." },
+        { id: "self-nesty-hph2", title: "High ceilings and plenty of light", why: "We like the sunny living room and the tall trees in the back garden." },
+        { id: "self-nesty-little-portugal-home", title: "Arched doorways and splashes of colour", why: "The plants indoors and the flowers around the patio make the whole place feel cheerful." }
       ]
     },
     {
       title: "Find us more like these",
-      note: "We’d love to see homes with these features that work for March.",
+      styleOnly: true,
       homes: [
-        { id: "self-marco-16-springdale", why: "The kitchen opens straight onto the lawn. Greenwood station is a short walk away.", limit: "This one is booked until June." },
-        { id: "self-rif-langford", why: "We like the deep front porch, the bright kitchen and the neighbourhood.", limit: "We’d prefer a smaller version of this house. The March start is still unconfirmed." }
+        { id: "self-marco-16-springdale", title: "A kitchen that opens straight onto the lawn" },
+        { id: "self-rif-langford", title: "A deep front porch and a skylit kitchen" }
       ]
     },
     {
@@ -46,8 +47,7 @@ module.exports = {
       note: "A few details we’d want to check before looking again.",
       homes: [
         { id: "self-glouc-46", why: "A furnished house with a private lawn, close to the subway.", limit: "The owner keeps the studio at the back. How often would they use it?" },
-        { id: "self-nx6-little-italy", why: "We like the house and the lively neighbourhood, with a streetcar just around the corner.", limit: "Is there a basement or somewhere else for a workbench?" },
-        { id: "self-C14249594", why: "We like the area and the quick subway trip.", limit: "It’s an upper unit on a busy street. How much traffic can you hear inside?" }
+        { id: "self-nx6-little-italy", why: "We like the house and the lively neighbourhood, with a streetcar just around the corner.", limit: "Is there a basement or somewhere else for a workbench?" }
       ]
     }
   ],
@@ -67,6 +67,7 @@ module.exports = {
     day: { play: 5, library: 8, early: 8, cafes: 1, office: 43 }
   },
   no: [
+    { id: "self-C14249594", why: "We’ll pass on this upper unit." },
     { id: "self-nesty-roncesvalles-home", why: "The walk to Dundas West station is about 35 minutes. That’s too far for us, even with a direct streetcar nearby." },
     { id: "self-W14269154", why: "The interior feels dated." },
     { id: "self-E14172458", why: "Dated inside, and too far out even with a station nearby." },
@@ -76,14 +77,7 @@ module.exports = {
     { id: "self-ab-793642478857250882", why: "Part of someone else’s house with a shared garden, and only until June." }
   ],
   day: {
-    "self-nesty-delaware-home": { play: 4, library: 9, early: 7, cafes: 15 },
-    "self-nesty-delaware-house": { play: 4, library: 9, early: 7, cafes: 15 },
-    "self-nesty-hph2": { play: 3, library: 11, early: 13, cafes: 1 },
-    "self-nesty-little-portugal-home": { play: 4, library: 11, early: 6, cafes: 15, tram: "506, 4 min" },
-    "self-marco-16-springdale": { play: 5, library: 13, early: 11, cafes: 4 },
-    "self-rif-langford": { play: 2, library: 11, early: 9, cafes: 8 },
     "self-glouc-46": { play: 3, library: 17, early: 3, cafes: 1 },
-    "self-nx6-little-italy": { play: 5, library: 6, early: 13, cafes: 19, tram: "506, 1 min" },
-    "self-C14249594": { play: 3, library: 16, early: 16, cafes: 6 }
+    "self-nx6-little-italy": { play: 5, library: 6, early: 13, cafes: 19, tram: "506, 1 min" }
   }
 };
