@@ -178,3 +178,4 @@
   .ss-card.sb-home { grid-template-columns: minmax(0, 1fr); gap: 14px; } .sb-photos .ss-photo { height: 100%; }
 }
 @media print { .ss-street, .sb-page .broker-footer { display: none; } .sb-photos { grid-template-rows: 150px 75px; } }
+.ss-pin.is-ref, .sb-num.is-ref { background: #8a5d17; }

@@ -119,13 +119,16 @@ document.addEventListener("DOMContentLoaded", () => {
   function frameMap() {
     if (!map) return;
     const use = homes.filter(shown).filter((h) => h.lat > 43.625 && h.lat < 43.73 && h.lon > -79.53 && h.lon < -79.29);
-    map.fitBounds(use.map((h) => [h.lat, h.lon]), { padding: [24, 24], maxZoom: 14 });
+    if (!use.length) return;
+    // Half a level wider than a tight fit, so the surrounding city is visible.
+    const bounds = L.latLngBounds(use.map((h) => [h.lat, h.lon]));
+    map.setView(bounds.getCenter(), Math.min(map.getBoundsZoom(bounds, false, L.point(48, 48)), 14) - 0.5);
   }
 
   function initMap() {
     if (map) { map.invalidateSize(); return; }
     if (!window.L) return;
-    map = L.map("ss-map", { scrollWheelZoom: false });
+    map = L.map("ss-map", { scrollWheelZoom: false, zoomSnap: 0.5 });
     drawTiles(map);
     if (window.subwayWalk) fetch("/assets/toronto/subway-walk.json?v=1").then((r) => r.json()).then((d) => window.subwayWalk(map, d)).catch(() => drawLines(map));
     else drawLines(map);
@@ -136,6 +139,10 @@ document.addEventListener("DOMContentLoaded", () => {
       pin.bindTooltip(`${h.address} · ${h.priceFormatted} · ${h.subway.label}`);
       pins.set(h.id, pin);
     });
+    const { refLat, refLon, refTitle } = document.getElementById("ss-map").dataset;
+    if (refLat) L.marker([Number(refLat), Number(refLon)], { title: refTitle, zIndexOffset: 1100, icon: L.divIcon({ className: "", html: '<span class="ss-pin is-ref">S</span>', iconSize: [30, 30], iconAnchor: [15, 15] }) })
+      .addTo(map).bindTooltip(refTitle)
+      .on("click", () => document.getElementById("brief-reference").scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" }));
     frameMap();
     render();
   }

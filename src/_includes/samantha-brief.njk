@@ -42,6 +42,27 @@
 </section>
 {% endfor %}
 
+{% set ref = torontoBrief.reference %}
+<section class="sb-block">
+  <h3>Your suggestion, as a reference</h3>
+  <p class="sb-lead">It helps us show where “too fancy” starts.</p>
+  <div class="sb-list">
+    <article class="ss-card sb-home" id="brief-reference">
+      <a class="sb-photos" href="{{ ref.url }}" target="_blank" rel="noopener" aria-label="Open the listing for {{ ref.address }}">{% for alt in ref.photos %}<img src="/assets/toronto/self-serve/178-high-park-ave/0{{ loop.index }}.webp" alt="{{ ref.address }}, {{ alt }}" width="1280" height="854">{% endfor %}</a>
+      <div class="sb-copy">
+        <div class="ss-mini-head">
+          <h4><span class="sb-num is-ref">S</span> <a href="{{ ref.url }}" target="_blank" rel="noopener">{{ ref.address }}</a></h4>
+          <span class="ss-price">{{ ref.price }}</span>
+        </div>
+        <p class="sb-facts">{{ ref.facts }}<br>{{ ref.trip }}</p>
+        <p>{{ ref.why }}</p>
+        <p><strong>The catch:</strong> {{ ref.limit }}</p>
+        <p><strong>Still to find out:</strong> {{ ref.ask }}</p>
+      </div>
+    </article>
+  </div>
+</section>
+
 <section class="sb-block">
   <h3>Days at home with the baby</h3>
   <p class="sb-lead">One of us will be home with a newborn, so what’s close on foot counts as much as the commute. Walking minutes from each home:</p>
@@ -49,6 +70,7 @@
     <thead><tr><th scope="col">Home</th><th scope="col">Playground</th><th scope="col">Library</th><th scope="col">Baby and family centre</th><th scope="col">Cafés within 10 min</th><th scope="col">Office by TTC</th></tr></thead>
     <tbody>{% for g in torontoBrief.groups %}{% for b in g.homes %}{% for home in torontoSelfServe.homes %}{% if home.id == b.id %}{% set a = torontoBrief.day[home.id] %}
       <tr><th scope="row"><span class="sb-num">{{ home.num }}</span> {{ home.neighborhood }}</th><td>{{ a.play }}</td><td>{{ a.library }}</td><td>{{ a.early }}</td><td>{{ a.cafes }}</td><td>{{ home.officeMin }} min</td></tr>{% endif %}{% endfor %}{% endfor %}{% endfor %}
+      <tr><th scope="row"><span class="sb-num is-ref">S</span> {{ ref.neighborhood }}</th><td>{{ ref.day.play }}</td><td>{{ ref.day.library }}</td><td>{{ ref.day.early }}</td><td>{{ ref.day.cafes }}</td><td>{{ ref.day.office }} min</td></tr>
     </tbody>
   </table></div>
   <p class="sb-note">For any new home, please also tell us about laundry inside the home, a bathtub, steps at the front door and somewhere to leave a stroller.</p>
