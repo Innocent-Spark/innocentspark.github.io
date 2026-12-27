@@ -7,10 +7,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const list = document.getElementById("ss-list");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const pins = new Map();
-  const only = new Set(["near"]);
+  const only = new Set(["office"]);
   let map = null;
 
   const tests = {
+    office: (h) => h.officeMin <= 45,
     near: (h) => h.subway.walkMin <= 15,
     furnished: (h) => h.furnishedKey !== "no",
     garden: (h) => h.garden.key === "seen",
@@ -49,7 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
     orderButtons.forEach((x) => press(x, x === b));
     const num = (c, k) => Number(c.dataset[k]);
     [...list.children]
-      .sort((x, y) => (b.dataset.ssOrder === "walk" ? num(x, "walk") - num(y, "walk") : 0) || num(y, "fit") - num(x, "fit"))
+      .sort((x, y) => (b.dataset.ssOrder === "fit" ? 0 : num(x, b.dataset.ssOrder) - num(y, b.dataset.ssOrder)) || num(x, "rank") - num(y, "rank"))
       .forEach((c) => list.appendChild(c));
   }));
 

@@ -16,7 +16,7 @@
       {% endif %}{% endfor %}
 {% endmacro %}
 {% macro miniCard(home) %}
-  <article class="ss-card ss-mini" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}" data-fit="{{ home.fit }}" data-walk="{{ home.subway.walkMin }}">
+  <article class="ss-card ss-mini" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}" data-rank="{{ home.num }}" data-walk="{{ home.subway.walkMin }}" data-office="{{ home.officeMin or 999 }}">
     <div class="ss-mini-photos">{{ photoButtons(home, 3) }}</div>
     <div class="ss-mini-body">
       <div class="ss-mini-head">
@@ -24,6 +24,7 @@
         <span class="ss-price">{% if home.price %}{{ home.priceFormatted }}{% else %}Ask{% endif %}</span>
       </div>
       <p class="ss-walk{% if home.subway.walkMin <= 15 %} is-near{% endif %}">{{ home.subway.label }}</p>
+      {% if home.officeMin %}<p class="ss-mini-facts">Office about {{ home.officeMin }} min by TTC</p>{% endif %}
       <p class="ss-mini-facts">{{ home.beds }} bed · {{ home.furnishedLabel }} · {{ home.neighborhood }}<br>{{ home.available }}</p>
       <a class="action-btn is-primary ss-source" href="{{ home.listingUrl }}" target="_blank" rel="noopener">Original listing on {{ home.source }} ↗</a>
       <p>{{ home.oneLine }}</p>
@@ -37,66 +38,30 @@
 
 <div class="ss-intro">
   <div>
-    <p class="kicker"><span></span> Self-serve · Listings checked {{ ss.checked }}</p>
-    <h2>The kind of home we like</h2>
-    <p class="ss-lede">We went through the list together and these six stood out. They’re old houses with a finished kitchen, in good repair, with a planted garden, and all of them come furnished. East or west matters less to us than a home like this within a short walk of the subway.</p>
+    <p class="kicker"><span></span> Brief for Samantha · {{ torontoBrief.updated }}</p>
+    <h2>What we’re looking for</h2>
+    <p class="ss-lede">Ten homes that show what we want, grouped by what to do next. The rest of the list is below. <a href="/toronto/brief/">Open the page for Samantha ↗</a></p>
   </div>
 </div>
 
-<section class="ss-group ss-picks" aria-label="Six homes we both liked">
-  <div class="ss-stack">
-  {% for home in ss.homes %}{% if home.section == "pick" %}
-  <article class="ss-card" id="self-{{ home.slug }}" data-ss-id="{{ home.id }}">
-    <div class="ss-photos">{{ photoButtons(home, 5) }}</div>
-    <div class="ss-body">
-      <div class="ss-head">
-        <span class="listing-code-badge ss-rank ss-num">{{ home.num }}</span>
-        <div class="ss-title">
-          <h3><a href="{{ home.listingUrl }}" target="_blank" rel="noopener">{{ home.address }}</a></h3>
-          <p>{{ home.neighborhood }} · {{ home.type }}</p>
-        </div>
-        <span class="ss-price">{{ home.priceFormatted }}</span>
-      </div>
-      <div class="listing-facts-strip">
-        <span class="spec-chip">{{ home.subway.label }}</span>
-        <span class="spec-chip">{{ home.beds }} bed · {{ home.baths }} bath</span>
-        <span class="spec-chip">{{ home.furnishedLabel }}</span>
-        <span class="spec-chip">{{ home.available }}</span>
-      </div>
-      <div class="ss-cols ss-cols-two">
-        <div><h4>What we like</h4><p>{{ home.like }}</p></div>
-        <div><h4>The catch</h4><p>{{ home.catch }}</p></div>
-      </div>
-      <div class="listing-actions ss-links">
-        <a class="action-btn is-primary" href="{{ home.listingUrl }}" target="_blank" rel="noopener">Original listing on {{ home.source }} ↗</a>
-        <a class="action-btn" href="https://www.google.com/maps/search/?api=1&amp;query={{ (home.mapQuery) | urlencode }}" target="_blank" rel="noopener">Google Maps ↗</a>
-      </div>
-      {{ streetBlock(home) }}
-      <details class="ss-more"><summary>Garden and things to check</summary>
-        <p>{{ home.photosSay }}</p><p>{{ home.garden.text }}</p>
-        <ul>{% for w in home.watch %}<li>{{ w }}</li>{% endfor %}</ul>
-        <p class="ss-credit">{{ home.credit }}</p>
-      </details>
-    </div>
-  </article>
-  {% endif %}{% endfor %}
-  </div>
-</section>
+{% include "samantha-brief.njk" %}
 
 <section class="ss-group" id="ss-all">
   <div class="ss-group-head">
     <h3>Everything else, nicest house first</h3>
-    <p>One list for the whole city, ordered by kitchen, condition, warmth and garden. Each home keeps the number it had when we went through them, so you can just call it out.</p>
+    <p>One list for the whole city, ordered by kitchen, condition, warmth and garden. The number is the home’s rank: 1 to 10 are the homes in the brief above, and the rest follow here.</p>
   </div>
   <div class="ss-controls">
     <div class="ss-order" role="group" aria-label="Order">
       <span>Order</span>
       <button type="button" class="is-selected" data-ss-order="fit" aria-pressed="true">Nicest house</button>
       <button type="button" data-ss-order="walk" aria-pressed="false">Closest to the subway</button>
+      <button type="button" data-ss-order="office" aria-pressed="false">Quickest to the office</button>
     </div>
     <div class="ss-order" role="group" aria-label="Show only">
       <span>Only</span>
-      <button type="button" class="is-selected" data-ss-only="near" aria-pressed="true">Subway within 15 min</button>
+      <button type="button" class="is-selected" data-ss-only="office" aria-pressed="true">Office within 45 min</button>
+      <button type="button" data-ss-only="near" aria-pressed="false">Subway within 15 min</button>
       <button type="button" data-ss-only="furnished" aria-pressed="false">Furnished</button>
       <button type="button" data-ss-only="garden" aria-pressed="false">Garden in photos</button>
       <button type="button" data-ss-only="budget" aria-pressed="false">Up to $5,500</button>
@@ -104,7 +69,7 @@
   </div>
   <p class="ss-shown" aria-live="polite"><b id="ss-count">{{ ss.near }}</b> of {{ ss.year }} homes shown</p>
   <div id="ss-map" class="broker-map ss-map" aria-label="Map of the homes shown and the subway stations"></div>
-  <p class="ss-map-key"><span style="--c:#16392d">The six we liked</span><span style="--c:#66756e">Everything else</span><span style="--c:#8fb8e8">Shaded blue: within 15 min walk of a station, darker is closer</span><a href="/toronto/subway-walk/" target="_blank" rel="noopener">Open the whole-city map ↗</a></p>
+  <p class="ss-map-key"><span style="--c:#16392d">The ten in the brief</span><span style="--c:#66756e">Everything else</span><span style="--c:#8fb8e8">Shaded blue: within 15 min walk of a station, darker is closer</span><a href="/toronto/subway-walk/" target="_blank" rel="noopener">Open the whole-city map ↗</a></p>
   <div class="ss-grid" id="ss-list">
   {% for home in ss.homes %}{% if home.section == "year" %}{{ miniCard(home) }}{% endif %}{% endfor %}
   </div>
@@ -129,4 +94,4 @@
   <div class="ss-grid">{% for home in ss.homes %}{% if home.section == "passed" %}{{ miniCard(home) }}{% endif %}{% endfor %}</div>
 </details>
 
-<footer class="broker-footer"><p>House order comes from ratings of the listing photos. Walks follow real streets to the nearest station on Lines 1, 2, 4 and 5, not streetcars or GO trains. “About” means the address isn’t published, so the walk is measured from the neighbourhood. Listings and rents were checked on {{ ss.checked }}.</p></footer>
+<footer class="broker-footer"><p>House order comes from ratings of the listing photos. Walks follow real streets to the nearest station on Lines 1, 2, 4 and 5, not streetcars or GO trains. Office times use any TTC service. “About” means the address isn’t published, so the walk is measured from the neighbourhood. Listings and rents were checked on {{ ss.checked }}.</p></footer>
