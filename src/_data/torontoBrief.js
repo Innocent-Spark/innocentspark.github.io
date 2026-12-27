@@ -21,7 +21,8 @@ module.exports = {
     "Homes where the only way to the subway is a bus",
     "Shared gardens, or yards that are mostly deck or paving",
     "Heavy wood panelling and dated interiors",
-    "Glossy, showpiece renovations",
+    "Glossy, showpiece homes",
+    "More rooms than we need: three bedrooms is plenty",
     "Lets that end after a few months"
   ],
   changes: [
@@ -70,9 +71,8 @@ module.exports = {
     url: "https://app.realmmlp.ca/YMZo1RjJg",
     facts: "3 bed plus office · 1 bath · Furnished, all bills and internet included · Listed from Jan 1, 2027",
     trip: "About 10 min walk to High Park · Office about 43 min",
-    why: "Thank you for this one. A furnished old house near the subway, with a real lawn, planted front garden and all the bills covered is just what we asked for.",
-    limit: "It’s very fancy. We’d feel more at home in the same kind of old house with simpler, more lived-in rooms. Laundry is also shared.",
-    ask: "Is the garden ours alone, how many other homes are in the building, and is a cat all right?",
+    why: "Thank you for this one. Furnished, bills covered, a real lawn and near the subway: all of that is right.",
+    limit: "Not for us. It felt too fancy, with more rooms than we need. The same kind of old house, smaller and simpler, would be ideal.",
     photos: ["House and front garden", "Kitchen and dining room", "Back garden with a climbing frame"],
     day: { play: 5, library: 8, early: 8, cafes: 1, office: 43 }
   },

@@ -12,13 +12,13 @@ button{min-height:36px;padding:6px 11px;border:1px solid #b9b5a9;border-radius:3
 #map{flex:1;min-height:320px}#map .leaflet-tile-pane{filter:grayscale(1) brightness(1.06)}
 .pin{display:grid;box-sizing:border-box;width:max-content;min-width:28px;height:28px;padding:0 6px;transform:translate(-50%,-50%);place-items:center;border:2px solid #fff;border-radius:14px;background:#16392d;color:#fff;font:700 11px/1 Inter,sans-serif;box-shadow:0 1px 5px rgba(0,0,0,.4)}
 </style></head><body>
-<header><div><h1>15 minutes’ walk from the subway</h1><p>Real streets and paths, at a normal pace. Numbers are the six homes we liked.</p></div>
+<header><div><h1>15 minutes’ walk from the subway</h1><p>Real streets and paths, at a normal pace. Numbers are six homes from our brief.</p></div>
 <div class="key" id="key"></div><div class="lines" id="lines" role="group" aria-label="Lines shown"></div></header>
 <div id="map" aria-label="Map of areas within 15 minutes’ walk of a TTC station"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="/assets/toronto/subway-walk.js?v=1"></script>
 <script>
-const homes = [{"n":73,"a":"Furnished house, Parkdale and Roncesvalles border","lat":43.6405,"lon":-79.4445,"approx":true},{"n":134,"a":"16 Springdale Blvd","lat":43.68591,"lon":-79.33302,"approx":false},{"n":4,"a":"Delaware House, Bloorcourt","lat":43.661,"lon":-79.4275,"approx":true},{"n":19,"a":"Delaware Home, Dovercourt","lat":43.661,"lon":-79.4275,"approx":true},{"n":11,"a":"Furnished Victorian house, High Park and the Junction","lat":43.657383,"lon":-79.470961,"approx":true},{"n":64,"a":"164 Langford Ave","lat":43.684,"lon":-79.34239,"approx":false}];
+const homes = [{"n":4,"a":"Furnished house, Parkdale and Roncesvalles border","lat":43.6405,"lon":-79.4445,"approx":true},{"n":6,"a":"16 Springdale Blvd","lat":43.68591,"lon":-79.33302,"approx":false},{"n":2,"a":"Delaware House, Bloorcourt","lat":43.661,"lon":-79.4275,"approx":true},{"n":1,"a":"Delaware Home, Dovercourt","lat":43.661,"lon":-79.4275,"approx":true},{"n":3,"a":"Furnished Victorian house, High Park and the Junction","lat":43.657383,"lon":-79.470961,"approx":true},{"n":7,"a":"164 Langford Ave","lat":43.684,"lon":-79.34239,"approx":false}];
 const map = L.map("map", { zoomSnap: 0.25 });
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
 map.setView([43.69, -79.41], 11);
