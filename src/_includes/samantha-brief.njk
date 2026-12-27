@@ -30,7 +30,7 @@
           <h4><span class="sb-num">{{ home.num }}</span> <a href="{{ home.listingUrl }}" target="_blank" rel="noopener">{{ caption }}</a></h4>
         </div>
         {% if not g.styleOnly %}
-        <p class="sb-facts">{{ home.beds | replace(" + office", " bed + office") }}{% if "office" not in (home.beds | string) %} bed{% endif %} · {{ home.baths }} bath · {{ home.furnishedLabel }}<br>{{ home.subway.label }}{% if torontoBrief.day[home.id].tram %} · Streetcar {{ torontoBrief.day[home.id].tram }}{% endif %} · Office {{ home.officeMin }} min</p>
+        <p class="sb-facts">{{ home.beds | replace(" + office", " bed + office") }}{% if "office" not in (home.beds | string) %} bed{% endif %} · {{ home.baths }} bath · {{ home.furnishedLabel }}<br>{{ home.subway.label }}{% if b.tram %} · Streetcar {{ b.tram }}{% endif %} · Office {{ home.officeMin }} min</p>
         {% endif %}
         {% if b.why %}<p>{{ b.why }}</p>{% endif %}
         {% if b.limit %}<p>{{ b.limit }}</p>{% endif %}
@@ -61,21 +61,8 @@
 </section>
 
 <section class="sb-block">
-  <h3>What’s nearby</h3>
-  <p class="sb-lead">Walking times to playgrounds, libraries and EarlyON centres are in minutes.</p>
-  <div class="sb-scroll"><table class="sb-table">
-    <thead><tr><th scope="col">Home</th><th scope="col">Playground</th><th scope="col">Library</th><th scope="col">EarlyON centre</th><th scope="col">Cafés within 10 min</th><th scope="col">Office by TTC</th></tr></thead>
-    <tbody>{% for g in torontoBrief.groups %}{% if not g.styleOnly %}{% for b in g.homes %}{% for home in torontoSelfServe.homes %}{% if home.id == b.id %}{% set a = torontoBrief.day[home.id] %}
-      <tr><th scope="row"><span class="sb-num">{{ home.num }}</span> {{ home.neighborhood }}</th><td>{{ a.play }}</td><td>{{ a.library }}</td><td>{{ a.early }}</td><td>{{ a.cafes }}</td><td>{{ home.officeMin }} min</td></tr>{% endif %}{% endfor %}{% endfor %}{% endif %}{% endfor %}
-      <tr><th scope="row"><span class="sb-num is-ref">S</span> {{ ref.neighborhood }}</th><td>{{ ref.day.play }}</td><td>{{ ref.day.library }}</td><td>{{ ref.day.early }}</td><td>{{ ref.day.cafes }}</td><td>{{ ref.day.office }} min</td></tr>
-    </tbody>
-  </table></div>
-  <p class="sb-note">Please also flag whether there’s in-suite laundry, a bathtub and any steps at the front door.</p>
-</section>
-
-<section class="sb-block">
   <h3>Not for us, and why</h3>
   <ul class="sb-no">{% for b in torontoBrief.no %}{% for home in torontoSelfServe.homes %}{% if home.id == b.id %}<li><a href="{{ home.listingUrl }}" target="_blank" rel="noopener">#{{ home.num }} {{ home.address }}</a> {{ b.why }}</li>{% endif %}{% endfor %}{% endfor %}</ul>
 </section>
 
-<p class="sb-note sb-method">Homes with no published address are measured from the neighbourhood, so allow a few minutes either way. Walks are estimates. EarlyON centres offer free family drop-ins. Office trips are to 49 Spadina Ave on a weekday morning, from the TTC timetable for the week of December 20, 2026. King Street construction continues through 2027 and may change 504 trips.</p>
+<p class="sb-note sb-method">Homes with no published address are measured from the neighbourhood, so allow a few minutes either way. Walks are estimates. Office trips are to 49 Spadina Ave on a weekday morning, from the TTC timetable for the week of December 20, 2026. King Street construction continues through 2027 and may change 504 trips.</p>

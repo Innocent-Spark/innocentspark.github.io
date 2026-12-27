@@ -1,6 +1,5 @@
 // Guidance for Samantha, updated after the December 20 and 25 house reviews.
 // Trip times: TTC timetable of December 20, 2026, weekday, arriving 8:30-9:30 at 49 Spadina (median).
-// Walks in `day`: straight-line distance x 1.3 at 4.5 km/h, from OpenStreetMap and City of Toronto EarlyON data.
 module.exports = {
   updated: "December 27, 2026",
   intro: "Please send us both furnished and unfurnished homes. We’d love a quiet street where we can walk to the park, shops and subway.",
@@ -47,7 +46,7 @@ module.exports = {
       note: "A few details we’d want to check before looking again.",
       homes: [
         { id: "self-glouc-46", why: "A furnished house with a private lawn, close to the subway.", limit: "The owner keeps the studio at the back. How often would they use it?" },
-        { id: "self-nx6-little-italy", why: "We like the house and the lively neighbourhood, with a streetcar just around the corner.", limit: "Is there a basement or somewhere else for a workbench?" }
+        { id: "self-nx6-little-italy", tram: "506, 1 min", why: "We like the house and the lively neighbourhood, with a streetcar just around the corner.", limit: "Is there a basement or somewhere else for a workbench?" }
       ]
     }
   ],
@@ -64,7 +63,7 @@ module.exports = {
     why: "We liked the garden and the short walk to High Park station.",
     limit: "We’ll pass on this one. It felt a bit too grand and had more rooms than we need.",
     photos: ["House and front garden", "Kitchen and dining room", "Back garden with a climbing frame"],
-    day: { play: 5, library: 8, early: 8, cafes: 1, office: 43 }
+    officeMin: 43
   },
   no: [
     { id: "self-C14249594", why: "We’ll pass on this upper unit." },
@@ -75,9 +74,5 @@ module.exports = {
     { id: "self-zu-30193450", why: "Too much wood panelling. The location was good." },
     { id: "self-W14162778", why: "It looks dark and tired in the photos, and the subway is 20 minutes away." },
     { id: "self-ab-793642478857250882", why: "Part of someone else’s house with a shared garden, and only until June." }
-  ],
-  day: {
-    "self-glouc-46": { play: 3, library: 17, early: 3, cafes: 1 },
-    "self-nx6-little-italy": { play: 5, library: 6, early: 13, cafes: 19, tram: "506, 1 min" }
-  }
+  ]
 };

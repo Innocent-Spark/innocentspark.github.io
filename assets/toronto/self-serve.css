@@ -169,8 +169,6 @@
 .sb-copy > .sb-facts { color: var(--muted); font-size: 14px; } .sb-copy .ss-mini-head h4 { font-size: 23px; } .sb-copy .ss-mini-head h4 a { color: inherit; }
 .sb-copy .ss-street { grid-template-columns: minmax(0, 1fr); } .sb-copy .ss-street-frame { grid-template-columns: minmax(0, 1fr); }
 .sb-num { display: inline-block; min-width: 26px; margin-right: 4px; padding: 3px 6px; border-radius: 3px; background: var(--green-deep); color: #fff; font: 700 13px/1.2 Inter, ui-sans-serif, sans-serif; text-align: center; vertical-align: 2px; }
-.sb-scroll { margin-top: 18px; overflow-x: auto; }
-.sb-table { width: 100%; min-width: 660px; border-collapse: collapse; font-size: 14px; } .sb-table th, .sb-table td { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line); text-align: left; } .sb-table td { font-variant-numeric: tabular-nums; } .sb-table thead th { color: var(--muted); font-size: 13px; }
 .sb-no { max-width: 80ch; margin: 14px 0 24px; padding-left: 18px; font-size: 15px; line-height: 1.7; } .sb-no a, .sb-page .broker-footer a { color: var(--green-deep); font-weight: 600; }
 .sb-method { padding-top: 14px; border-top: 1px solid var(--line); }
 @media (max-width: 860px) {

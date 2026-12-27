@@ -18,7 +18,7 @@ const hers = november.map((s) => {
   const h = all.find((x) => x.address === s.address);
   return { n: s.n, kind: "hers", name: h.address, price: h.priceFormatted, office: s.office, note: s.note, url: h.sharingUrl, photo: h.coverPhoto, lat: h.lat, lon: h.lon, approx: false };
 });
-hers.push({ n: "S", kind: "no", name: reference.address, price: reference.price, office: reference.day.office, note: "Too fancy, and more rooms than we need.", url: reference.url, photo: "/assets/toronto/self-serve/178-high-park-ave/01.webp", lat: reference.lat, lon: reference.lon, approx: false });
+hers.push({ n: "S", kind: "no", name: reference.address, price: reference.price, office: reference.officeMin, note: "Too fancy, and more rooms than we need.", url: reference.url, photo: "/assets/toronto/self-serve/178-high-park-ave/01.webp", lat: reference.lat, lon: reference.lon, approx: false });
 
 // The maps page uses journey estimates from its own timetable and needs no photos.
 const pins = [...ours, ...hers].map(({n, kind, name, price, url, lat, lon, approx}) =>
