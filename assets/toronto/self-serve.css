@@ -158,8 +158,6 @@
 .sb-block > h3 { margin: 0; font-family: Georgia, serif; font-size: 30px; font-weight: 400; letter-spacing: -.02em; line-height: 1.15; }
 .sb-lead { max-width: 70ch; margin: 8px 0 0; color: #46534d; font-size: 16px; line-height: 1.55; }
 .sb-note { max-width: 80ch; margin: 14px 0 24px; color: var(--muted); font-size: 14px; line-height: 1.55; }
-.sb-changes { margin: 18px 0 0; } .sb-changes div { display: grid; grid-template-columns: 110px minmax(0, 2fr) minmax(0, 3fr); gap: 6px 28px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
-.sb-changes dt { font-weight: 700; } .sb-changes dd { margin: 0; } .sb-changes .sb-was { color: var(--muted); }
 .sb-list { display: grid; gap: 30px; margin: 22px 0 30px; }
 .ss-card.sb-home { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; padding: 0; border: 0; break-inside: avoid; }
 .sb-photos { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 200px 100px; gap: 4px; align-self: start; }
@@ -174,7 +172,7 @@
 .sb-no { max-width: 80ch; margin: 14px 0 24px; padding-left: 18px; font-size: 15px; line-height: 1.7; } .sb-no a, .sb-page .broker-footer a { color: var(--green-deep); font-weight: 600; }
 .sb-method { padding-top: 14px; border-top: 1px solid var(--line); }
 @media (max-width: 860px) {
-  .ss-brief { grid-template-columns: minmax(0, 1fr); gap: 20px; } .sb-changes div { grid-template-columns: minmax(0, 1fr); }
+  .ss-brief { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .ss-card.sb-home { grid-template-columns: minmax(0, 1fr); gap: 14px; } .sb-photos .ss-photo { height: 100%; }
 }
 @media print { .ss-street, .sb-page .broker-footer { display: none; } .sb-photos { grid-template-rows: 150px 75px; } }

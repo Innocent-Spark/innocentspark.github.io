@@ -12,7 +12,7 @@ const november = [
 
 const ours = groups.flatMap((g) => g.homes).map((b) => {
   const h = homes.find((x) => x.id === b.id);
-  return { n: String(h.num), kind: "ours", name: h.address, price: h.priceFormatted, office: h.officeMin, note: b.limit, url: h.listingUrl, photo: h.photos[0].src, lat: h.lat, lon: h.lon, approx: Boolean(h.approx) };
+  return { n: String(h.num), kind: "ours", name: h.address, price: h.priceFormatted, office: h.officeMin, note: b.limit || b.why, url: h.listingUrl, photo: h.photos[0].src, lat: h.lat, lon: h.lon, approx: Boolean(h.approx) };
 });
 const hers = november.map((s) => {
   const h = all.find((x) => x.address === s.address);
