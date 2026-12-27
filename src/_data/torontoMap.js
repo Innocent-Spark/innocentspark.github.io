@@ -1,4 +1,4 @@
-// One simple map: the ten in the brief, plus Samantha's homes. Facts come from the other data files.
+// The shortlist in the brief, plus Samantha's homes. Facts come from the other data files.
 const { homes } = require("./torontoSelfServe.js");
 const { all } = require("./torontoListings.js");
 const { groups, reference } = require("./torontoBrief.js");

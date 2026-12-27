@@ -5,7 +5,7 @@ module.exports = {
   updated: "December 27, 2026",
   must: [
     "A real planted garden that is ours alone, at ground level",
-    "Easy transit: a subway station within 10 minutes’ walk (15 for a standout home), or a direct downtown streetcar within 5",
+    "A subway station within 10 minutes’ walk, or up to 15 for a standout home",
     "2 or 3 bedrooms, with room for a baby",
     "Free around March 2027, for a full year",
     "A landlord who is fine with a cat"
@@ -27,19 +27,18 @@ module.exports = {
   ],
   changes: [
     { topic: "Location", was: "West End first, Riverdale in the mix", now: "East and west count equally. Dovercourt, Bloorcourt and the Danforth east of Pape are all welcome. The house matters more than the neighbourhood." },
-    { topic: "Transit", was: "10 minutes to Line 2; longer walks only with a streetcar close by", now: "A streetcar within 5 minutes that runs straight downtown is as good as the subway. A bus to the subway is not. Line 1 works for us as well as Line 2." },
+    { topic: "Transit", was: "10 minutes to Line 2; longer walks only with a streetcar close by", now: "Line 1 works as well as Line 2. A direct streetcar is a plus, but we still want a short walk to the subway." },
     { topic: "Style", was: "Warm floors and original details", now: "Still true, but in good repair. We want the middle: not fancy, not tired." },
     { topic: "Start date", was: "March 2027", now: "March is still the aim. For the right house we could take a short furnished stay first and start as late as June." }
   ],
   groups: [
     {
       title: "Our first choices",
-      note: "All five are furnished and listed by one agency, Nesty, with no rent published. We’ve emailed Nesty for the rent, what’s included and the start date, and will pass on what they say. Can you act for us on homes like these, and find similar ones?",
+      note: "We’ve emailed Nesty about rent, what’s included and start dates for these furnished homes. Please look for similar homes from other sources too.",
       homes: [
         { id: "self-nesty-delaware-home", why: "Our favourite kind of house: old, warm and furnished, with a lawn and planted borders.", limit: "No rent or start date is published.", ask: ["When is it free?"] },
         { id: "self-nesty-delaware-house", why: "The same feel, with a finished kitchen that opens to a planted garden.", limit: "Two bedrooms, over three floors.", ask: ["Can the garage be used for woodworking?"] },
         { id: "self-nesty-hph2", why: "A big leafy garden, good light, and a room already set up for a child.", limit: "One bathroom, and few cafés close by.", ask: ["Is February 16 firm, or could it start in March?"] },
-        { id: "self-nesty-roncesvalles-home", why: "The nicest finish of all, and a garden room full of plants. Far from the subway, but the streetcar makes it one of the quickest trips to the office.", limit: "The rent is probably high, and the garden is mostly deck.", ask: ["Would the owner consider a March start instead of April 1?"] },
         { id: "self-nesty-little-portugal-home", why: "Cheerful, with a planted garden, beside Dufferin Grove Park.", limit: "One bedroom and an office, and it’s listed for two people.", ask: ["Is a baby fine, with the office as the second bedroom?"] }
       ]
     },
@@ -57,7 +56,7 @@ module.exports = {
       homes: [
         { id: "self-glouc-46", why: "A good furnished family house, 4 minutes from the subway.", limit: "$5,800 plus bills is more than we want to spend.", ask: ["Is there room to negotiate?"] },
         { id: "self-nx6-little-italy", why: "A nice-looking house in a lively area, with a streetcar close by.", limit: "We don’t see workshop space, and the garden is mostly paved.", ask: ["Is there a basement or any storage?"] },
-        { id: "self-C14249594", why: "A good area, and the quickest subway trip of these ten.", limit: "The house is only fine for $5,900, with paving instead of a garden.", ask: [] }
+        { id: "self-C14249594", why: "A good area and a quick subway trip.", limit: "The house is only fine for $5,900, with paving instead of a garden.", ask: [] }
       ]
     }
   ],
@@ -77,6 +76,7 @@ module.exports = {
     day: { play: 5, library: 8, early: 8, cafes: 1, office: 43 }
   },
   no: [
+    { id: "self-nesty-roncesvalles-home", why: "The walk to Dundas West station is about 35 minutes. That’s too far for us, even with a direct streetcar nearby." },
     { id: "self-W14269154", why: "The interior feels dated." },
     { id: "self-E14172458", why: "Dated inside, and too far out even with a station nearby." },
     { id: "self-ab-33137950", why: "Not our style, over budget, and the garden is mostly paved." },
@@ -88,7 +88,6 @@ module.exports = {
     "self-nesty-delaware-home": { play: 4, library: 9, early: 7, cafes: 15 },
     "self-nesty-delaware-house": { play: 4, library: 9, early: 7, cafes: 15 },
     "self-nesty-hph2": { play: 3, library: 11, early: 13, cafes: 1 },
-    "self-nesty-roncesvalles-home": { play: 6, library: 11, early: 12, cafes: 12, tram: "501 and 504, 3 min" },
     "self-nesty-little-portugal-home": { play: 4, library: 11, early: 6, cafes: 15, tram: "506, 4 min" },
     "self-marco-16-springdale": { play: 5, library: 13, early: 11, cafes: 4 },
     "self-rif-langford": { play: 2, library: 11, early: 9, cafes: 8 },

@@ -40,7 +40,7 @@
   <div>
     <p class="kicker"><span></span> Brief for Samantha · {{ torontoBrief.updated }}</p>
     <h2>What we’re looking for</h2>
-    <p class="ss-lede">Ten homes that show what we want, grouped by what to do next. The rest of the list is below. <a href="/toronto/brief/">Open the page for Samantha ↗</a></p>
+    <p class="ss-lede">Our shortlist is grouped by what to do next. The rest of the list is below. <a href="/toronto/brief/">Open the page for Samantha ↗</a></p>
   </div>
 </div>
 
@@ -49,7 +49,7 @@
 <section class="ss-group" id="ss-all">
   <div class="ss-group-head">
     <h3>Everything else, nicest house first</h3>
-    <p>One list for the whole city, ordered by kitchen, condition, warmth and garden. The number is the home’s rank: 1 to 10 are the homes in the brief above, and the rest follow here.</p>
+    <p>One list for the whole city, ordered by kitchen, condition, warmth and garden. Homes keep their original rank number even when we rule them out.</p>
   </div>
   <div class="ss-controls">
     <div class="ss-order" role="group" aria-label="Order">
@@ -69,7 +69,7 @@
   </div>
   <p class="ss-shown" aria-live="polite"><b id="ss-count">{{ ss.near }}</b> of {{ ss.year }} homes shown</p>
   <div id="ss-map" data-ref-lat="{{ torontoBrief.reference.lat }}" data-ref-lon="{{ torontoBrief.reference.lon }}" data-ref-title="{{ torontoBrief.reference.address }} · {{ torontoBrief.reference.price }} · Samantha’s suggestion" class="broker-map ss-map" aria-label="Map of the homes shown and the subway stations"></div>
-  <p class="ss-map-key"><span style="--c:#16392d">The ten in the brief</span><span style="--c:#8a5d17">S: Samantha’s suggestion</span><span style="--c:#66756e">Everything else</span><span style="--c:#8fb8e8">Shaded blue: within 15 min walk of a station, darker is closer</span><a href="/toronto/subway-walk/" target="_blank" rel="noopener">Open the whole-city map ↗</a></p>
+  <p class="ss-map-key"><span style="--c:#16392d">Our shortlist</span><span style="--c:#8a5d17">S: Samantha’s suggestion</span><span style="--c:#66756e">Everything else</span><span style="--c:#8fb8e8">Shaded blue: within 15 min walk of a station, darker is closer</span><a href="/toronto/subway-walk/" target="_blank" rel="noopener">Open the whole-city map ↗</a></p>
   <div class="ss-grid" id="ss-list">
   {% for home in ss.homes %}{% if home.section == "year" %}{{ miniCard(home) }}{% endif %}{% endfor %}
   </div>

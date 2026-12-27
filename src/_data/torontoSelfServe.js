@@ -658,7 +658,7 @@ module.exports = {
         "walkLabel": "About 35 min walk",
         "label": "About 35 min walk to Dundas West"
       },
-      "oneLine": "A colourful, personal, fully furnished house in the area you love, with a wood stove, book shelves and a big sheltered garden room outside.",
+      "oneLine": "Ruled out because the walk to the subway is too long, even with the streetcar nearby.",
       "photosSay": "Bright rugs, paintings, oak and white in the kitchen, and bathrooms with bold coloured tiles. It is a high-end renovation that still feels like someone's home.",
       "garden": {
         "key": "partial",
@@ -666,7 +666,6 @@ module.exports = {
         "text": "Raised beds with shrubs and a small tree, a planted side path, a covered porch and a gravel corner. The main floor of it is wooden deck."
       },
       "watch": [
-        "Ask the rent first, as it may be well over budget",
         "Open stairs, glass panels and the wood stove need care with a small child",
         "The guest bed is a sofa bed in the basement, so the upstairs lounge would become the second bedroom"
       ],
@@ -742,8 +741,7 @@ module.exports = {
       "num": 4,
       "fit": 82,
       "source": "Nesty",
-      "section": "pick",
-      "order": 3,
+      "section": "passed",
       "officeMin": 28,
       "oldNum": 73
     },
@@ -15957,7 +15955,7 @@ module.exports = {
   "near": 48,
   "year": 94,
   "part": 24,
-  "passed": 6,
+  "passed": 7,
   "later": [
     {
       "address": "Hampton Cottage, East York",

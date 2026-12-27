@@ -19,7 +19,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #b98a2f;outline-offset:2p
 <aside>
   <h1>Homes we’re looking at</h1><p>Tap a home to find it on the map.</p>
   {% macro row(h) %}<li><button type="button" data-n="{{ h.n }}"><span class="n is-{{ h.kind }}">{{ h.n }}</span><strong>{{ h.name }}</strong><span>{{ h.price }}</span><small>{{ h.note }} Office {{ h.office }} min.</small></button></li>{% endmacro %}
-  <h2>Our ten, in order</h2><ol>{% for h in torontoMap.ours %}{{ row(h) }}{% endfor %}</ol>
+  <h2>Our shortlist ({{ torontoMap.ours | length }})</h2><ol>{% for h in torontoMap.ours %}{{ row(h) }}{% endfor %}</ol>
   <h2>From Samantha</h2><ol>{% for h in torontoMap.hers %}{{ row(h) }}{% endfor %}</ol>
   <p style="margin-top:16px">A white pin is one we’ve ruled out. Samantha’s homes that have already been rented aren’t shown. Our list was checked on {{ torontoSelfServe.checked }}, and A to C on {{ torontoListings.meta.statusChecked }}. <a href="/toronto/brief/">Read the brief</a></p>
 </aside>
