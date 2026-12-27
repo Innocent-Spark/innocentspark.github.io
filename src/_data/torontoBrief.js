@@ -1,9 +1,11 @@
-// Guidance for Samantha, from our voice notes of December 20 and 25, 2026.
+// Guidance for Samantha, updated after the December 20 and 25 house reviews.
 // Trip times: TTC timetable of December 20, 2026, weekday, arriving 8:30-9:30 at 49 Spadina (median).
 // Walks in `day`: straight-line distance x 1.3 at 4.5 km/h, from OpenStreetMap and City of Toronto EarlyON data.
 module.exports = {
   updated: "December 27, 2026",
+  intro: "Please send us both furnished and unfurnished homes. A quiet street where we can walk to the park, shops and subway with a stroller matters more to us than the furniture.",
   must: [
+    "A family neighbourhood with a park or playground and everyday shops within a short stroller walk",
     "A real planted garden that is ours alone, at ground level",
     "A subway station within 10 minutes’ walk, or up to 15 for a standout home",
     "2 or 3 bedrooms, with room for a baby",
@@ -11,11 +13,10 @@ module.exports = {
     "A landlord who is fine with a cat"
   ],
   plus: [
-    "Furnished. It matters more to us now than any one neighbourhood",
+    "A usable basement or a separate workshop. A garage or shed with room for a workbench could work too.",
     "Up to $5,500. At $5,800 furnished, a house we liked already felt expensive",
     "An older house with a finished kitchen, in good repair: cheerful and lived-in",
-    "A basement, shed or garage for woodworking",
-    "Park, playground, groceries and cafés a short stroller walk away"
+    "A library, an EarlyON drop-in for parents and babies, and cafés we can walk to"
   ],
   skip: [
     "Homes where the only way to the subway is a bus",
@@ -26,15 +27,17 @@ module.exports = {
     "Lets that end after a few months"
   ],
   changes: [
-    { topic: "Location", was: "West End first, Riverdale in the mix", now: "East and west count equally. Dovercourt, Bloorcourt and the Danforth east of Pape are all welcome. The house matters more than the neighbourhood." },
+    { topic: "Location", was: "West End first, Riverdale in the mix", now: "We’re open to east and west. Think of the quieter streets near High Park, Swansea, Bloor West Village, northern Roncesvalles or Withrow Park and the Danforth. What could we walk to with the baby on an ordinary weekday?" },
+    { topic: "Furniture", was: "Furnished strongly preferred", now: "Please include unfurnished homes in the search from the start. Let us know what furniture and utilities the rent covers." },
+    { topic: "Workspace", was: "Basement, shed or garage as a bonus", now: "Please flag homes with a usable basement or workshop. A photo or floor plan would help us see the space. Can you check which areas the lease includes and whether woodworking is allowed?" },
     { topic: "Transit", was: "10 minutes to Line 2; longer walks only with a streetcar close by", now: "Line 1 works as well as Line 2. A direct streetcar is a plus, but we still want a short walk to the subway." },
     { topic: "Style", was: "Warm floors and original details", now: "Still true, but in good repair. We want the middle: not fancy, not tired." },
     { topic: "Start date", was: "March 2027", now: "March is still the aim. For the right house we could take a short furnished stay first and start as late as June." }
   ],
   groups: [
     {
-      title: "Our first choices",
-      note: "We’ve emailed Nesty about rent, what’s included and start dates for these furnished homes. Please look for similar homes from other sources too.",
+      title: "Homes we like for their character",
+      note: "These examples show the interiors and gardens we like. We’ve already asked Nesty about rent and dates. Please look for similar homes on MLS too, with or without furniture.",
       homes: [
         { id: "self-nesty-delaware-home", why: "Our favourite kind of house: old, warm and furnished, with a lawn and planted borders.", limit: "No rent or start date is published.", ask: ["When is it free?"] },
         { id: "self-nesty-delaware-house", why: "The same feel, with a finished kitchen that opens to a planted garden.", limit: "Two bedrooms, over three floors.", ask: ["Can the garage be used for woodworking?"] },

@@ -10455,7 +10455,7 @@ module.exports = {
       "sqft": "1,100–1,500 sq ft",
       "furnishedKey": "no",
       "furnishedLabel": "Unfurnished",
-      "available": "Date not given",
+      "available": "Feb 1, 2027 or by arrangement, 12 months",
       "lat": 43.68662,
       "lon": -79.3491,
       "approx": false,
@@ -10476,7 +10476,8 @@ module.exports = {
         "text": "A shaded back lawn with mature trees and a small seating spot by the garage."
       },
       "watch": [
-        "Only 10 photos, with none of the bathroom or basement",
+        "Ask about a March start, the cat and exclusive use of the back garden",
+        "The listing describes a full unfinished basement. Ask for photos and check whether woodworking is allowed",
         "The garage is full of someone’s belongings",
         "No dishwasher listed"
       ],
