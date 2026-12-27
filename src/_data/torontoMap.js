@@ -20,4 +20,7 @@ const hers = november.map((s) => {
 });
 hers.push({ n: "S", kind: "no", name: reference.address, price: reference.price, office: reference.day.office, note: "Too fancy, and more rooms than we need.", url: reference.url, photo: "/assets/toronto/self-serve/178-high-park-ave/01.webp", lat: reference.lat, lon: reference.lon, approx: false });
 
-module.exports = { ours, hers };
+// The maps page uses journey estimates from its own timetable and needs no photos.
+const pins = [...ours, ...hers].map(({n, kind, name, price, url, lat, lon, approx}) =>
+  ({n, kind, name, price, url, lat, lon, approx}));
+module.exports = { ours, hers, pins };

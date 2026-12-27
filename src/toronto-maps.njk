@@ -1,0 +1,85 @@
+---
+permalink: /toronto/maps/index.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Toronto maps · Families, homes and travel times</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/assets/toronto/maps.css">
+</head>
+<body>
+  <header>
+    <h1><svg aria-hidden="true" viewBox="0 0 36 34" width="32" height="31" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 7 12 3 24 7 34 3v24l-10 4-12-4-10 4Zm10-4v24M24 7v24"/><path d="m2 20 8-7 9 6 15-9" stroke="#f4b770" stroke-width="2.6"/></svg>Toronto maps</h1>
+    <nav id="views" aria-label="Map views">
+      <button data-view="kids">Under 5s</button>
+      <button data-view="care">Childcare</button>
+      <button data-view="square">Travel time</button>
+      <button data-view="walk">Subway walks</button>
+      <button data-view="homes">Homes</button>
+    </nav>
+    <a class="back" href="/toronto/#self-serve">House search ↗</a>
+  </header>
+  <main>
+    <section class="canvas" aria-label="Interactive map">
+      <div id="map" aria-label="Toronto. Select a location for neighbourhood and travel details."></div>
+      <div class="places" role="group" aria-label="Zoom to an area">
+        <button data-bounds="search">Search area</button>
+        <button data-bounds="west">West</button>
+        <button data-bounds="east">East</button>
+        <button data-bounds="city">Whole city</button>
+      </div>
+      <div id="legend"></div>
+      <p id="loading" role="status">Loading Toronto maps…</p>
+    </section>
+    <aside aria-label="Map settings and location details">
+      <section class="intro">
+        <h2 id="title">Children under five</h2>
+        <div id="choice" role="group" aria-label="Measure or destination"></div>
+        <p id="description"></p>
+      </section>
+      <section class="inspect">
+        <label class="eyebrow" for="find">Explore a place</label>
+        <select id="find" aria-label="Choose a home or neighbourhood"></select>
+        <div id="detail" aria-live="polite"></div>
+      </section>
+      <section>
+        <h3 class="eyebrow">Show on map</h3>
+        <div id="layers">
+          <label><input id="pins" type="checkbox" checked><i class="home-icon">3</i>Shortlist</label>
+          <label><input id="lines" type="checkbox" checked><i class="rail-icon"></i>TTC rail lines</label>
+          <label><input id="infant" type="checkbox"><i class="dot infant"></i>Infant care</label>
+          <label><input id="other" type="checkbox"><i class="dot other"></i>Other daycare</label>
+          <label><input id="early" type="checkbox"><i class="dot early"></i>EarlyON</label>
+        </div>
+        <p class="fine" id="pin-note">Dashed pins are approximate. Letters mark Samantha’s suggestions. S is a reference only.</p>
+      </section>
+      <section class="links">
+        <details id="more"><summary>More Toronto maps</summary>
+          <a href="#junction" id="junction">The Junction and High Park North</a>
+          <a href="/toronto/map/">Shortlist with photos and rents ↗</a>
+          <a href="/toronto/#self-serve">All self-serve homes ↗</a>
+          <a href="/toronto/#listings">Broker listings ↗</a>
+          <a href="/toronto/neighbourhoods/">Neighbourhood walks and photos ↗</a>
+          <a href="/toronto/apartments/">East Toronto rentals ↗</a>
+          <a href="/toronto/subway-walk/">Station walks by TTC line ↗</a>
+        </details>
+        <details><summary>Sources and estimates</summary>
+          <p>Under fives are children aged 0–4 in private households in the <a href="https://open.toronto.ca/dataset/neighbourhood-profiles/">2021 Census profiles</a>. Counts are rounded estimates. Density uses the full area of each of the <a href="https://open.toronto.ca/dataset/neighbourhoods/">158 neighbourhoods</a>, including parks and commercial land.</p>
+          <p><a href="https://open.toronto.ca/dataset/licensed-child-care-centres/">Licensed daycare</a> counts each address once for infant, toddler or preschool care. Capacity is the number of licensed spaces. Check vacancies directly. <a href="https://open.toronto.ca/dataset/earlyon-child-and-family-centres/">EarlyON</a> offers drop-ins with a caregiver present. Both lists are from December 2026.</p>
+          <p>Travel time uses <a href="https://open.toronto.ca/dataset/ttc-routes-and-schedules/">TTC schedules</a> for Tuesday, December 22, 2026. Each estimate is the median time needed to arrive by 13 deadlines, every five minutes from 8:30 to 9:30 a.m. This includes walks, transfers and time left before the deadline. The model assumes a planned departure and considers walking the whole way.</p>
+          <p>Routes follow mapped paths at 4.5 km/h with short straight links to the nearest network point. Transfers allow up to seven minutes of walking plus a minute to change vehicles. Subway access adds a minute at each end. Stairs may be included. Holiday service, station entrances and delays can change actual trips.</p>
+          <p>Travel cells are about 100 m across. Blank cells have no estimate. Neighbourhood times use the median of mapped cells, with equal weight per cell. Shortlist times use the pin itself where available. Prior listing pages use a different walking estimate. The separate station walk layer follows streets to TTC stations and includes light rail.</p>
+          <p>Contains information licensed under the <a href="https://open.toronto.ca/open-data-license/">Open Government Licence – Toronto</a>. Street data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://download.bbbike.org/osm/bbbike/Toronto/">BBBike</a>.</p>
+        </details>
+      </section>
+    </aside>
+  </main>
+  <script type="application/json" id="shortlist">{{ torontoMap.pins | dump | safe }}</script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/assets/toronto/maps.js"></script>
+</body>
+</html>
