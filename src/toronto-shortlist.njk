@@ -1,0 +1,96 @@
+---
+layout: base.njk
+permalink: /toronto/shortlist/index.html
+title: Toronto Shortlist
+bodyClass: "toronto-page"
+robots: "noindex, nofollow, noarchive"
+externalStyles:
+  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
+  - /assets/toronto/broker.css?v=ranked-3
+  - /assets/toronto/self-serve.css?v=11
+  - /assets/toronto/shortlist.css?v=2
+pageScripts:
+  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
+  - /assets/toronto/subway-walk.js?v=1
+  - /assets/toronto/shortlist.js?v=2
+---
+{% set sl = torontoShortlist %}
+<main class="toronto-shell toronto-main sl-page">
+  <div class="ss-intro">
+    <div>
+      <p class="kicker"><span></span> Toronto · {{ sl.updated }}</p>
+      <h2>Shortlist</h2>
+      <p class="ss-lede">Three furnished homes offered to us for a full year. Each rent has already come down. Cleaning every two weeks is compulsory, and it takes all three past $6,000 a month before bills.</p>
+    </div>
+  </div>
+
+  <div>
+  <table class="sl-table">
+    <thead><tr><td></td>{% for h in sl.homes %}<th scope="col"><a href="#{{ h.slug }}">{{ h.name }}</a></th>{% endfor %}</tr></thead>
+    <tbody>
+      <tr class="is-total"><th scope="row">Rent and cleaning</th>{% for h in sl.homes %}<td><strong>{{ h.totalText }}</strong> a month</td>{% endfor %}</tr>
+      <tr><th scope="row">Rent</th>{% for h in sl.homes %}<td>{{ h.rentText }} <s>{{ h.askedText }}</s></td>{% endfor %}</tr>
+      <tr><th scope="row">Cleaning</th>{% for h in sl.homes %}<td>{{ h.cleaningText }} ({{ h.cleanText }} a visit)</td>{% endfor %}</tr>
+      <tr><th scope="row">Full year</th>{% for h in sl.homes %}<td>{{ h.yearText }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Walk to subway</th>{% for h in sl.homes %}<td>{{ h.subway }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Streetcar</th>{% for h in sl.homes %}<td>{{ h.tram }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Office</th>{% for h in sl.homes %}<td>{{ h.office }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Bedrooms</th>{% for h in sl.homes %}<td>{{ h.beds }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Garden</th>{% for h in sl.homes %}<td>{{ h.garden }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Shop table</th>{% for h in sl.homes %}<td>{{ h.workshop }}</td>{% endfor %}</tr>
+      <tr><th scope="row">Free</th>{% for h in sl.homes %}<td>{{ h.free }}</td>{% endfor %}</tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="ss-stack sl-homes">
+  {% for h in sl.homes %}
+  <article class="ss-card" id="{{ h.slug }}" data-home="{{ loop.index0 }}">
+    <div class="ss-photos">
+      {% for p in h.photos %}{% if loop.index0 < 5 %}
+      <button class="ss-photo" type="button" data-photo="{{ loop.index0 }}" aria-label="Open photo {{ loop.index }} of {{ h.photos | length }}, {{ h.name }}">
+        <img src="{{ p.src }}" alt="{{ h.name }}, {{ p.label }}"{% if loop.index0 > 0 %} loading="lazy"{% endif %}>
+        {% if loop.index0 == 4 %}<span class="ss-photo-more">All {{ h.photos | length }} photos</span>{% endif %}
+      </button>
+      {% endif %}{% endfor %}
+    </div>
+    <div class="ss-body">
+      <div class="ss-head">
+        <div class="ss-title"><h3><a href="{{ h.url }}" target="_blank" rel="noopener">{{ h.name }}</a></h3><p>{{ h.street }}, {{ h.area }} · {{ h.beds }} · {{ h.baths }} · Furnished</p></div>
+        <span class="ss-price">{{ h.totalText }}<small>a month with cleaning</small></span>
+      </div>
+      <div class="ss-cols ss-cols-two">
+        <div><h4>What we like</h4><p>{{ h.like }}</p></div>
+        <div><h4>The catch</h4><p>{{ h.catch }}</p>{% if h.note %}<p>{{ h.note }}</p>{% endif %}</div>
+      </div>
+      <div class="sl-actions">
+        <a class="action-btn is-primary" href="{{ h.url }}" target="_blank" rel="noopener">Original listing on Nesty ↗</a>
+        <button type="button" class="action-btn" data-street aria-expanded="false">See the street and map</button>
+      </div>
+      <div class="ss-street sl-street" hidden><div class="ss-street-frame"></div></div>
+    </div>
+  </article>
+  {% endfor %}
+  </div>
+
+  <section class="sl-block">
+    <h3>Where they are</h3>
+    <div id="sl-map" class="broker-map ss-map" aria-label="Map of the three homes, the subway and the office"></div>
+    <p class="ss-map-key">Blue is within 15 minutes’ walk of a subway station, and darker is closer. Pins show the street, not the exact house.</p>
+  </section>
+
+  <section class="sl-block">
+    <h3>Still to ask Sue</h3>
+    <ul class="sl-ask">{% for q in sl.ask %}<li>{{ q }}</li>{% endfor %}</ul>
+  </section>
+
+  <footer class="broker-footer"><p>Rents are what Nesty offered by email on December 30, 2026, in Canadian dollars. Monthly cleaning assumes 26 visits a year. Walks are measured from each address. Office trips are estimates for a weekday morning to 49 Spadina Ave. Photos: Nesty Inc.</p></footer>
+</main>
+
+<dialog id="sl-viewer" class="sl-viewer" aria-label="Photos">
+  <button type="button" data-close aria-label="Close">×</button>
+  <button type="button" data-step="-1" aria-label="Previous photo">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button type="button" data-step="1" aria-label="Next photo">›</button>
+</dialog>
+<script id="sl-data" type="application/json">{{ sl.homes | dump | safe }}</script>
